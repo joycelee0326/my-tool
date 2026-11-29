@@ -1,54 +1,23 @@
 {
- "generated": "2026-11-29T20:53+08:00",
+ "generated": "2026-11-30T02:55+08:00",
  "sources": {
   "OPENTIX": {
    "ok": true,
-   "count": 411,
-   "updated": "2026-11-29T20:53+08:00"
+   "count": 409,
+   "updated": "2026-11-30T02:55+08:00"
   },
   "KKTIX": {
    "ok": true,
    "count": 0,
-   "updated": "2026-11-29T20:53+08:00"
+   "updated": "2026-11-30T02:55+08:00"
   },
   "Blue Note Taipei": {
    "ok": true,
    "count": 18,
-   "updated": "2026-11-29T20:53+08:00"
+   "updated": "2026-11-30T02:55+08:00"
   }
  },
  "events": [
-  {
-   "id": "2086699224608436224",
-   "title": "Octacelli大提琴重奏電影配樂音樂會",
-   "url": "https://www.opentix.life/event/2086699224608436224",
-   "image": "https://s3.resource.opentix.life/upload/program/17877484421926gJRiOZCoO.png",
-   "organizer": "D.S.室內樂坊",
-   "venue": "國家兩廳院演奏廳",
-   "desc": "地點:國家兩廳院演奏廳,主辦單位:D.S.室內樂坊,Octacelli 大提琴八重奏音樂會－最佳電影配樂，入圍的有： 一場電影配樂的頒獎典禮即將開始——而今晚，主角是八把大提琴！演出者/Octacelli 曾韻澄、楊培詩、劉慧芬、闕琬葶林君翰、邵佩琳 特別嘉賓：陳世霖、陳南呈 「想做的事，不要拖到老才去做。」因為這一句簡單卻深刻的建言，讓一群熱愛大提琴，同時任職於職業交響樂團的大",
-   "start": "2026-11-29T19:30+08:00",
-   "end": "2026-11-29T21:30+08:00",
-   "onSale": "2026-09-01T12:00+08:00",
-   "price": "500–1000",
-   "city": "臺北市",
-   "source": "OPENTIX",
-   "genre": "古典",
-   "niuer": false
-  },
-  {
-   "id": "bluenote-tai-bei-lan-diao-zhou-ri-te-yan-h-1129",
-   "source": "Blue Note Taipei",
-   "title": "台北藍調 週日特演 Tenor Showdown! — JHQ ft. Iming Lin | 1129",
-   "url": "https://www.bluenotetaipei.com/event-details/tai-bei-lan-diao-zhou-ri-te-yan-h",
-   "start": "2026-11-29T21:00+08:00",
-   "end": "2026-11-29T23:00+08:00",
-   "venue": "Blue Note Taipei 台北藍調",
-   "city": "臺北市",
-   "organizer": "Blue Note Taipei",
-   "desc": "兩支 Tenor Saxophone 同台,究竟是默契十足的搭檔,還是互不相讓的對手? 由薩克斯風新秀何冠勳領軍,特邀薩克斯風好手林奕銘𓂃從充滿律動的 Soul Jazz 到俐落奔放的 Bebop、Hard Bop𓂃樂手將以各自鮮明的音樂語彙,展開一場結合速度⊹技巧⊹默契⊹即興趣味,邀請觀眾享受充滿火花的雙 Tenor 對決 .ᐟ [ 何冠勳 Jason Ho | Sax ] [ 林奕銘 Iming Lin | Sax ] [ 吳昱辰 Yu Chen Wu | Piano ]",
-   "genre": "爵士",
-   "niuer": false
-  },
   {
    "id": "2110258634365931520",
    "title": "跨界節奏當代聲響",
@@ -459,7 +428,7 @@
    "start": "2026-12-04T19:30+08:00",
    "end": "2026-12-19T16:30+08:00",
    "onSale": "2026-04-24T12:00+08:00",
-   "price": "100–500",
+   "price": "300–500",
    "city": "高雄市",
    "source": "OPENTIX",
    "genre": "古典",
@@ -643,7 +612,7 @@
    "start": "2026-12-05T14:30+08:00",
    "end": "2026-12-06T16:00+08:00",
    "onSale": "2026-09-13T12:00+08:00",
-   "price": "300–1500",
+   "price": "500–1500",
    "city": "臺中市",
    "source": "OPENTIX",
    "genre": "古典",
@@ -2582,6 +2551,20 @@
    "niuer": false
   },
   {
+   "id": "bluenote-tai-bei-lan-diao-zhou-liu-te-yan-wu-ye-xun-si-zhong-zou-2026-12-19-21-30-1219",
+   "source": "Blue Note Taipei",
+   "title": "台北藍調 週六特演 烏野薰四重奏 KUQ | Every Saturday",
+   "url": "https://www.bluenotetaipei.com/event-details/tai-bei-lan-diao-zhou-liu-te-yan-wu-ye-xun-si-zhong-zou-2026-12-19-21-30",
+   "start": "2026-12-19T21:30+08:00",
+   "end": "2026-12-19T23:30+08:00",
+   "venue": "Blue Note Taipei 台北藍調",
+   "city": "臺北市",
+   "organizer": "Blue Note Taipei",
+   "desc": "每個週六夜晚.ᐟ Kaoru Uno Quartet 烏野薰四重奏 由演奏/教學資歷豐富的鋼琴名家烏野薰老師領銜 搭檔樂壇摯友重奏組 跳脫音符的酷派爵士 意外體貼 繞樑入魂 Staying in Taiwan for decades, famous Japanese pianist Kaoru Uno is committed to promoting and sharing the passion for jazz with music lovers all around ",
+   "genre": "爵士",
+   "niuer": false
+  },
+  {
    "id": "2111029306841710593",
    "title": "欣響室內管樂團『聖誕音樂嘉年華II』",
    "url": "https://www.opentix.life/event/2111029306841710593",
@@ -3078,7 +3061,7 @@
    "id": "2124710387561906177",
    "title": "《璀璨星聲》2026聖誕流行演唱音樂會",
    "url": "https://www.opentix.life/event/2124710387561906177",
-   "image": "https://s3.resource.opentix.life/upload/program/1795520027694SGZykgsDCQ.jpeg",
+   "image": "https://s3.resource.opentix.life/upload/program/1795961564397QtxB6cFl1H.jpeg",
    "organizer": "胡文英、擊颺藝術文化工作室",
    "venue": "國立臺灣藝術教育館南海劇場",
    "desc": "地點:國立臺灣藝術教育館南海劇場,主辦單位:胡文英、擊颺藝術文化工作室,當璀璨星光遇上動人歌聲，一場融合流行音樂、舞蹈藝術與聖誕節慶氛圍的音樂盛會，即將於歲末璀璨登場！《璀璨星聲》2026聖誕流行演唱音樂會，以星光匯聚、歌聲共鳴為核心理念，集結不同世代、各具特色的演唱者，透過經典流行歌曲、動人情歌及充滿活力的舞臺演出，呈現一場兼具音樂感染力、視覺美感與情感溫度的聖誕音樂饗宴。本次演出由譽為最頂美魔女的胡文英發起，並親自參與演唱，",
@@ -7238,22 +7221,6 @@
    "source": "OPENTIX",
    "genre": "古典",
    "niuer": false
-  },
-  {
-   "id": "2077211561135824897",
-   "title": "北一女中校友交響管樂團25週年音樂會－德奧風華 Ⅲ",
-   "url": "https://www.opentix.life/event/2077211561135824897",
-   "image": "https://s3.resource.opentix.life/upload/program/17840891317242G0Dmv25H8.jpeg",
-   "organizer": "北一女中校友交響管樂團",
-   "venue": "",
-   "desc": "17世紀初期的巴洛克到18世紀中期的古典主義、19世紀初期的浪漫樂派到20世紀的現代樂派，德奧音樂席捲整個歐陸，制霸當世樂壇，使得他國作曲家爭相對其創作風格或技法起而效尤，奠定了德奧音樂至高無上的地位。北一女中校友交響管樂團成立25週年之際，再次回到古典音樂發祥地，演繹客觀理智又不失情趣、情感豐沛卻表達含蓄，並世無兩，屬於德意志的浪漫情話。指 &",
-   "start": null,
-   "end": null,
-   "onSale": null,
-   "source": "OPENTIX",
-   "genre": "古典",
-   "niuer": false,
-   "city": ""
   }
  ]
 }
