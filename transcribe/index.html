@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="採譜">
+<meta name="theme-color" content="#1d1b19">
+<title>採譜播放器</title>
+<style>
+  :root{--ink:#24211d;--muted:#7a736a;--paper:#f5f1e8;--line:#ddd5c7;--acc:#b5452c;--acc2:#2f6f6a;--dark:#1d1b19;--gold:#e9c9a8}
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC","Microsoft JhengHei",sans-serif;background:var(--paper);color:var(--ink);-webkit-tap-highlight-color:transparent}
+  button,select,input{font:inherit;color:inherit}
+  button{border:1px solid var(--line);background:#fff;border-radius:8px;padding:6px 10px;cursor:pointer;white-space:nowrap;touch-action:manipulation}
+  button:active{transform:translateY(1px)}
+  button.pri{background:var(--acc);border-color:var(--acc);color:#fff}
+  header{display:flex;gap:10px;align-items:center;padding:10px 14px;background:#fff;border-bottom:1px solid var(--line)}
+  header h1{font-size:16px;margin:0 auto 0 0;letter-spacing:.02em}
+  header a{color:var(--muted);font-size:13px;text-decoration:none}
+  .wrap{max-width:980px;margin:0 auto;padding:12px}
+
+  /* 來源 */
+  .src{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:10px}
+  .src input[type=url]{flex:1 1 260px;padding:8px 10px;border:1px solid var(--line);border-radius:8px;background:#fff}
+  .src label.file{border:1px solid var(--line);background:#fff;border-radius:8px;padding:6px 10px;cursor:pointer}
+  .src input[type=file]{display:none}
+
+  /* 播放區 */
+  #stage{position:relative;background:#000;border-radius:10px;overflow:hidden;aspect-ratio:16/9;max-height:52vh;margin:0 auto}
+  #ytbox,#ytbox iframe,#media{position:absolute;inset:0;width:100%;height:100%;border:0}
+  #media{background:#000;object-fit:contain}
+  #shield{position:absolute;inset:0;z-index:5}
+  #empty{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;text-align:center;color:#aaa;font-size:14px;padding:20px;line-height:1.6}
+  #audioName{position:absolute;inset:0;display:none;align-items:center;justify-content:center;color:#ddd;font-size:15px;padding:20px;text-align:center;pointer-events:none}
+  #msg{min-height:20px;font-size:13px;color:var(--acc);margin:6px 2px 0}
+
+  /* 進度條 */
+  .bar{position:relative;height:34px;margin:8px 0 2px;touch-action:none;cursor:pointer}
+  .track{position:absolute;left:0;right:0;top:14px;height:6px;border-radius:3px;background:#d8cfbf}
+  .fill{position:absolute;left:0;top:14px;height:6px;border-radius:3px;background:var(--ink)}
+  .region{position:absolute;top:8px;height:18px;background:rgba(47,111,106,.25);border-left:2px solid var(--acc2);border-right:2px solid var(--acc2);display:none}
+  .mk{position:absolute;top:0;font-size:11px;font-weight:700;color:var(--acc2);transform:translateX(-50%);display:none}
+  .head{position:absolute;top:10px;width:14px;height:14px;border-radius:50%;background:var(--acc);transform:translateX(-50%);box-shadow:0 0 0 3px #fff}
+  .times{display:flex;justify-content:space-between;font-size:13px;color:var(--muted);font-variant-numeric:tabular-nums}
+  .times b{color:var(--ink);font-size:15px}
+
+  /* 五個大鈕：對應踏板 */
+  .pedals{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin:12px 0}
+  .pedals button{padding:14px 4px 10px;border-radius:12px;background:#fff;display:flex;flex-direction:column;align-items:center;gap:4px;min-height:92px;justify-content:center}
+  .pedals .ic{font-size:24px;line-height:1}
+  .pedals .lb{font-size:14px;font-weight:600}
+  .pedals .ky{font-size:11px;color:var(--muted);border:1px solid var(--line);border-radius:4px;padding:0 5px}
+  .pedals button.flash{background:var(--gold);border-color:var(--gold)}
+  .pedals button.on{background:var(--acc2);border-color:var(--acc2);color:#fff}
+  .pedals button.on .ky{color:#d9ece9;border-color:#5f9993}
+  .pedals button.half{border-color:var(--acc2);border-width:2px}
+
+  .status{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;font-size:14px;margin-bottom:10px}
+  .status .pill{background:#fff;border:1px solid var(--line);border-radius:20px;padding:4px 12px}
+  .status .pill b{font-variant-numeric:tabular-nums}
+  .nudge{display:none;gap:6px;align-items:center;flex-wrap:wrap}
+  .nudge button{padding:4px 8px;font-size:13px}
+
+  details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin-top:12px}
+  summary{cursor:pointer;font-weight:600}
+  .row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:10px 0}
+  .row label{min-width:120px;font-size:14px}
+  .row input[type=number],.row input[type=text]{padding:6px 8px;border:1px solid var(--line);border-radius:7px;width:160px}
+  .hint{color:var(--muted);font-size:13px;line-height:1.6}
+  table.keys{border-collapse:collapse;font-size:14px;margin-top:6px}
+  table.keys td{padding:5px 10px 5px 0}
+  table.keys .k{font-family:ui-monospace,Menlo,monospace;background:var(--paper);border:1px solid var(--line);border-radius:5px;padding:2px 8px;min-width:70px;display:inline-block;text-align:center}
+  table.keys button.learning{background:var(--acc);border-color:var(--acc);color:#fff}
+  ul.recent{list-style:none;padding:0;margin:8px 0 0}
+  ul.recent li{display:flex;gap:8px;align-items:center;padding:6px 0;border-top:1px solid var(--line);font-size:14px}
+  ul.recent li span{flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  ul.recent li small{color:var(--muted)}
+  @media(max-width:560px){.pedals .lb{font-size:12px}.pedals .ic{font-size:20px}.pedals button{min-height:80px}}
+</style>
+</head>
+<body>
+<header>
+  <h1>採譜播放器</h1>
+  <a href="../">← 所有工具</a>
+</header>
+
+<div class="wrap">
+  <div class="src">
+    <input id="url" type="url" placeholder="貼上 YouTube 網址" autocomplete="off" autocapitalize="off" spellcheck="false">
+    <button class="pri" id="loadBtn">載入</button>
+    <label class="file">開啟檔案…<input id="file" type="file" accept="video/*,audio/*"></label>
+  </div>
+
+  <div id="stage">
+    <div id="empty">貼上 YouTube 網址，或從「檔案」開啟影片／音檔</div>
+    <div id="ytbox"><div id="yt"></div></div>
+    <video id="media" playsinline preload="auto" style="display:none"></video>
+    <div id="audioName"></div>
+    <div id="shield"></div>
+  </div>
+  <div id="msg"></div>
+
+  <div class="bar" id="bar">
+    <div class="track"></div>
+    <div class="region" id="region"></div>
+    <div class="fill" id="fill"></div>
+    <div class="mk" id="mkA">A</div>
+    <div class="mk" id="mkB">B</div>
+    <div class="head" id="head"></div>
+  </div>
+  <div class="times"><b id="tNow">0:00.0</b><span id="tDur">0:00.0</span></div>
+
+  <div class="pedals" id="pedals">
+    <button data-act="back"><span class="ic">⏪</span><span class="lb" id="lbBack">倒退 2 秒</span><span class="ky"></span></button>
+    <button data-act="play"><span class="ic" id="icPlay">▶︎</span><span class="lb">播放／暫停</span><span class="ky"></span></button>
+    <button data-act="fwd"><span class="ic">⏩</span><span class="lb" id="lbFwd">前進 2 秒</span><span class="ky"></span></button>
+    <button data-act="speed"><span class="ic">🐢</span><span class="lb" id="lbSpeed">速度 100%</span><span class="ky"></span></button>
+    <button data-act="loop"><span class="ic">🔁</span><span class="lb" id="lbLoop">設定 A 點</span><span class="ky"></span></button>
+  </div>
+
+  <div class="status">
+    <span class="pill">Loop：<b id="loopTxt">未設定</b></span>
+    <span class="nudge" id="nudge">
+      A <button data-n="a,-0.1">−0.1</button><button data-n="a,0.1">+0.1</button>
+      &nbsp;B <button data-n="b,-0.1">−0.1</button><button data-n="b,0.1">+0.1</button>
+      <button id="clearLoop">清除</button>
+    </span>
+  </div>
+
+  <details id="recentBox">
+    <summary>最近開過的影片</summary>
+    <ul class="recent" id="recent"></ul>
+    <p class="hint" id="recentEmpty">還沒有紀錄。開過的 YouTube 影片會記住看到哪裡和 loop 範圍。</p>
+  </details>
+
+  <details>
+    <summary>設定</summary>
+    <div class="row"><label for="step">倒退／前進秒數</label><input id="step" type="number" min="0.5" max="30" step="0.5"></div>
+    <div class="row"><label for="speeds">速度循環</label><input id="speeds" type="text" inputmode="decimal"><span class="hint">用逗號分隔，例如 1, 0.75, 0.5</span></div>
+    <div class="row"><label for="preroll">Loop 前置秒數</label><input id="preroll" type="number" min="0" max="5" step="0.5"><span class="hint">每次回到 A 點前多放一點，方便抓拍子</span></div>
+    <div class="row"><label><input id="touchVideo" type="checkbox"> 允許直接點 YouTube 畫面</label></div>
+    <p class="hint">預設關閉：點到 YouTube 畫面時，鍵盤／踏板會失靈（按鍵被 YouTube 吃掉）。要調畫質或字幕時再暫時打開。</p>
+
+    <h4 style="margin:16px 0 0">按鍵對應</h4>
+    <p class="hint">按「重設」後踩一下踏板（或按鍵盤），就會把那個鍵指定給該功能。</p>
+    <table class="keys" id="keys"></table>
+    <div class="row"><button id="resetKeys">恢復預設按鍵</button></div>
+  </details>
+
+  <details>
+    <summary>使用說明</summary>
+    <div class="hint">
+      <p><b>藍牙踏板／鍵盤：</b>在 iPad「設定 → 藍牙」配對後就能用。預設按鍵：← 倒退、空白鍵 播放、→ 前進、S 速度、L loop。</p>
+      <p><b>Loop：</b>踩第一下設 A 點，第二下設 B 點並開始循環，第三下取消。設好後可以用 ±0.1 微調。</p>
+      <p><b>變速：</b>放慢時音高不變。YouTube 影片只能用 YouTube 提供的速度（0.25 為單位）。</p>
+      <p><b>第一次播放：</b>iPad 有時要求先用手點一下播放鈕，之後踏板就能控制。</p>
+      <p><b>無法載入：</b>少數 YouTube 影片禁止嵌入到其他網站，這種只能回 YouTube 看。</p>
+      <p><b>加到主畫面：</b>Safari 分享鈕 →「加入主畫面」，之後像 App 一樣全螢幕打開。</p>
+      <p>設定和紀錄只存在這台裝置的瀏覽器裡。</p>
+    </div>
+  </details>
+</div>
+
+<script>
+(() => {
+  const $ = id => document.getElementById(id);
+  const ACTS = ['back','play','fwd','speed','loop'];
+  const ACT_NAME = {back:'倒退', play:'播放／暫停', fwd:'前進', speed:'速度循環', loop:'Loop（A → B → 取消）'};
+  const DEFAULT_KEYS = {back:'ArrowLeft', play:'Space', fwd:'ArrowRight', speed:'KeyS', loop:'KeyL'};
+  const LS = 'transcribe.';
+
+  const load = (k, d) => { try { const v = localStorage.getItem(LS + k); return v == null ? d : JSON.parse(v); } catch { return d; } };
+  const save = (k, v) => { try { localStorage.setItem(LS + k, JSON.stringify(v)); } catch {} };
+
+  const cfg = Object.assign({step: 2, speeds: [1, 0.75, 0.5], preroll: 0, touchVideo: false}, load('cfg', {}));
+  const keys = Object.assign({}, DEFAULT_KEYS, load('keys', {}));
+
+  // ---------- 播放器抽象 ----------
+  let kind = null;          // 'yt' | 'media'
+  let yt = null, ytReady = false, ytVid = null, pendingYT = null, ytStarted = false, shieldOff = false;
+  const media = $('media');
+  media.preservesPitch = true; media.webkitPreservesPitch = true; media.mozPreservesPitch = true;
+
+  const P = {
+    ok() { return kind === 'media' ? !!media.src : (kind === 'yt' && ytReady && ytVid); },
+    time() { if (kind === 'media') return media.currentTime || 0; if (kind === 'yt' && ytReady) return yt.getCurrentTime() || 0; return 0; },
+    dur() { if (kind === 'media') return isFinite(media.duration) ? media.duration : 0; if (kind === 'yt' && ytReady) return yt.getDuration() || 0; return 0; },
+    seek(t) { t = Math.max(0, Math.min(t, P.dur() || t)); if (kind === 'media') media.currentTime = t; else if (kind === 'yt' && ytReady) yt.seekTo(t, true); },
+    playing() { if (kind === 'media') return !media.paused && !media.ended; if (kind === 'yt' && ytReady) { const s = yt.getPlayerState(); return s === 1 || s === 3; } return false; },
+    play() { if (kind === 'media') media.play().catch(() => say('請先用手點一下播放鈕')); else if (kind === 'yt' && ytReady) yt.playVideo(); },
+    pause() { if (kind === 'media') media.pause(); else if (kind === 'yt' && ytReady) yt.pauseVideo(); },
+    setRate(r) { if (kind === 'media') media.playbackRate = r; else if (kind === 'yt' && ytReady) yt.setPlaybackRate(r); },
+    rate() { if (kind === 'media') return media.playbackRate; if (kind === 'yt' && ytReady) return yt.getPlaybackRate() || 1; return 1; },
+  };
+
+  let msgTimer;
+  function say(t, keep) { $('msg').textContent = t; clearTimeout(msgTimer); if (!keep) msgTimer = setTimeout(() => $('msg').textContent = '', 4000); }
+
+  // ---------- YouTube ----------
+  function parseYT(s) {
+    s = (s || '').trim();
+    if (/^[\w-]{11}$/.test(s)) return {id: s, t: 0};
+    let u; try { u = new URL(s); } catch { return null; }
+    let id = null;
+    if (/youtu\.be$/.test(u.hostname)) id = u.pathname.slice(1, 12);
+    else if (u.searchParams.get('v')) id = u.searchParams.get('v');
+    else { const m = u.pathname.match(/\/(?:shorts|embed|live|v)\/([\w-]{11})/); if (m) id = m[1]; }
+    if (!id || !/^[\w-]{11}$/.test(id)) return null;
+    let t = 0; const tp = u.searchParams.get('t') || u.searchParams.get('start');
+    if (tp) { const m = tp.match(/^(?:(\d+)h)?(?:(\d+)m)?(?:(\d+)s?)?$/); if (m) t = (+m[1] || 0) * 3600 + (+m[2] || 0) * 60 + (+m[3] || 0); }
+    return {id, t};
+  }
+
+  let ytApiLoading = false;
+  function ensureYT() {
+    if (ytApiLoading) return; ytApiLoading = true;
+    window.onYouTubeIframeAPIReady = () => {
+      yt = new YT.Player('yt', {
+        width: '100%', height: '100%',
+        playerVars: {playsinline: 1, rel: 0, modestbranding: 1, origin: location.origin},
+        events: {
+          onReady: () => { ytReady = true; if (pendingYT) { const p = pendingYT; pendingYT = null; cueYT(p.id, p.t); } },
+          onStateChange: e => {
+            if (e.data === 1) { ytStarted = true; if (shieldOff) { shieldOff = false; applyShield(); say(''); } }
+            if (e.data === 1 || e.data === 5) { rememberTitle(); applyRateAfterLoad(); }
+          },
+          onError: e => {
+            const code = e.data;
+            say(code === 101 || code === 150 ? '這部影片不允許在其他網站播放，請回 YouTube 觀看。' : code === 100 ? '找不到這部影片（可能已刪除或設為私人）。' : '影片載入失敗（錯誤碼 ' + code + '）。', true);
+          },
+        },
+      });
+    };
+    const s = document.createElement('script');
+    s.src = 'https://www.youtube.com/iframe_api';
+    s.onerror = () => say('無法連到 YouTube，請確認網路。', true);
+    document.head.appendChild(s);
+  }
+
+  function cueYT(id, t) {
+    ytVid = id;
+    yt.cueVideoById({videoId: id, startSeconds: t || 0});
+  }
+
+  function openYT(id, t) {
+    saveRecent();
+    showKind('yt');
+    clearLoop(true);
+    const rec = recent().find(r => r.id === id);
+    if (rec && rec.a != null && rec.b != null) { loopA = rec.a; loopB = rec.b; loopState = 2; }
+    const start = t || (rec ? rec.t : 0) || 0;
+    if (ytReady) cueYT(id, start); else { pendingYT = {id, t: start}; ensureYT(); }
+    ytVid = id; ytStarted = false;
+    save('last', id);
+    touchRecent(id, {t: start});
+    updateLoopUI();
+    say('');
+  }
+
+  // ---------- 本機檔案 ----------
+  let mediaURL = null;
+  function openFile(f) {
+    saveRecent();
+    if (mediaURL) URL.revokeObjectURL(mediaURL);
+    mediaURL = URL.createObjectURL(f);
+    showKind('media');
+    clearLoop(true);
+    if (ytReady) yt.pauseVideo();
+    media.src = mediaURL;
+    media.load();
+    const isAudio = (f.type || '').startsWith('audio') || /\.(mp3|m4a|wav|aac|flac|ogg)$/i.test(f.name);
+    $('audioName').style.display = isAudio ? 'flex' : 'none';
+    $('audioName').textContent = '🎵 ' + f.name;
+    ytVid = null;
+    applyRate();
+    say('');
+  }
+  media.addEventListener('loadedmetadata', applyRate);
+
+  function showKind(k) {
+    kind = k;
+    $('empty').style.display = 'none';
+    $('ytbox').style.display = k === 'yt' ? 'block' : 'none';
+    media.style.display = k === 'media' ? 'block' : 'none';
+    if (k !== 'media') { media.pause(); $('audioName').style.display = 'none'; }
+    applyShield();
+  }
+  function applyShield() { $('shield').style.display = (kind === 'yt' && (cfg.touchVideo || shieldOff)) ? 'none' : 'block'; }
+  // iPad 有時不准網頁替 YouTube 按播放：偵測到沒播起來，就暫時讓使用者直接點影片
+  function checkYTStarted() {
+    setTimeout(() => {
+      if (kind === 'yt' && ytReady && !P.playing() && !ytStarted) { shieldOff = true; applyShield(); say('請直接點一下影片中央的播放鈕，之後踏板就能控制', true); }
+    }, 1500);
+  }
+
+  // 點遮罩＝播放／暫停（本機影片、或擋住 YouTube 時）
+  $('shield').addEventListener('click', () => { if (P.ok()) doAct('play'); });
+
+  // ---------- 速度 ----------
+  let speedIdx = 0;
+  function applyRate() { const r = cfg.speeds[speedIdx] || 1; P.setRate(r); updateSpeedUI(); }
+  function applyRateAfterLoad() { const r = cfg.speeds[speedIdx] || 1; if (Math.abs(P.rate() - r) > 0.001) P.setRate(r); setTimeout(updateSpeedUI, 300); }
+  function updateSpeedUI() {
+    const want = cfg.speeds[speedIdx] || 1;
+    let real = P.ok() ? P.rate() : want;
+    $('lbSpeed').textContent = '速度 ' + Math.round(real * 100) + '%';
+    if (kind === 'yt' && ytReady && Math.abs(real - want) > 0.001) {
+      const avail = yt.getAvailablePlaybackRates ? yt.getAvailablePlaybackRates() : [];
+      if (avail.length) say('YouTube 不支援 ' + Math.round(want * 100) + '%，改用 ' + Math.round(real * 100) + '%');
+    }
+  }
+
+  // ---------- Loop ----------
+  // loopState: 0 = 未設定, 1 = 已設 A, 2 = 循環中
+  let loopState = 0, loopA = 0, loopB = 0;
+  function clearLoop(silent) { loopState = 0; loopA = loopB = 0; updateLoopUI(); if (!silent) saveRecent(); }
+  function loopPress() {
+    if (!P.ok()) return;
+    const t = P.time();
+    if (loopState === 0) { loopA = t; loopState = 1; }
+    else if (loopState === 1) {
+      if (t <= loopA + 0.05) { loopA = t; say('B 點要在 A 點之後，已把 A 點移到這裡'); }
+      else { loopB = t; loopState = 2; P.seek(Math.max(0, loopA - cfg.preroll)); P.play(); }
+    }
+    else { loopState = 0; }
+    updateLoopUI(); saveRecent();
+  }
+  function nudge(which, d) {
+    if (which === 'a') loopA = Math.max(0, Math.min(loopA + d, loopState === 2 ? loopB - 0.1 : 1e9));
+    else loopB = Math.max(loopA + 0.1, Math.min(loopB + d, P.dur() || 1e9));
+    if (loopState === 2) P.seek(Math.max(0, loopA - cfg.preroll));
+    updateLoopUI(); saveRecent();
+  }
+  function updateLoopUI() {
+    const btn = document.querySelector('[data-act=loop]');
+    btn.classList.toggle('on', loopState === 2);
+    btn.classList.toggle('half', loopState === 1);
+    $('lbLoop').textContent = ['設定 A 點', '設定 B 點', '取消 loop'][loopState];
+    $('loopTxt').textContent = loopState === 0 ? '未設定' : loopState === 1 ? 'A ' + fmt(loopA) + ' → ?' : fmt(loopA) + ' → ' + fmt(loopB);
+    $('nudge').style.display = loopState === 0 ? 'none' : 'inline-flex';
+    [...$('nudge').querySelectorAll('[data-n^=b]')].forEach(b => b.disabled = loopState !== 2);
+    drawBar();
+  }
+
+  // ---------- 動作 ----------
+  function doAct(a) {
+    flash(a);
+    if (!P.ok()) { say('請先載入影片或音檔'); return; }
+    if (a === 'back') P.seek(P.time() - cfg.step);
+    else if (a === 'fwd') P.seek(P.time() + cfg.step);
+    else if (a === 'play') { if (P.playing()) P.pause(); else { P.play(); if (kind === 'yt') checkYTStarted(); } }
+    else if (a === 'speed') { speedIdx = (speedIdx + 1) % cfg.speeds.length; applyRate(); }
+    else if (a === 'loop') loopPress();
+    setTimeout(drawBar, 60);
+  }
+  function flash(a) {
+    const b = document.querySelector('[data-act=' + a + ']');
+    b.classList.add('flash'); setTimeout(() => b.classList.remove('flash'), 150);
+  }
+
+  // ---------- 鍵盤／踏板 ----------
+  let learning = null;
+  const keyLabel = c => ({ArrowLeft:'←', ArrowRight:'→', ArrowUp:'↑', ArrowDown:'↓', Space:'空白鍵', Enter:'Enter', Tab:'Tab', Backspace:'⌫'})[c]
+    || (c.startsWith('Key') ? c.slice(3) : c.startsWith('Digit') ? c.slice(5) : c.startsWith('Numpad') ? '數字鍵' + c.slice(6) : c);
+
+  function keyCode(e) { return e.code || (e.key === ' ' ? 'Space' : e.key); }
+
+  document.addEventListener('keydown', e => {
+    if (e.metaKey || e.ctrlKey || e.altKey) return;
+    const code = keyCode(e);
+    if (learning) {
+      e.preventDefault();
+      if (code === 'Escape') { learning = null; renderKeys(); return; }
+      for (const a of ACTS) if (keys[a] === code && a !== learning) keys[a] = keys[learning];  // 互換，避免重複
+      keys[learning] = code; learning = null; save('keys', keys); renderKeys(); return;
+    }
+    const tag = (e.target.tagName || '').toLowerCase();
+    if (tag === 'input' || tag === 'textarea' || tag === 'select') return;
+    const act = ACTS.find(a => keys[a] === code);
+    if (!act) return;
+    e.preventDefault();
+    if (e.repeat && act !== 'back' && act !== 'fwd') return;  // 長按只讓倒退／前進連發
+    doAct(act);
+  });
+  document.addEventListener('keyup', e => { if (ACTS.some(a => keys[a] === keyCode(e))) { const t = (e.target.tagName || '').toLowerCase(); if (t !== 'input') e.preventDefault(); } });
+
+  function renderKeys() {
+    $('keys').innerHTML = '';
+    for (const a of ACTS) {
+      const tr = document.createElement('tr');
+      tr.innerHTML = `<td>${ACT_NAME[a]}</td><td><span class="k">${learning === a ? '請按鍵…' : keyLabel(keys[a])}</span></td><td><button data-learn="${a}" class="${learning === a ? 'learning' : ''}">${learning === a ? '取消' : '重設'}</button></td>`;
+      $('keys').appendChild(tr);
+    }
+    document.querySelectorAll('.pedals button').forEach(b => b.querySelector('.ky').textContent = keyLabel(keys[b.dataset.act]));
+  }
+  $('keys').addEventListener('click', e => {
+    const b = e.target.closest('[data-learn]'); if (!b) return;
+    learning = learning === b.dataset.learn ? null : b.dataset.learn; renderKeys();
+  });
+  $('resetKeys').onclick = () => { Object.assign(keys, DEFAULT_KEYS); save('keys', keys); learning = null; renderKeys(); };
+
+  // 點完按鈕就移開焦點，避免空白鍵再觸發一次按鈕
+  document.addEventListener('click', e => { const b = e.target.closest('button'); if (b) setTimeout(() => b.blur(), 0); });
+
+  $('pedals').addEventListener('click', e => { const b = e.target.closest('[data-act]'); if (b) doAct(b.dataset.act); });
+  $('nudge').addEventListener('click', e => { const b = e.target.closest('[data-n]'); if (!b) return; const [w, d] = b.dataset.n.split(','); nudge(w, +d); });
+  $('clearLoop').onclick = () => clearLoop();
+
+  // ---------- 進度條 ----------
+  const fmt = s => { s = Math.max(0, s || 0); const m = Math.floor(s / 60); const r = s - m * 60; return m + ':' + (r < 10 ? '0' : '') + r.toFixed(1); };
+  function drawBar() {
+    const d = P.ok() ? P.dur() : 0, t = P.ok() ? P.time() : 0;
+    const pct = x => d ? (Math.max(0, Math.min(x, d)) / d * 100) + '%' : '0%';
+    $('fill').style.width = pct(t); $('head').style.left = pct(t);
+    $('tNow').textContent = fmt(t); $('tDur').textContent = fmt(d);
+    const showA = loopState >= 1 && d, showB = loopState === 2 && d;
+    $('mkA').style.display = showA ? 'block' : 'none'; $('mkA').style.left = pct(loopA);
+    $('mkB').style.display = showB ? 'block' : 'none'; $('mkB').style.left = pct(loopB);
+    $('region').style.display = showB ? 'block' : 'none';
+    if (showB) { $('region').style.left = pct(loopA); $('region').style.width = d ? ((loopB - loopA) / d * 100) + '%' : '0'; }
+    $('icPlay').textContent = P.ok() && P.playing() ? '⏸︎' : '▶︎';
+  }
+  let dragging = false;
+  function seekFromEvent(e) { const r = $('bar').getBoundingClientRect(); const x = Math.max(0, Math.min(1, (e.clientX - r.left) / r.width)); if (P.ok() && P.dur()) { P.seek(x * P.dur()); drawBar(); } }
+  $('bar').addEventListener('pointerdown', e => { dragging = true; $('bar').setPointerCapture(e.pointerId); seekFromEvent(e); });
+  $('bar').addEventListener('pointermove', e => { if (dragging) seekFromEvent(e); });
+  $('bar').addEventListener('pointerup', () => dragging = false);
+  $('bar').addEventListener('pointercancel', () => dragging = false);
+
+  // ---------- 主迴圈：loop 跳回、更新畫面 ----------
+  let lastDraw = 0;
+  setInterval(() => {
+    if (!P.ok()) return;
+    if (loopState === 2 && P.playing() && P.time() >= loopB) P.seek(Math.max(0, loopA - cfg.preroll));
+    const now = Date.now();
+    if (now - lastDraw > 120 && !dragging) { drawBar(); lastDraw = now; }
+  }, 25);
+
+  // ---------- 最近紀錄（只記 YouTube） ----------
+  const recent = () => load('recent', []);
+  function touchRecent(id, patch) {
+    let list = recent();
+    let r = list.find(x => x.id === id);
+    if (!r) { r = {id, title: '', t: 0, a: null, b: null}; list.unshift(r); }
+    Object.assign(r, patch, {at: Date.now()});
+    list = [r, ...list.filter(x => x.id !== id)].slice(0, 15);
+    save('recent', list); renderRecent();
+  }
+  function saveRecent() {
+    if (kind !== 'yt' || !ytVid || !ytReady || !ytStarted) return;
+    touchRecent(ytVid, {t: Math.floor(P.time()), a: loopState === 2 ? loopA : null, b: loopState === 2 ? loopB : null});
+  }
+  function rememberTitle() {
+    if (!ytVid || !yt.getVideoData) return;
+    const title = yt.getVideoData().title; if (title) touchRecent(ytVid, {title});
+  }
+  function renderRecent() {
+    const list = recent(); const ul = $('recent'); ul.innerHTML = '';
+    $('recentEmpty').style.display = list.length ? 'none' : 'block';
+    for (const r of list) {
+      const li = document.createElement('li');
+      const span = document.createElement('span'); span.textContent = r.title || r.id;
+      const small = document.createElement('small'); small.textContent = fmt(r.t) + (r.a != null ? ' · loop ' + fmt(r.a) + '–' + fmt(r.b) : '');
+      const open = document.createElement('button'); open.textContent = '開啟'; open.onclick = () => { $('url').value = 'https://youtu.be/' + r.id; openYT(r.id); };
+      const del = document.createElement('button'); del.textContent = '✕'; del.onclick = () => { save('recent', recent().filter(x => x.id !== r.id)); renderRecent(); };
+      li.append(span, small, open, del); ul.appendChild(li);
+    }
+  }
+  setInterval(saveRecent, 5000);
+  window.addEventListener('pagehide', saveRecent);
+  document.addEventListener('visibilitychange', () => { if (document.hidden) saveRecent(); });
+
+  // ---------- 來源輸入 ----------
+  function loadFromInput() {
+    const p = parseYT($('url').value);
+    if (!p) { say('看不懂這個網址，請貼 YouTube 影片網址'); return; }
+    $('url').blur(); openYT(p.id, p.t);
+  }
+  $('loadBtn').onclick = loadFromInput;
+  $('url').addEventListener('keydown', e => { if (e.key === 'Enter') { e.preventDefault(); loadFromInput(); } });
+  $('file').addEventListener('change', e => { const f = e.target.files[0]; if (f) openFile(f); e.target.value = ''; });
+
+  // ---------- 設定 ----------
+  function renderCfg() {
+    $('step').value = cfg.step; $('speeds').value = cfg.speeds.join(', '); $('preroll').value = cfg.preroll; $('touchVideo').checked = cfg.touchVideo;
+    $('lbBack').textContent = '倒退 ' + cfg.step + ' 秒'; $('lbFwd').textContent = '前進 ' + cfg.step + ' 秒';
+  }
+  $('step').onchange = () => { const v = +$('step').value; if (v > 0) cfg.step = v; save('cfg', cfg); renderCfg(); };
+  $('preroll').onchange = () => { const v = +$('preroll').value; cfg.preroll = v >= 0 ? v : 0; save('cfg', cfg); renderCfg(); };
+  $('speeds').onchange = () => {
+    const list = $('speeds').value.split(/[,，\s]+/).map(Number).filter(x => x >= 0.1 && x <= 4);
+    if (list.length) { cfg.speeds = list; speedIdx = 0; applyRate(); }
+    save('cfg', cfg); renderCfg();
+  };
+  $('touchVideo').onchange = () => { cfg.touchVideo = $('touchVideo').checked; save('cfg', cfg); applyShield(); };
+
+  renderCfg(); renderKeys(); renderRecent(); updateLoopUI(); drawBar();
+
+  // 網址帶 ?v=影片ID 可直接開啟；否則接著上次的影片
+  const qs = new URLSearchParams(location.search).get('v');
+  const startId = (qs && parseYT(qs)) ? parseYT(qs).id : load('last', null);
+  if (startId) { $('url').value = 'https://youtu.be/' + startId; openYT(startId); }
+})();
+</script>
+</body>
+</html>

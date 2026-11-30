@@ -10,6 +10,7 @@
 | `score-video/` | 樂譜 × 演奏影片對照 | https://joycelee0326.github.io/my-tool/score-video/ |
 | `sight-reading/` | 揚琴視奏練習產生器 | https://joycelee0326.github.io/my-tool/sight-reading/ |
 | `concerts/` | 音樂會搶票資訊欄 | https://joycelee0326.github.io/my-tool/concerts/ |
+| `transcribe/` | 採譜播放器（踏板控制） | https://joycelee0326.github.io/my-tool/transcribe/ |
 
 ## 新增一個工具
 
@@ -28,3 +29,7 @@
 ## 更新樂譜對照工具時
 
 `score-video/sw.js` 會把檔案存起來供離線使用。改了 `score-video/` 裡的檔案以後，把 `sw.js` 第一行的版本號加 1（例如 `my-tool-score-video-v1` → `v2`），手機上的版本才會更新。
+
+## 採譜播放器的踏板
+
+`transcribe/` 用鍵盤按鍵控制，任何藍牙鍵盤或模擬成鍵盤的踏板都能用。預設按鍵：← 倒退、空白鍵 播放／暫停、→ 前進、S 速度循環、L loop（A → B → 取消）。按鍵可在頁面的「設定 → 按鍵對應」裡改。
