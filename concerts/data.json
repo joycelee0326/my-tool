@@ -1,20 +1,20 @@
 {
- "generated": "2026-11-30T22:49+08:00",
+ "generated": "2026-12-01T07:46+08:00",
  "sources": {
   "OPENTIX": {
    "ok": true,
    "count": 421,
-   "updated": "2026-11-30T22:49+08:00"
+   "updated": "2026-12-01T07:46+08:00"
   },
   "KKTIX": {
    "ok": true,
    "count": 0,
-   "updated": "2026-11-30T22:49+08:00"
+   "updated": "2026-12-01T07:46+08:00"
   },
   "Blue Note Taipei": {
    "ok": true,
    "count": 18,
-   "updated": "2026-11-30T22:49+08:00"
+   "updated": "2026-12-01T07:46+08:00"
   }
  },
  "events": [
