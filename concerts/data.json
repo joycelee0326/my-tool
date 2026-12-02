@@ -1,20 +1,20 @@
 {
- "generated": "2026-12-02T06:10+08:00",
+ "generated": "2026-12-02T16:19+08:00",
  "sources": {
   "OPENTIX": {
    "ok": true,
-   "count": 429,
-   "updated": "2026-12-02T06:10+08:00"
+   "count": 432,
+   "updated": "2026-12-02T16:19+08:00"
   },
   "KKTIX": {
    "ok": true,
    "count": 0,
-   "updated": "2026-12-02T06:10+08:00"
+   "updated": "2026-12-02T16:19+08:00"
   },
   "Blue Note Taipei": {
    "ok": true,
    "count": 18,
-   "updated": "2026-12-02T06:10+08:00"
+   "updated": "2026-12-02T16:19+08:00"
   }
  },
  "events": [
@@ -3061,7 +3061,7 @@
    "id": "2121093656151228417",
    "title": "《六迴・間奏 The 6th Intermezzi》",
    "url": "https://www.opentix.life/event/2121093656151228417",
-   "image": "https://s3.resource.opentix.life/upload/program/179481198028422Qnks376k.png",
+   "image": "https://s3.resource.opentix.life/upload/program/1796195064353rkO1qWztsx.png",
    "organizer": "好聲樂集室內樂團",
    "venue": "台北生技園區多功能廳",
    "desc": "地點:台北生技園區多功能廳,主辦單位:好聲樂集室內樂團,《六迴・間奏 The 6th Intermezzi》好聲新星X吳庭毓與好聲樂集室內樂團歲末音樂會本場音樂會為《六迴・間奏 The 6th Intermezzi》系列音樂會首場，特別邀請本屆「好聲之星音樂大賽」三位得獎者：詹欣嬡、王亭驊、陳采晞擔任協奏者，於上半場與由吳庭毓老師帶領好聲樂集室內樂團共同演出三首經典協奏曲，提供青年音樂家與樂團合作的寶貴舞台經驗，",
@@ -3699,6 +3699,23 @@
    "onSale": "2026-05-15T12:00+08:00",
    "price": "500–2200",
    "city": "臺北市",
+   "source": "OPENTIX",
+   "genre": "古典",
+   "niuer": false
+  },
+  {
+   "id": "2125781856103006209",
+   "title": "烈焰與幻影 – 黃佳瑩鋼琴獨奏會",
+   "url": "https://www.opentix.life/event/2125781856103006209",
+   "image": "https://s3.resource.opentix.life/upload/program/17956607331853CkdnUENw8.jpeg",
+   "organizer": "黃佳瑩",
+   "venue": "臺中國家歌劇院小劇場",
+   "desc": "地點:臺中國家歌劇院小劇場,主辦單位:黃佳瑩,《烈焰與幻影》以不同時期的鋼琴作品為經緯，描繪音樂在力量、情感與色彩之間的流轉。史克里亞賓《左手前奏曲與夜曲》，作品9，以左手獨奏呈現豐富的旋律與和聲層次，在細膩的音響變化中，流露深沉而詩意的浪漫情懷。貝多芬《F小調第二十三號鋼琴奏鳴曲》，作品57，別名《熱情》（Appassionata），以強烈的戲劇張力、鮮明的節奏與奔放的情感，展現作曲家對鋼琴表現力的探",
+   "start": "2026-12-29T19:00+08:00",
+   "end": "2026-12-29T20:30+08:00",
+   "onSale": "2026-12-02T12:00+08:00",
+   "price": "400",
+   "city": "臺中市",
    "source": "OPENTIX",
    "genre": "古典",
    "niuer": false
@@ -5475,7 +5492,7 @@
    "id": "2121161903505502208",
    "title": "《六迴・間奏 The 6th Intermezzi》",
    "url": "https://www.opentix.life/event/2121161903505502208",
-   "image": "https://s3.resource.opentix.life/upload/program/1794888327134DjQ2j2uY0w.png",
+   "image": "https://s3.resource.opentix.life/upload/program/17961950929656vesX1GExj.png",
    "organizer": "好聲樂集室內樂團",
    "venue": "誠品表演廳",
    "desc": "地點:誠品表演廳,主辦單位:好聲樂集室內樂團,《六迴・間奏 The 6th Intermezzi》好聲青弦 2027 新年音樂會琴聲迴盪，刻劃時光印記；樂章交織，淬鍊六載歲月。 邁入第六個年頭，好聲青少年弦樂團與音樂總監吳庭毓特別呈獻台灣樂壇鮮少演出、義大利晚期浪漫派大師博西（M. E. Bossi）的六樂章名作《高多尼間奏曲》（Intermezzi Goldoniani, Op. 127）。博西將義大",
@@ -5605,6 +5622,23 @@
    "city": "臺中市",
    "source": "OPENTIX",
    "genre": "古典",
+   "niuer": false
+  },
+  {
+   "id": "2126141164560220161",
+   "title": "薩氏夫妻 —【光境・四季】 陳力鋒、黃珮涵的聲影詩篇",
+   "url": "https://www.opentix.life/event/2126141164560220161",
+   "image": "https://s3.resource.opentix.life/upload/program/1795763469363cXVmChPXgn.jpeg",
+   "organizer": "MIT米特薩克斯風重奏團",
+   "venue": "國家兩廳院演奏廳",
+   "desc": "地點:國家兩廳院演奏廳,主辦單位:MIT米特薩克斯風重奏團,【節目介紹】▎音樂不僅是時間的藝術，更是光影與聲響交織的感官旅程...繼 2026年初《薩氏夫妻－頂尖對決》演出獲得熱烈迴響後，2027 年陳力鋒與黃珮涵再度攜手，旨在完整呈現麥斯．里希特（Max Richter）劃時代的改編鉅作。本計畫首度將《四季》以薩克斯風家族的不同管制音色完整演繹，透過高音、中音與次中音薩克斯風的靈活變換，將韋瓦第經典的骨架與現代極簡",
+   "start": "2027-02-13T14:30+08:00",
+   "end": "2027-02-13T16:00+08:00",
+   "onSale": "2026-12-07T12:00+08:00",
+   "price": "500–1500",
+   "city": "臺北市",
+   "source": "OPENTIX",
+   "genre": "其他",
    "niuer": false
   },
   {
@@ -5815,7 +5849,7 @@
    "id": "2107086391514165249",
    "title": "2027TIFA 假聲男高音雅各．奧林斯基《#LetsBaRock》",
    "url": "https://www.opentix.life/event/2107086391514165249",
-   "image": "https://s3.resource.opentix.life/upload/program/1794983065533Nh6ILA7Nme.png",
+   "image": "https://s3.resource.opentix.life/upload/program/1796176179380Hqn3ctSt1s.jpeg",
    "organizer": "國家表演藝術中心國家兩廳院",
    "venue": "國家音樂廳",
    "desc": "地點:國家音樂廳,主辦單位:國家表演藝術中心國家兩廳院,這次不一樣！征服 Gen Z 的超人氣美聲男神，跨界玩轉巴洛克被譽為「天使之聲」的假聲男高音雅各．奧林斯基，以多變音色、寬廣音域與驚人舞臺魅力風靡全球。他也是一位時尚品牌模特兒、技藝精湛的霹靂舞者，不僅坐擁全球數十萬社群粉絲，更獲邀與饒舌巨星A$AP Rocky合作，並曾登上巴黎奧運開幕式。《每日電訊報》盛讚他是「首位征服Ｚ世代的歌劇巨星」。 這次來臺，奧",
@@ -6163,6 +6197,23 @@
    "end": "2027-03-13T15:55+08:00",
    "onSale": "2026-12-01T12:00+08:00",
    "price": "600–2000",
+   "city": "臺北市",
+   "source": "OPENTIX",
+   "genre": "古典",
+   "niuer": false
+  },
+  {
+   "id": "2123354658994851840",
+   "title": "【2027 TSO 名家系列】艾爾茲、莫瑟與TSO",
+   "url": "https://www.opentix.life/event/2123354658994851840",
+   "image": "https://s3.resource.opentix.life/upload/program/17949071465504qGFZ6zmaD.jpeg",
+   "organizer": "臺北市立交響樂團",
+   "venue": "臺北市中山堂中正廳",
+   "desc": "地點:臺北市中山堂中正廳,主辦單位:臺北市立交響樂團,【演出者】指揮：歐拉里．艾爾茲 Olari Elts, Conductor 大提琴：約翰尼斯．莫瑟 Johannes Moser, Cello 臺北市立交響樂團 Taipei Symphony Orchestra 【演出曲目】圖爾：《風暴之咒》（臺灣首演）Erkki-Sven Tüür: \"Incantation of Temp",
+   "start": "2027-03-13T14:30+08:00",
+   "end": "2027-03-13T16:10+08:00",
+   "onSale": "2026-12-04T14:00+08:00",
+   "price": "300–1200",
    "city": "臺北市",
    "source": "OPENTIX",
    "genre": "古典",
