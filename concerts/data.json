@@ -1,108 +1,23 @@
 {
- "generated": "2026-12-02T16:19+08:00",
+ "generated": "2026-12-03T02:05+08:00",
  "sources": {
   "OPENTIX": {
    "ok": true,
-   "count": 432,
-   "updated": "2026-12-02T16:19+08:00"
+   "count": 427,
+   "updated": "2026-12-03T02:05+08:00"
   },
   "KKTIX": {
    "ok": true,
    "count": 0,
-   "updated": "2026-12-02T16:19+08:00"
+   "updated": "2026-12-03T02:05+08:00"
   },
   "Blue Note Taipei": {
    "ok": true,
    "count": 18,
-   "updated": "2026-12-02T16:19+08:00"
+   "updated": "2026-12-03T02:05+08:00"
   }
  },
  "events": [
-  {
-   "id": "2089646348479619073",
-   "title": "東西古今．四方遊藝—大鍵琴與絲竹之藝響世界",
-   "url": "https://www.opentix.life/event/2089646348479619073",
-   "image": "https://s3.resource.opentix.life/upload/program/1788097913943a9UjMECiER.jpeg",
-   "organizer": "曉韵古樂團",
-   "venue": "國家兩廳院演奏廳",
-   "desc": "地點:國家兩廳院演奏廳,臺中國家歌劇院小劇場,主辦單位:曉韵古樂團,以古為舟，以創為帆；四方遊藝，創響未來。2026年【東西古今・四方遊藝－大鍵琴與絲竹之藝響世界】由曉韵古樂團團長暨大鍵琴家蔡佳璇籌畫，攜手國內頂尖絲竹演奏家－古箏郭靖沐、琵琶黃立騰、笛／簫熊仁岳等一同演出，並邀請獲獎無數的台、美作曲家－潘皇龍、陳士惠、熊仁岳、Rob McClure、Christopher Walczak等創作新曲。從東西古曲獨奏乃至當代室內",
-   "start": "2026-12-01T19:30+08:00",
-   "end": "2026-12-06T16:30+08:00",
-   "onSale": "2026-08-26T12:00+08:00",
-   "price": "500–800",
-   "city": "臺北市",
-   "source": "OPENTIX",
-   "genre": "國樂",
-   "niuer": false
-  },
-  {
-   "id": "2113200035579109377",
-   "title": "《繾綣足尖》非典交響管樂團",
-   "url": "https://www.opentix.life/event/2113200035579109377",
-   "image": "https://s3.resource.opentix.life/upload/program/1792826445855DpCTdGFNEY.jpeg",
-   "organizer": "非典交響管樂團",
-   "venue": "新北市藝文中心演藝廳",
-   "desc": "地點:新北市藝文中心演藝廳,主辦單位:非典交響管樂團,繾綣足尖｜Melodies on Pointe 旋律流轉，舞步翩然。輕巧跳躍的音符、舒展綿延的樂句，讓芭蕾的身姿與步伐在聆聽中浮現。Xymphonia Wind Ensemble 本季以《繾綣足尖》為題，演繹德里布、哈察都量、蕭士塔高維契與柴可夫斯基的芭蕾音樂，以管樂與擊樂交織的聲響，呈現旋律之美、靈巧律動與豐富的戲劇表情。 在這場音樂會",
-   "start": "2026-12-02T19:30+08:00",
-   "end": "2026-12-02T21:30+08:00",
-   "onSale": "2026-10-25T12:00+08:00",
-   "price": "150–250",
-   "city": "新北市",
-   "source": "OPENTIX",
-   "genre": "古典",
-   "niuer": false
-  },
-  {
-   "id": "2112902424228806657",
-   "title": "暴風雨、詩人、夢～美國作曲家 Hoiby 的聲樂宇宙",
-   "url": "https://www.opentix.life/event/2112902424228806657",
-   "image": "https://s3.resource.opentix.life/upload/program/1792589759210Cpo1QfYnSM.jpeg",
-   "organizer": "中華民國聲樂家協會",
-   "venue": "國家兩廳院演奏廳",
-   "desc": "地點:國家兩廳院演奏廳,主辦單位:中華民國聲樂家協會,2026年適逢美國新浪漫主義作曲大師李·霍伊比（Lee Hoiby, 1926–2011）百年誕辰。在當代音樂追求前衛實驗的浪潮中，霍伊比始終堅持讓音樂回歸心靈，以雋永旋律與深厚文學底蘊，開創出獨樹一幟的「可歌唱現代性」。本場紀念音樂會上半場精選霍伊比深刻融合文學的經典藝術歌曲，包含題獻給傳奇女高音普萊絲的《Songs for Leontyne》、取材自惠特",
-   "start": "2026-12-02T19:30+08:00",
-   "end": "2026-12-02T21:30+08:00",
-   "onSale": "2026-10-22T12:00+08:00",
-   "price": "600–1000",
-   "city": "臺北市",
-   "source": "OPENTIX",
-   "genre": "古典",
-   "niuer": false
-  },
-  {
-   "id": "2089194355117297665",
-   "title": "威斯培衛大提琴獨奏會",
-   "url": "https://www.opentix.life/event/2089194355117297665",
-   "image": "https://s3.resource.opentix.life/upload/program/1786937531850iYD1YrixH4.jpeg",
-   "organizer": "台灣愛樂協會 (04)22603977、AMA 亞藝藝術",
-   "venue": "國家音樂廳",
-   "desc": "地點:國家音樂廳,主辦單位:台灣愛樂協會 (04)22603977、AMA 亞藝藝術,—— 荷蘭大提琴巨匠 威斯培衛 （Pieter Wispelwey） —— 「既雄辯又充滿啟發性」 —— 《紐約時報》 「真正的探索之旅」—— 《留聲機雜誌》 「頂級演出」—— 《The Strad》弦樂期刊 「頂尖的洞察力」—— Classics Today 在當代大提琴家裡，",
-   "start": "2026-12-02T19:30+08:00",
-   "end": "2026-12-02T21:30+08:00",
-   "onSale": "2026-08-24T12:00+08:00",
-   "price": "600–2800",
-   "city": "臺北市",
-   "source": "OPENTIX",
-   "genre": "古典",
-   "niuer": false
-  },
-  {
-   "id": "1992891801301155841",
-   "title": "【2026 TSO 首席指揮】里柏瑞契、喬瑟芙維琪與TSO",
-   "url": "https://www.opentix.life/event/1992891801301155841",
-   "image": "https://s3.resource.opentix.life/upload/program/1791267843747ZyMvgolKT7.jpeg",
-   "organizer": "臺北市立交響樂團",
-   "venue": "臺北市中山堂中正廳",
-   "desc": "地點:臺北市中山堂中正廳,主辦單位:臺北市立交響樂團,首席指揮里柏瑞契與小提琴家喬瑟芙維琪再度合作TSO以第二號小提琴協奏曲，再現齊瑪諾夫斯基傳奇！交響詩《唐璜》震撼開場，展現里柏瑞契身為理查．史特勞斯協會主席的權威詮釋下半場則呈現匈牙利作曲家巴爾托克代表作管弦樂協奏曲與TSO一同突破框架，呈現多元聲音！ 【音樂會簡介】繼2023年與TSO叫好又叫座的亞當斯《雪赫拉莎德2》亞洲首演，2018費雪獎得主",
-   "start": "2026-12-02T19:30+08:00",
-   "end": "2026-12-02T21:10+08:00",
-   "onSale": "2025-11-28T14:00+08:00",
-   "price": "300–1200",
-   "city": "臺北市",
-   "source": "OPENTIX",
-   "genre": "古典",
-   "niuer": false
-  },
   {
    "id": "bluenote-tai-bei-lan-diao-zhou-san-te-yan-jue-shi-nu-peng-you-8-1202",
    "source": "Blue Note Taipei",
@@ -837,6 +752,23 @@
    "city": "臺北市",
    "source": "OPENTIX",
    "genre": "古典",
+   "niuer": false
+  },
+  {
+   "id": "2089646348479619073",
+   "title": "東西古今．四方遊藝—大鍵琴與絲竹之藝響世界",
+   "url": "https://www.opentix.life/event/2089646348479619073",
+   "image": "https://s3.resource.opentix.life/upload/program/1788097913943a9UjMECiER.jpeg",
+   "organizer": "曉韵古樂團",
+   "venue": "臺中國家歌劇院小劇場",
+   "desc": "地點:臺中國家歌劇院小劇場,主辦單位:曉韵古樂團,以古為舟，以創為帆；四方遊藝，創響未來。2026年【東西古今・四方遊藝－大鍵琴與絲竹之藝響世界】由曉韵古樂團團長暨大鍵琴家蔡佳璇籌畫，攜手國內頂尖絲竹演奏家－古箏郭靖沐、琵琶黃立騰、笛／簫熊仁岳等一同演出，並邀請獲獎無數的台、美作曲家－潘皇龍、陳士惠、熊仁岳、Rob McClure、Christopher Walczak等創作新曲。從東西古曲獨奏乃至當代室內",
+   "start": "2026-12-06T14:30+08:00",
+   "end": "2026-12-06T16:30+08:00",
+   "onSale": "2026-08-26T12:00+08:00",
+   "price": "500–800",
+   "city": "臺中市",
+   "source": "OPENTIX",
+   "genre": "國樂",
    "niuer": false
   },
   {
@@ -5186,7 +5118,7 @@
    "id": "2121132543939026945",
    "title": "碎影．海聲．人間",
    "url": "https://www.opentix.life/event/2121132543939026945",
-   "image": "https://s3.resource.opentix.life/upload/program/1794552347126KWyU2Yj9yY.png",
+   "image": "https://s3.resource.opentix.life/upload/program/1796214696380T42WLuhtgu.png",
    "organizer": "城市擊樂團",
    "venue": "大東文化藝術中心",
    "desc": "地點:大東文化藝術中心,主辦單位:城市擊樂團,🎼【活動資訊】演出名稱｜《碎影．海聲．人間》演出時間｜2027年01月23日（六）19：30演出地點｜高雄市政府文化局大東文化藝術中心委託作曲｜應廣儀 教授指 揮｜曾意鈞 演出團體｜城市管樂團⚑全新管樂作品《港都風情》「世界首演」本場節目將邀請國內知名作曲家中山大學音樂學系應廣儀教授攜手城市管樂團呈現全新管樂作品《港都風情》並進行「世界首演」，",
@@ -6197,23 +6129,6 @@
    "end": "2027-03-13T15:55+08:00",
    "onSale": "2026-12-01T12:00+08:00",
    "price": "600–2000",
-   "city": "臺北市",
-   "source": "OPENTIX",
-   "genre": "古典",
-   "niuer": false
-  },
-  {
-   "id": "2123354658994851840",
-   "title": "【2027 TSO 名家系列】艾爾茲、莫瑟與TSO",
-   "url": "https://www.opentix.life/event/2123354658994851840",
-   "image": "https://s3.resource.opentix.life/upload/program/17949071465504qGFZ6zmaD.jpeg",
-   "organizer": "臺北市立交響樂團",
-   "venue": "臺北市中山堂中正廳",
-   "desc": "地點:臺北市中山堂中正廳,主辦單位:臺北市立交響樂團,【演出者】指揮：歐拉里．艾爾茲 Olari Elts, Conductor 大提琴：約翰尼斯．莫瑟 Johannes Moser, Cello 臺北市立交響樂團 Taipei Symphony Orchestra 【演出曲目】圖爾：《風暴之咒》（臺灣首演）Erkki-Sven Tüür: \"Incantation of Temp",
-   "start": "2027-03-13T14:30+08:00",
-   "end": "2027-03-13T16:10+08:00",
-   "onSale": "2026-12-04T14:00+08:00",
-   "price": "300–1200",
    "city": "臺北市",
    "source": "OPENTIX",
    "genre": "古典",
