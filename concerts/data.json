@@ -1,37 +1,23 @@
 {
- "generated": "2026-12-03T02:05+08:00",
+ "generated": "2026-12-03T11:23+08:00",
  "sources": {
   "OPENTIX": {
    "ok": true,
-   "count": 427,
-   "updated": "2026-12-03T02:05+08:00"
+   "count": 429,
+   "updated": "2026-12-03T11:23+08:00"
   },
   "KKTIX": {
    "ok": true,
    "count": 0,
-   "updated": "2026-12-03T02:05+08:00"
+   "updated": "2026-12-03T11:23+08:00"
   },
   "Blue Note Taipei": {
    "ok": true,
    "count": 18,
-   "updated": "2026-12-03T02:05+08:00"
+   "updated": "2026-12-03T11:23+08:00"
   }
  },
  "events": [
-  {
-   "id": "bluenote-tai-bei-lan-diao-zhou-san-te-yan-jue-shi-nu-peng-you-8-1202",
-   "source": "Blue Note Taipei",
-   "title": "台北藍調 週三特演 爵士女朋友 | Girlfriend Quartet 1202",
-   "url": "https://www.bluenotetaipei.com/event-details/tai-bei-lan-diao-zhou-san-te-yan-jue-shi-nu-peng-you-8",
-   "start": "2026-12-02T21:00+08:00",
-   "end": "2026-12-02T23:00+08:00",
-   "venue": "Blue Note Taipei 台北藍調",
-   "city": "臺北市",
-   "organizer": "Blue Note Taipei",
-   "desc": "台灣優秀的女性音樂人非常多,「爵士女朋友」重奏團希望讓女性的力量與聲響在爵士音樂圈發光⋆⟢꙳ 本次演出將呈現爵士標準曲與原創編曲,邀請觀眾一起享受爵士樂的自由與奔放 .ᐟ [ 蔡子琪 Jenni Tsai | Flute ] [ 翁家怡 Grace Weng | Piano ] [ 王群婷 Refa Wang | Bass ] [ 林冠良 Doris Lin | Drums ]",
-   "genre": "爵士",
-   "niuer": false
-  },
   {
    "id": "2115713402716119041",
    "title": "2026嘉大樂集-歲末慶典",
@@ -1884,6 +1870,23 @@
    "niuer": false
   },
   {
+   "id": "2127967757282078721",
+   "title": "木石共鳴 演奏會",
+   "url": "https://www.opentix.life/event/2127967757282078721",
+   "image": "https://s3.resource.opentix.life/upload/program/179618193766880lIsjWGds.jpeg",
+   "organizer": "木石美學 / 石川",
+   "venue": "NOKE忠泰樂生活 3樓大階梯",
+   "desc": "地點:NOKE忠泰樂生活 3樓大階梯,主辦單位:木石美學 / 石川,木石國際文化有限公司,木石共鳴｜演奏會WoodStone Resonance鋼琴在樂團中展開，也為歌聲留下一席。藝術總監石川Albert Shi 以鋼琴帶領木石樂團，四把小提琴、低音提琴與爵士鼓共同呈現獨特的「微古典」風格，演奏西洋經典名曲。從鋼琴旋律展開，到弦樂與爵士節奏交織，觀眾可以自在聆聽、輕聲哼鳴，隨著熟悉的旋律自然加入歌聲。讓經典音樂與人們的相聚，成為日常生活的一部分。",
+   "start": "2026-12-16T14:30+08:00",
+   "end": "2026-12-29T16:30+08:00",
+   "onSale": "2026-12-03T09:00+08:00",
+   "price": "1600",
+   "city": "臺北市",
+   "source": "OPENTIX",
+   "genre": "爵士",
+   "niuer": false
+  },
+  {
    "id": "2109864523326427137",
    "title": "光與影之間：台灣與荷蘭的聲音對話",
    "url": "https://www.opentix.life/event/2109864523326427137",
@@ -2749,6 +2752,20 @@
    "city": "臺北市",
    "source": "OPENTIX",
    "genre": "古典",
+   "niuer": false
+  },
+  {
+   "id": "bluenote-tai-bei-lan-diao-zhou-yi-te-yan-lin-wei-sheng-ji-ta-san-zhong-zou-17-1221",
+   "source": "Blue Note Taipei",
+   "title": "台北藍調 週一特演 林煒盛吉他三重奏 | Lin WeiSheng Guitar Trio 1221",
+   "url": "https://www.bluenotetaipei.com/event-details/tai-bei-lan-diao-zhou-yi-te-yan-lin-wei-sheng-ji-ta-san-zhong-zou-17",
+   "start": "2026-12-21T21:00+08:00",
+   "end": "2026-12-21T23:00+08:00",
+   "venue": "Blue Note Taipei 台北藍調",
+   "city": "臺北市",
+   "organizer": "Blue Note Taipei",
+   "desc": "擅長演奏吉他與貝斯的爵士名家林煒盛 搭檔貝斯手紀安及鼓手Teemu 滿載爵士經典的吉他三重奏 精彩可期𓂃Famous bass/guitar player Lin Weisheng will perform popular jazz standards with Julian Wittich on bass, Teemu Mustonen on drums.",
+   "genre": "爵士",
    "niuer": false
   },
   {
@@ -3809,7 +3826,7 @@
    "id": "2122609284295954433",
    "title": "新北市交響樂團《金色樂章：維也納之夜》",
    "url": "https://www.opentix.life/event/2122609284295954433",
-   "image": "https://s3.resource.opentix.life/upload/program/1794904409749hBFYIFXoi6.jpeg",
+   "image": "https://s3.resource.opentix.life/upload/program/1796263389185wek4azyjIz.png",
    "organizer": "新北市交響樂團",
    "venue": "國家兩廳院演奏廳",
    "desc": "地點:國家兩廳院演奏廳,主辦單位:新北市交響樂團,今年跨年想來點不一樣的儀式感嗎？12月31日晚上，音樂總監廖嘉弘將與新北市交響樂團將把維也納的經典氛圍帶到國家兩廳院演奏廳，為大家帶來《金色樂章：維也納之夜》。 上半場以莫札特明快亮麗的《林茲》交響曲揭開序幕；下半場則精選「圓舞曲之王」小約翰·史特勞斯的五首舞曲——從俏皮輕快的《閒聊》與《狩獵》波卡舞曲，到華麗浪漫的《維也納糖果》與《南國玫瑰》圓舞",
@@ -4449,6 +4466,23 @@
    "city": "雲林縣",
    "source": "OPENTIX",
    "genre": "爵士",
+   "niuer": false
+  },
+  {
+   "id": "2125148215066382337",
+   "title": "2027臺灣貝斯音樂節｜臺荷共製｜享象╳忠泰樂生活",
+   "url": "https://www.opentix.life/event/2125148215066382337",
+   "image": "https://s3.resource.opentix.life/upload/program/1796006677854c5hcHg2Y1i.png",
+   "organizer": "音象表演藝術有限公司",
+   "venue": "NOKE忠泰樂生活 3樓大階梯",
+   "desc": "地點:NOKE忠泰樂生活 3樓大階梯,主辦單位:音象表演藝術有限公司,從一顆高麗菜出發，聽見臺灣與荷蘭的城市節奏！為什麼臺荷共製的貝斯音樂節，竟然從高麗菜開始？一顆高麗菜，能和BASS產生什麼關係？臺灣與荷蘭，又如何透過音樂找到共同的生活節奏？2027 年 1/9 ㊅ ―1/17 ㊐「BASSROOTS 臺灣貝斯音樂節｜臺荷共製計畫」由NOKE忠泰樂生活與享象Rhythmscape 攜手推出，打破大眾對音樂節的想像。這ㄧ次，音",
+   "start": "2027-01-09T19:00+08:00",
+   "end": "2027-01-17T14:20+08:00",
+   "onSale": "2026-12-03T10:00+08:00",
+   "price": "500",
+   "city": "臺北市",
+   "source": "OPENTIX",
+   "genre": "其他",
    "niuer": false
   },
   {
@@ -7215,7 +7249,7 @@
    "desc": "地點:國家音樂廳,主辦單位:國家表演藝術中心國家交響樂團,西貝流士取材自芬蘭民族史詩《卡列瓦拉》寫成《傳說》交響詩組曲，其中以騎士雷敏凱能的冒險和愛情為主軸，透過寫意的手法，展現了作曲家特有的冷冽、卻迷人的音樂魅力。相較之下，理查．史特勞斯則是以華麗的管絃樂色彩、以及纖細的音樂氣質而著稱，他的藝術歌曲更是融合了敏銳的心思，蘊含回味無窮的神韻。立陶宛女高音葛里戈里恩以極具感染力的音色，被讚譽為當今國際歌劇舞臺上最出色",
    "start": "2027-06-05T14:30+08:00",
    "end": "2027-06-05T16:30+08:00",
-   "onSale": "2026-10-04T00:00+08:00",
+   "onSale": "2027-04-01T12:00+08:00",
    "price": "500–4800",
    "city": "臺北市",
    "source": "OPENTIX",
