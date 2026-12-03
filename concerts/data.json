@@ -1,54 +1,23 @@
 {
- "generated": "2026-12-03T20:59+08:00",
+ "generated": "2026-12-04T06:02+08:00",
  "sources": {
   "OPENTIX": {
    "ok": true,
-   "count": 429,
-   "updated": "2026-12-03T20:59+08:00"
+   "count": 424,
+   "updated": "2026-12-04T06:02+08:00"
   },
   "KKTIX": {
    "ok": true,
    "count": 0,
-   "updated": "2026-12-03T20:59+08:00"
+   "updated": "2026-12-04T06:02+08:00"
   },
   "Blue Note Taipei": {
    "ok": true,
    "count": 18,
-   "updated": "2026-12-03T20:59+08:00"
+   "updated": "2026-12-04T06:02+08:00"
   }
  },
  "events": [
-  {
-   "id": "2082655679489400833",
-   "title": "《共鳴．迴響》陳舒茗與蘇筱雯鋼琴二重奏音樂會",
-   "url": "https://www.opentix.life/event/2082655679489400833",
-   "image": "https://s3.resource.opentix.life/upload/program/1785378481134hagHu21ZgM.jpeg",
-   "organizer": "陳舒茗",
-   "venue": "臺中國家歌劇院小劇場",
-   "desc": "地點:臺中國家歌劇院小劇場,主辦單位:陳舒茗,音樂從來不是獨白，而是一場持續流動的交流。《Resonance & Reflection》既象徵雙鋼琴彼此映照、相互激盪的藝術關係，也寓意演奏者、作品與聽眾之間不斷延續的情感對話。 本場音樂會以雙鋼琴豐富的音色層次與細膩的對話性為核心，串聯橫跨不同文化與時代的經典作品。從舒伯特《Fantasia in F minor》內斂深刻的人文情懷揭開序幕，走入",
-   "start": "2026-12-03T19:30+08:00",
-   "end": "2026-12-03T21:00+08:00",
-   "onSale": "2026-09-01T12:00+08:00",
-   "price": "450",
-   "city": "臺中市",
-   "source": "OPENTIX",
-   "genre": "古典",
-   "niuer": false
-  },
-  {
-   "id": "bluenote-tai-bei-lan-diao-shou-zhou-zhou-si-fang-jing-xing-ji-ta-zhong-zou-tuan-4-1203",
-   "source": "Blue Note Taipei",
-   "title": "台北藍調 首週週四 方鏡興吉他重奏團 Mirror Jazz Guitar Trio | Every 1st Thursday 1203",
-   "url": "https://www.bluenotetaipei.com/event-details/tai-bei-lan-diao-shou-zhou-zhou-si-fang-jing-xing-ji-ta-zhong-zou-tuan-4",
-   "start": "2026-12-03T21:00+08:00",
-   "end": "2026-12-03T23:00+08:00",
-   "venue": "Blue Note Taipei 台北藍調",
-   "city": "臺北市",
-   "organizer": "Blue Note Taipei",
-   "desc": "每個月的首週週四夜 溫潤吉他重奏團 邀您品味輕鬆愜意 膾炙人口的爵士曲目 ᴇᴠᴇʀʏ 1ꜱᴛ ᴛʜᴜʀꜱᴅᴀʏ, ᴛʜᴇ ɢᴜɪᴛᴀʀ ᴇɴꜱᴇᴍʙʟᴇ ᴡɪʟʟ ᴘʟᴀʏ ᴍᴇʟʟᴏᴡ ꜰɪɴᴇ ᴛᴏɴᴇꜱ ᴀɴᴅ ᴘᴏᴘᴜʟᴀʀ ᴊᴀᴢᴢ ꜱᴏɴɢꜱ ᴏꜰ ᴀʟʟ ᴛɪᴍᴇ. [ 方鏡興 Mirror Fang | Guitar ] [ 鄭文鳳 Cheng Wen-Feng | Trumpet ] [ 許巽舜 Hsu Hsun Shun | Bass ] [ 謝騏隆 Ch",
-   "genre": "爵士",
-   "niuer": false
-  },
   {
    "id": "2089596437878657025",
    "title": "古典音樂台FM 97.7 跨越30致敬不朽 — 威斯培衛獨奏會",
@@ -2919,6 +2888,20 @@
    "city": "高雄市",
    "source": "OPENTIX",
    "genre": "古典",
+   "niuer": false
+  },
+  {
+   "id": "bluenote-tai-bei-lan-diao-sheng-dan-te-yan-pao-pao-gong-zhu-si-zhong-zou-1224",
+   "source": "Blue Note Taipei",
+   "title": "台北藍調 聖誕特演 泡泡公主四重奏 | Princess Rose Quartet 1224",
+   "url": "https://www.bluenotetaipei.com/event-details/tai-bei-lan-diao-sheng-dan-te-yan-pao-pao-gong-zhu-si-zhong-zou",
+   "start": "2026-12-24T21:00+08:00",
+   "end": "2026-12-24T23:00+08:00",
+   "venue": "Blue Note Taipei 台北藍調",
+   "city": "臺北市",
+   "organizer": "Blue Note Taipei",
+   "desc": "-JOIN US FOR A NIGHT OF JAZZ- ⊱ 藍調聖誕特選 ⊰ 由鋼琴手毛敏瑄領軍𓂃邀集樂壇好友演繹經典聖誕爵士歌曲 ୨୧ Blue Note Christmas Special, led by pianist Michelle Mao and friends, playing timeless Christmas jazz favorites.",
+   "genre": "爵士",
    "niuer": false
   },
   {
@@ -7493,70 +7476,6 @@
    "source": "OPENTIX",
    "genre": "古典",
    "niuer": false
-  },
-  {
-   "id": "2115713402716119041",
-   "title": "2026嘉大樂集-歲末慶典",
-   "url": "https://www.opentix.life/event/2115713402716119041",
-   "image": "https://s3.resource.opentix.life/upload/program/1794203949454IS0NmCGT4N.jpeg",
-   "organizer": "國立嘉義大學",
-   "venue": "",
-   "desc": "本場音樂會以「歲末慶典」為主題，邀請觀眾共赴一場融合古典優雅與歡慶氛圍的音樂饗宴。上半場以史特拉汶斯基《敦巴頓橡樹園》揭開序幕，展現新古典主義的獨特魅力；接續由莫札特《降E大調協奏交響曲》，特別邀請小提琴獨奏家謝士雲教授與中提琴獨奏家潘世洵教授攜手演出，呈現細膩動人的音樂對話。下半場由拉威爾《波麗露》帶來層層堆疊的聽覺震撼，隨後以《藍色多瑙河》、《風流寡婦》",
-   "start": null,
-   "end": null,
-   "onSale": null,
-   "source": "OPENTIX",
-   "genre": "古典",
-   "niuer": false,
-   "city": ""
-  },
-  {
-   "id": "2108039042834538497",
-   "title": "未完成｜唐律長笛合奏團42與排笛的深情對話｜張中立",
-   "url": "https://www.opentix.life/event/2108039042834538497",
-   "image": "https://s3.resource.opentix.life/upload/program/1791792193725HKFiuLOxD3.jpeg",
-   "organizer": "唐律長笛合奏團",
-   "venue": "",
-   "desc": "欣賞音樂的演奏在今日已是唾手可得的事，如何創新、如何提升水平以及如何抓住觀眾的視覺和聽覺，是演奏家們的大課題。唐律長笛合奏團時刻謹記，如何能有賞心悅目的曼妙演奏，讓觀眾的眼睛和耳朵，留在專屬於唐律的舞台上！清新脫俗的和聲、高低交融的合音，是唐律每場演出的堅持。此次「未完成」音樂會，主要發想在於呈現名家名作的全新面貌。基於長笛音色的本質，將平易近人又悅耳的樂曲",
-   "start": null,
-   "end": null,
-   "onSale": null,
-   "source": "OPENTIX",
-   "genre": "古典",
-   "niuer": false,
-   "city": ""
-  },
-  {
-   "id": "2092540916982927360",
-   "title": "2026台北愛樂合唱團音樂會《戰爭與和平》",
-   "url": "https://www.opentix.life/event/2092540916982927360",
-   "image": "https://s3.resource.opentix.life/upload/program/1788246426062VdBRUWzC3D.jpeg",
-   "organizer": "台北愛樂合唱團",
-   "venue": "",
-   "desc": "財團法人台北愛樂文教基金會,戰爭帶來破壞、痛苦與無辜的犧牲，而和平則是人類的渴望與追求。音樂是戰爭與和平之間的橋樑，它能抒發戰火痛苦、激發重生希望，唯有在和解與理解中，讓世代生命都能在和諧中茁壯成長。 《艾格蒙》序曲創作於1809年，作曲家貝多芬 (Ludwig van Beethoven，1770—1827）以強烈的情感與戲劇張力，鑄寫艾格蒙伯爵反抗專制統治的無畏勇氣，亦表",
-   "start": null,
-   "end": null,
-   "onSale": null,
-   "source": "OPENTIX",
-   "genre": "古典",
-   "niuer": false,
-   "city": ""
-  },
-  {
-   "id": "2081908884604575744",
-   "title": "四季翱翔",
-   "url": "https://www.opentix.life/event/2081908884604575744",
-   "image": "https://s3.resource.opentix.life/upload/program/1785200525092iC1LAEVq1a.jpeg",
-   "organizer": "CTSE中台灣薩克斯風室內樂團",
-   "venue": "",
-   "desc": "貓頭鷹SAX重奏團於2008年由楊宜嫣女士成立，因為當初組成團員為白天看診的醫師及夫人們，經常利用門診結束後晚上10~12點練習，像夜行神獸貓頭鷹一樣於晚上出沒，所以取名為「貓頭鷹SAX重奏團」，期許能像貓頭鷹一樣有智慧、機靈、善於應變的多元化表現。2011年至今聘請國立台灣交響樂團附設管樂團薩克斯風首席，東海大學及嘉義大學音樂系助理教授王裕文老師指導，以及",
-   "start": null,
-   "end": null,
-   "onSale": null,
-   "source": "OPENTIX",
-   "genre": "古典",
-   "niuer": false,
-   "city": ""
   }
  ]
 }
