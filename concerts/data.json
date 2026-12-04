@@ -1,125 +1,23 @@
 {
- "generated": "2026-12-04T19:28+08:00",
+ "generated": "2026-12-05T03:29+08:00",
  "sources": {
   "OPENTIX": {
    "ok": true,
-   "count": 454,
-   "updated": "2026-12-04T19:28+08:00"
+   "count": 450,
+   "updated": "2026-12-05T03:29+08:00"
   },
   "KKTIX": {
    "ok": true,
    "count": 0,
-   "updated": "2026-12-04T19:28+08:00"
+   "updated": "2026-12-05T03:29+08:00"
   },
   "Blue Note Taipei": {
    "ok": true,
    "count": 18,
-   "updated": "2026-12-04T19:28+08:00"
+   "updated": "2026-12-05T03:29+08:00"
   }
  },
  "events": [
-  {
-   "id": "2089596437878657025",
-   "title": "古典音樂台FM 97.7 跨越30致敬不朽 — 威斯培衛獨奏會",
-   "url": "https://www.opentix.life/event/2089596437878657025",
-   "image": "https://s3.resource.opentix.life/upload/program/1787033481005C8plnPnVqu.jpeg",
-   "organizer": "台灣愛樂協會 (04)22603977、AMA 亞藝藝術",
-   "venue": "臺中國家歌劇院中劇院",
-   "desc": "地點:臺中國家歌劇院中劇院,主辦單位:台灣愛樂協會 (04)22603977、AMA 亞藝藝術,台灣愛樂協會攜手古典音樂台FM 97.7，始終以最誠摯的心意邀請當代重要音樂家，為廣大的愛樂朋友帶來優質演出。古典音樂台FM 97.7持續推出優質節目，深耕中部地區樂迷，成立至今已走過三十個年頭。在這個意義非凡的2026年末，讓我們為樂迷獻上當今樂壇宗師演奏的重磅經典曲目——大提琴家威斯培衛，演出全本《巴赫無伴奏大提琴組曲》。—— 荷蘭大提琴巨匠 威斯培衛",
-   "start": "2026-12-04T19:00+08:00",
-   "end": "2026-12-04T22:00+08:00",
-   "onSale": "2026-08-24T12:00+08:00",
-   "price": "600–2800",
-   "city": "臺中市",
-   "source": "OPENTIX",
-   "genre": "古典",
-   "niuer": false
-  },
-  {
-   "id": "2087079903211335680",
-   "title": "韶光八秩──臺師大音樂系創系80週年音樂會",
-   "url": "https://www.opentix.life/event/2087079903211335680",
-   "image": "https://s3.resource.opentix.life/upload/program/1759216198795Xf2iitnXdY.jpeg",
-   "organizer": "國立臺灣師範大學",
-   "venue": "衛武營國家藝術文化中心音樂廳",
-   "desc": "地點:衛武營國家藝術文化中心音樂廳,國家音樂廳,主辦單位:國立臺灣師範大學,臺師大音樂系交響樂團每學期皆舉辦定期公演，致力於豐富國內音樂文化的內涵，呈現多元風格的音樂藝術，並啟發聽眾對音樂的探索與喜愛。 演出者：指揮｜陳美安 Mei-Ann Chen, conductor女高音｜簡曉琪 Hsiao-Chi Chien, soprano男高音｜侯宗佑 Tsung-Yu Hou, tenor男中音｜陳翰威 Han-Wei Ch",
-   "start": "2026-12-04T19:00+08:00",
-   "end": "2026-12-08T22:00+08:00",
-   "onSale": "2026-09-14T12:00+08:00",
-   "price": "200–1200",
-   "city": "高雄市",
-   "source": "OPENTIX",
-   "genre": "古典",
-   "niuer": false
-  },
-  {
-   "id": "2110290616615084033",
-   "title": "《半音—走入二十世紀》",
-   "url": "https://www.opentix.life/event/2110290616615084033",
-   "image": "https://s3.resource.opentix.life/upload/program/1791967362810uOPrNT5gjN.jpeg",
-   "organizer": "台北愛樂管弦樂團",
-   "venue": "台北愛樂暨梅哲音樂文化館",
-   "desc": "地點:台北愛樂暨梅哲音樂文化館,主辦單位:台北愛樂管弦樂團,台北愛樂室內樂坊,節目簡介《半音－走入二十世紀》以「Chroma（色彩／半音）」為核心概念，透過三位作曲家截然不同的語言，帶領聽眾走入二十世紀音樂誕生與轉變的瞬間。從德布西打破傳統和聲框架、以聲響描繪光影與流動開始，到史特拉汶斯基充滿節奏與結構張力的現代語法，再到楊納傑克晚年濃烈而私密的《親密書信》，整場音樂會不只是風格的展示，更是一場關於時代、情感與聲音解放的旅程。本場演出",
-   "start": "2026-12-04T19:30+08:00",
-   "end": "2026-12-04T21:30+08:00",
-   "onSale": "2026-10-21T12:00+08:00",
-   "price": "1000",
-   "city": "臺北市",
-   "source": "OPENTIX",
-   "genre": "古典",
-   "niuer": false
-  },
-  {
-   "id": "2107742568828895233",
-   "title": "經典長笛四重奏-吹響友誼的風",
-   "url": "https://www.opentix.life/event/2107742568828895233",
-   "image": "https://s3.resource.opentix.life/upload/program/1791885195218ZriB25OPW9.jpeg",
-   "organizer": "牧神潘長笛室內樂團",
-   "venue": "國家兩廳院演奏廳",
-   "desc": "地點:國家兩廳院演奏廳,主辦單位:牧神潘長笛室內樂團,「經典長笛四重奏」由四位經常活躍於台灣舞台、默契無間的音樂家組成，以清亮細膩的音色，展現音樂多變樣貌。本次演出以「吹響友誼的風」為題，象徵演奏家與鋼琴合作夥伴間深厚的情誼與藝術默契。曲目涵蓋雋永經典與當代原創，帶領聽眾感受長笛室內樂的純粹魅力。誠摯邀請您，在這股由默契與熱情交織的音符暖流中，共享一場動人的音樂饗宴。 演出曲目：1. C. McMic",
-   "start": "2026-12-04T19:30+08:00",
-   "end": "2026-12-04T21:30+08:00",
-   "onSale": "2026-10-15T08:00+08:00",
-   "price": "500–1000",
-   "city": "臺北市",
-   "source": "OPENTIX",
-   "genre": "古典",
-   "niuer": false
-  },
-  {
-   "id": "2103470334250921984",
-   "title": "北藝大2026秋冬系列《北藝大教授室內樂》",
-   "url": "https://www.opentix.life/event/2103470334250921984",
-   "image": "https://s3.resource.opentix.life/upload/program/1790082778098dRQG8LN3IG.png",
-   "organizer": "國立臺北藝術大學 音樂學系",
-   "venue": "國立臺北藝術大學音樂廳",
-   "desc": "地點:國立臺北藝術大學音樂廳,主辦單位:國立臺北藝術大學 音樂學系,國立臺北藝術大學,北藝大教授室內樂 TNUA Faculty Chamber Concert演出時間：2026年12月4日(五)19:30演出地點：國立臺北藝術大學音樂廳小提琴/張景婷、蘇顯達 中提琴/趙怡雯 大提琴/劉姝嫥、高炳坤 鋼琴/簡美玲北藝大音樂學系教授群攜手登台，以兩部跨越時代的室內樂經典作品，展現弦樂與鋼琴之間細膩而深刻的音樂對話。上半場演出柴科夫斯基《A小調鋼",
-   "start": "2026-12-04T19:30+08:00",
-   "end": "2026-12-04T21:30+08:00",
-   "onSale": "2026-10-01T12:00+08:00",
-   "price": "100",
-   "city": "臺北市",
-   "source": "OPENTIX",
-   "genre": "古典",
-   "niuer": false
-  },
-  {
-   "id": "2043639453032493057",
-   "title": "聽聽 彈談XX～至尊巴赫「舞韻」",
-   "url": "https://www.opentix.life/event/2043639453032493057",
-   "image": "https://s3.resource.opentix.life/upload/program/1782183366744q0GNNQbcgA.jpeg",
-   "organizer": "含光藝術工作室",
-   "venue": "衛武營國家藝術文化中心表演廳",
-   "desc": "地點:衛武營國家藝術文化中心表演廳,國家兩廳院演奏廳,主辦單位:含光藝術工作室,【節目介紹】2026年嶄新系列《至尊巴赫》，鋼琴家廖皎含以「音樂之父」約翰．塞巴斯蒂安．巴赫為核心主軸，回溯其奠定之音樂語彙與結構基礎，並梳理其對古典、浪漫乃至現代樂派作曲家的深遠影響。此系列不僅是對巴赫的致敬，更是一場穿越風格與時代的音樂思維探索。 2026年上半年首場《至尊巴赫～雙響》獲得熱烈迴響，廖皎含以鋼琴與大鍵琴雙重視角，呈現同一曲目在不同樂器上",
-   "start": "2026-12-04T19:30+08:00",
-   "end": "2026-12-19T16:30+08:00",
-   "onSale": "2026-04-24T12:00+08:00",
-   "price": "300–500",
-   "city": "高雄市",
-   "source": "OPENTIX",
-   "genre": "古典",
-   "niuer": false
-  },
   {
    "id": "2010907685806804993",
    "title": "巴洛克獨奏家樂團《倫敦巴赫》",
@@ -135,20 +33,6 @@
    "city": "臺中市",
    "source": "OPENTIX",
    "genre": "古典",
-   "niuer": false
-  },
-  {
-   "id": "bluenote-tai-bei-lan-diao-zhou-wu-te-yan-bian-xing-chong-jue-shi-le-tuan-2026-12-04-21-30-1204",
-   "source": "Blue Note Taipei",
-   "title": "台北藍調 週五特演 變形蟲爵士樂團 JMB | Every Friday",
-   "url": "https://www.bluenotetaipei.com/event-details/tai-bei-lan-diao-zhou-wu-te-yan-bian-xing-chong-jue-shi-le-tuan-2026-12-04-21-30",
-   "start": "2026-12-04T21:30+08:00",
-   "end": "2026-12-04T23:30+08:00",
-   "venue": "Blue Note Taipei 台北藍調",
-   "city": "臺北市",
-   "organizer": "Blue Note Taipei",
-   "desc": "變形蟲爵士樂團 Jazz Meta Band 成立多年 致力於爵士樂教育推廣的正典樂團 參與多次的國際性音樂節演出 成熟演繹各式風格的經典曲目 Over 2 decades playing together, been invited to perform at major local/international jazz festivals over years, the Jazz Meta Band has reached the level of maturity, i",
-   "genre": "爵士",
    "niuer": false
   },
   {
@@ -769,6 +653,23 @@
    "organizer": "Blue Note Taipei",
    "desc": "擅長演奏吉他與貝斯的爵士名家林煒盛 搭檔貝斯手紀安及鼓手Teemu 滿載爵士經典的吉他三重奏 精彩可期𓂃Famous bass/guitar player Lin Weisheng will perform popular jazz standards with Julian Wittich on bass, Teemu Mustonen on drums.",
    "genre": "爵士",
+   "niuer": false
+  },
+  {
+   "id": "2087079903211335680",
+   "title": "韶光八秩──臺師大音樂系創系80週年音樂會",
+   "url": "https://www.opentix.life/event/2087079903211335680",
+   "image": "https://s3.resource.opentix.life/upload/program/1759216198795Xf2iitnXdY.jpeg",
+   "organizer": "國立臺灣師範大學",
+   "venue": "國家音樂廳",
+   "desc": "地點:國家音樂廳,主辦單位:國立臺灣師範大學,臺師大音樂系交響樂團每學期皆舉辦定期公演，致力於豐富國內音樂文化的內涵，呈現多元風格的音樂藝術，並啟發聽眾對音樂的探索與喜愛。 演出者：指揮｜陳美安 Mei-Ann Chen, conductor女高音｜簡曉琪 Hsiao-Chi Chien, soprano男高音｜侯宗佑 Tsung-Yu Hou, tenor男中音｜陳翰威 Han-Wei Ch",
+   "start": "2026-12-08T19:30+08:00",
+   "end": "2026-12-08T22:00+08:00",
+   "onSale": "2026-09-14T12:00+08:00",
+   "price": "200–1200",
+   "city": "臺北市",
+   "source": "OPENTIX",
+   "genre": "古典",
    "niuer": false
   },
   {
@@ -2102,6 +2003,23 @@
    "niuer": false
   },
   {
+   "id": "2043639453032493057",
+   "title": "聽聽 彈談XX～至尊巴赫「舞韻」",
+   "url": "https://www.opentix.life/event/2043639453032493057",
+   "image": "https://s3.resource.opentix.life/upload/program/1782183366744q0GNNQbcgA.jpeg",
+   "organizer": "含光藝術工作室",
+   "venue": "國家兩廳院演奏廳",
+   "desc": "地點:國家兩廳院演奏廳,主辦單位:含光藝術工作室,【節目介紹】2026年嶄新系列《至尊巴赫》，鋼琴家廖皎含以「音樂之父」約翰．塞巴斯蒂安．巴赫為核心主軸，回溯其奠定之音樂語彙與結構基礎，並梳理其對古典、浪漫乃至現代樂派作曲家的深遠影響。此系列不僅是對巴赫的致敬，更是一場穿越風格與時代的音樂思維探索。 2026年上半年首場《至尊巴赫～雙響》獲得熱烈迴響，廖皎含以鋼琴與大鍵琴雙重視角，呈現同一曲目在不同樂器上",
+   "start": "2026-12-19T14:30+08:00",
+   "end": "2026-12-19T16:30+08:00",
+   "onSale": "2026-04-24T12:00+08:00",
+   "price": "300–500",
+   "city": "臺北市",
+   "source": "OPENTIX",
+   "genre": "古典",
+   "niuer": false
+  },
+  {
    "id": "2042410972148166657",
    "title": "楊千瑩／巴哈平均律全集（三）聖誕與預言",
    "url": "https://www.opentix.life/event/2042410972148166657",
@@ -3157,6 +3075,20 @@
    "city": "臺北市",
    "source": "OPENTIX",
    "genre": "古典",
+   "niuer": false
+  },
+  {
+   "id": "bluenote-tai-bei-lan-diao-zhou-wu-te-yan-bian-xing-chong-jue-shi-le-tuan-2026-12-25-21-30-1225",
+   "source": "Blue Note Taipei",
+   "title": "台北藍調 週五特演 變形蟲爵士樂團 JMB | Every Friday",
+   "url": "https://www.bluenotetaipei.com/event-details/tai-bei-lan-diao-zhou-wu-te-yan-bian-xing-chong-jue-shi-le-tuan-2026-12-25-21-30",
+   "start": "2026-12-25T21:30+08:00",
+   "end": "2026-12-25T23:30+08:00",
+   "venue": "Blue Note Taipei 台北藍調",
+   "city": "臺北市",
+   "organizer": "Blue Note Taipei",
+   "desc": "變形蟲爵士樂團 Jazz Meta Band 成立多年 致力於爵士樂教育推廣的正典樂團 參與多次的國際性音樂節演出 成熟演繹各式風格的經典曲目 Over 2 decades playing together, been invited to perform at major local/international jazz festivals over years, the Jazz Meta Band has reached the level of maturity, i",
+   "genre": "爵士",
    "niuer": false
   },
   {
