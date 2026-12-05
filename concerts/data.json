@@ -1,20 +1,20 @@
 {
- "generated": "2026-12-05T20:52+08:00",
+ "generated": "2026-12-06T02:59+08:00",
  "sources": {
   "OPENTIX": {
    "ok": true,
-   "count": 433,
-   "updated": "2026-12-05T20:52+08:00"
+   "count": 432,
+   "updated": "2026-12-06T02:59+08:00"
   },
   "KKTIX": {
    "ok": true,
    "count": 0,
-   "updated": "2026-12-05T20:52+08:00"
+   "updated": "2026-12-06T02:59+08:00"
   },
   "Blue Note Taipei": {
    "ok": true,
    "count": 18,
-   "updated": "2026-12-05T20:52+08:00"
+   "updated": "2026-12-06T02:59+08:00"
   }
  },
  "events": [
@@ -33,20 +33,6 @@
    "city": "臺北市",
    "source": "OPENTIX",
    "genre": "其他",
-   "niuer": false
-  },
-  {
-   "id": "bluenote-tai-bei-lan-diao-shou-zhou-zhou-liu-te-yan-xiao-jiu-guan-li-de-da-le-tuan-8-1205",
-   "source": "Blue Note Taipei",
-   "title": "台北藍調 首週週六特演 小酒館裡的大樂團 Sing Sang Sung with ETO | Every 1st Sat",
-   "url": "https://www.bluenotetaipei.com/event-details/tai-bei-lan-diao-shou-zhou-zhou-liu-te-yan-xiao-jiu-guan-li-de-da-le-tuan-8",
-   "start": "2026-12-05T21:00+08:00",
-   "end": "2026-12-05T23:30+08:00",
-   "venue": "Blue Note Taipei 台北藍調",
-   "city": "臺北市",
-   "organizer": "Blue Note Taipei",
-   "desc": "꒰ 每月的首週週六 晚間九點開演 ꒱ ETO爵士大樂團將帶來長達三小時的熱力演出𓂃邀請您咫尺領受大樂團的奔騰狂放𓂃以及簡約編制的小樂隊協奏 ⊹+ SING SANG SUNG WITH ETO.ᐟ BIG BAND SHOWTIME & COMBOS.ᐟ",
-   "genre": "爵士",
    "niuer": false
   },
   {
@@ -2970,6 +2956,20 @@
    "city": "桃園市",
    "source": "OPENTIX",
    "genre": "古典",
+   "niuer": false
+  },
+  {
+   "id": "bluenote-tai-bei-lan-diao-zhou-liu-te-yan-wu-ye-xun-si-zhong-zou-2026-12-26-21-30-1226",
+   "source": "Blue Note Taipei",
+   "title": "台北藍調 週六特演 烏野薰四重奏 KUQ | Every Saturday",
+   "url": "https://www.bluenotetaipei.com/event-details/tai-bei-lan-diao-zhou-liu-te-yan-wu-ye-xun-si-zhong-zou-2026-12-26-21-30",
+   "start": "2026-12-26T21:30+08:00",
+   "end": "2026-12-26T23:30+08:00",
+   "venue": "Blue Note Taipei 台北藍調",
+   "city": "臺北市",
+   "organizer": "Blue Note Taipei",
+   "desc": "每個週六夜晚.ᐟ Kaoru Uno Quartet 烏野薰四重奏 由演奏/教學資歷豐富的鋼琴名家烏野薰老師領銜 搭檔樂壇摯友重奏組 跳脫音符的酷派爵士 意外體貼 繞樑入魂 Staying in Taiwan for decades, famous Japanese pianist Kaoru Uno is committed to promoting and sharing the passion for jazz with music lovers all around ",
+   "genre": "爵士",
    "niuer": false
   },
   {
@@ -7612,22 +7612,6 @@
    "source": "OPENTIX",
    "genre": "古典",
    "niuer": false
-  },
-  {
-   "id": "2110192327783841793",
-   "title": "《合唱天籟》沐樂管樂團與師友合唱團",
-   "url": "https://www.opentix.life/event/2110192327783841793",
-   "image": "https://s3.resource.opentix.life/upload/program/1793103019165z3iHNjDCTe.png",
-   "organizer": "沐樂管樂團",
-   "venue": "",
-   "desc": "《合唱天籟》是一場融合合唱與管樂的音樂盛會，由師友合唱團與沐樂管樂團聯合呈現。透過古典與現代兼容的曲目，展現兩大編制交織出的多層次音響與藝術張力。上半場演出荷蘭作曲家 Jacob de Haan 的《Missa Brevis》，莊嚴卻不失抒情，營造深具人文底蘊的宗教氛圍。下半場以「多元族群」為主題，從原住民、客家、閩南傳統旋律到《歌劇魅影》組曲，呈現台灣文化",
-   "start": null,
-   "end": null,
-   "onSale": null,
-   "source": "OPENTIX",
-   "genre": "古典",
-   "niuer": false,
-   "city": ""
   }
  ]
 }
