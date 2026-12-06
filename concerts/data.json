@@ -1,20 +1,20 @@
 {
- "generated": "2026-12-06T20:49+08:00",
+ "generated": "2026-12-07T02:56+08:00",
  "sources": {
   "OPENTIX": {
    "ok": true,
-   "count": 425,
-   "updated": "2026-12-06T20:49+08:00"
+   "count": 424,
+   "updated": "2026-12-07T02:56+08:00"
   },
   "KKTIX": {
    "ok": true,
    "count": 0,
-   "updated": "2026-12-06T20:49+08:00"
+   "updated": "2026-12-07T02:56+08:00"
   },
   "Blue Note Taipei": {
    "ok": true,
    "count": 18,
-   "updated": "2026-12-06T20:49+08:00"
+   "updated": "2026-12-07T02:56+08:00"
   }
  },
  "events": [
@@ -33,54 +33,6 @@
    "city": "臺北市",
    "source": "OPENTIX",
    "genre": "其他",
-   "niuer": false
-  },
-  {
-   "id": "2010907685806804993",
-   "title": "巴洛克獨奏家樂團《倫敦巴赫》",
-   "url": "https://www.opentix.life/event/2010907685806804993",
-   "image": "https://s3.resource.opentix.life/upload/program/1792146279179wa8sOSEJhs.png",
-   "organizer": "巴洛克獨奏家樂團",
-   "venue": "衛武營國家藝術文化中心表演廳",
-   "desc": "地點:衛武營國家藝術文化中心表演廳,誠品表演廳,主辦單位:巴洛克獨奏家樂團,｜演出場次｜2026年12月04日(五) 19:30 ｜臺中國家歌劇院小劇場2026年12月06日(日) 14:30 ｜衛武營國家藝術文化中心表演廳2026年12月13日(日) 14:30 ｜誠品表演廳 BC Masters 經典系列倫敦巴赫 ── 古典協奏曲的誕生之聲 如果沒有他，也許就沒有後來的莫札特。",
-   "start": "2026-12-06T14:30+08:00",
-   "end": "2026-12-13T16:00+08:00",
-   "onSale": "2026-01-16T12:00+08:00",
-   "price": "800–2200",
-   "city": "高雄市",
-   "source": "OPENTIX",
-   "genre": "古典",
-   "niuer": false
-  },
-  {
-   "id": "2108038009051848705",
-   "title": "《少年英雄會》—2026台北愛樂少年樂團20週年慶典音樂會",
-   "url": "https://www.opentix.life/event/2108038009051848705",
-   "image": "https://s3.resource.opentix.life/upload/program/17919716456191KyqzcmKnw.jpeg",
-   "organizer": "台北愛樂少年樂團",
-   "venue": "國家音樂廳",
-   "desc": "地點:國家音樂廳,主辦單位:台北愛樂少年樂團,財團法人台北愛樂文教基金會,2006年，台北愛樂文教基金會首次招集北區各縣市中、小學學生組成少年弦樂團，逐步擴編為室內樂團，並於2013年秋季正式定名為「台北愛樂少年樂團」。成軍20年來，樂團以「專業」與「藝術扎根」為宗旨，致力打造優質的音樂演奏平台，培養台灣具潛力的年輕音樂人才；歷年邀請劉柏宏、游家輔、陳仕杰及黃任賢等優秀青年音樂家擔任指揮，並陸續成立管弦樂團、弦樂團、管樂團及室內樂",
-   "start": "2026-12-06T19:30+08:00",
-   "end": "2026-12-06T21:30+08:00",
-   "onSale": "2026-10-13T12:00+08:00",
-   "price": "500–1500",
-   "city": "臺北市",
-   "source": "OPENTIX",
-   "genre": "流行",
-   "niuer": false
-  },
-  {
-   "id": "bluenote-tai-bei-lan-diao-zhou-ri-te-yan-lin-yi-ming-li-fang-xu-er-zhong-zou-1206",
-   "source": "Blue Note Taipei",
-   "title": "台北藍調 週日特演 林奕銘╳李芳旭 二重奏 | 1206",
-   "url": "https://www.bluenotetaipei.com/event-details/tai-bei-lan-diao-zhou-ri-te-yan-lin-yi-ming-li-fang-xu-er-zhong-zou",
-   "start": "2026-12-06T21:00+08:00",
-   "end": "2026-12-06T23:00+08:00",
-   "venue": "Blue Note Taipei 台北藍調",
-   "city": "臺北市",
-   "organizer": "Blue Note Taipei",
-   "desc": "⊱藍調限定⊰ 薩克斯風手林奕銘╳吉他手李芳旭,擁有豐富演奏經驗的兩位演奏家,將僅以薩克斯風與吉他的聲響,詮釋各自喜愛的爵士樂曲目𓂃互相對話 ⊹ 互相碰撞 ⊹ 精彩可期+⊹ [ 林奕銘 Iming Lin | Sax ] [ 李芳旭 Fang-Shu Li | Guitar ]",
-   "genre": "爵士",
    "niuer": false
   },
   {
@@ -128,7 +80,7 @@
    "start": "2026-12-07T19:30+08:00",
    "end": "2026-12-07T21:10+08:00",
    "onSale": "2026-09-18T12:00+08:00",
-   "price": "500–1000",
+   "price": "500–800",
    "city": "高雄市",
    "source": "OPENTIX",
    "genre": "古典",
@@ -459,7 +411,7 @@
    "start": "2026-12-11T19:30+08:00",
    "end": "2026-12-11T21:30+08:00",
    "onSale": "2026-08-28T12:00+08:00",
-   "price": "500–1500",
+   "price": "500–1200",
    "city": "高雄市",
    "source": "OPENTIX",
    "genre": "古典",
@@ -880,6 +832,23 @@
    "onSale": "2026-07-07T12:00+08:00",
    "price": "300",
    "city": "屏東縣",
+   "source": "OPENTIX",
+   "genre": "古典",
+   "niuer": false
+  },
+  {
+   "id": "2010907685806804993",
+   "title": "巴洛克獨奏家樂團《倫敦巴赫》",
+   "url": "https://www.opentix.life/event/2010907685806804993",
+   "image": "https://s3.resource.opentix.life/upload/program/1792146279179wa8sOSEJhs.png",
+   "organizer": "巴洛克獨奏家樂團",
+   "venue": "誠品表演廳",
+   "desc": "地點:誠品表演廳,主辦單位:巴洛克獨奏家樂團,｜演出場次｜2026年12月04日(五) 19:30 ｜臺中國家歌劇院小劇場2026年12月06日(日) 14:30 ｜衛武營國家藝術文化中心表演廳2026年12月13日(日) 14:30 ｜誠品表演廳 BC Masters 經典系列倫敦巴赫 ── 古典協奏曲的誕生之聲 如果沒有他，也許就沒有後來的莫札特。",
+   "start": "2026-12-13T14:30+08:00",
+   "end": "2026-12-13T16:00+08:00",
+   "onSale": "2026-01-16T12:00+08:00",
+   "price": "800–2200",
+   "city": "臺北市",
    "source": "OPENTIX",
    "genre": "古典",
    "niuer": false
@@ -2851,6 +2820,20 @@
    "city": "桃園市",
    "source": "OPENTIX",
    "genre": "古典",
+   "niuer": false
+  },
+  {
+   "id": "bluenote-tai-bei-lan-diao-zhou-liu-te-yan-wu-ye-xun-si-zhong-zou-2026-12-26-21-30-1226",
+   "source": "Blue Note Taipei",
+   "title": "台北藍調 週六特演 烏野薰四重奏 KUQ | Every Saturday",
+   "url": "https://www.bluenotetaipei.com/event-details/tai-bei-lan-diao-zhou-liu-te-yan-wu-ye-xun-si-zhong-zou-2026-12-26-21-30",
+   "start": "2026-12-26T21:30+08:00",
+   "end": "2026-12-26T23:30+08:00",
+   "venue": "Blue Note Taipei 台北藍調",
+   "city": "臺北市",
+   "organizer": "Blue Note Taipei",
+   "desc": "每個週六夜晚.ᐟ Kaoru Uno Quartet 烏野薰四重奏 由演奏/教學資歷豐富的鋼琴名家烏野薰老師領銜 搭檔樂壇摯友重奏組 跳脫音符的酷派爵士 意外體貼 繞樑入魂 Staying in Taiwan for decades, famous Japanese pianist Kaoru Uno is committed to promoting and sharing the passion for jazz with music lovers all around ",
+   "genre": "爵士",
    "niuer": false
   },
   {
