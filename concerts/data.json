@@ -1,20 +1,20 @@
 {
- "generated": "2026-12-06T11:45+08:00",
+ "generated": "2026-12-06T20:49+08:00",
  "sources": {
   "OPENTIX": {
    "ok": true,
-   "count": 432,
-   "updated": "2026-12-06T11:45+08:00"
+   "count": 425,
+   "updated": "2026-12-06T20:49+08:00"
   },
   "KKTIX": {
    "ok": true,
    "count": 0,
-   "updated": "2026-12-06T11:45+08:00"
+   "updated": "2026-12-06T20:49+08:00"
   },
   "Blue Note Taipei": {
    "ok": true,
    "count": 18,
-   "updated": "2026-12-06T11:45+08:00"
+   "updated": "2026-12-06T20:49+08:00"
   }
  },
  "events": [
@@ -36,108 +36,6 @@
    "niuer": false
   },
   {
-   "id": "2112024879532777472",
-   "title": "南臺灣法國號重奏團・起點",
-   "url": "https://www.opentix.life/event/2112024879532777472",
-   "image": "https://s3.resource.opentix.life/upload/program/1792380723968vI3BDnsECa.png",
-   "organizer": "南臺灣法國號重奏團",
-   "venue": "大東文化藝術中心",
-   "desc": "地點:大東文化藝術中心,主辦單位:南臺灣法國號重奏團,本計畫以法國號重奏音樂會形式呈現，演出編制除四重奏、六重奏外，亦納入法國號大重奏之演出型態，展現法國號於多聲部、大編制下之音色厚度、和聲層次與合奏能量。透過不同編制的交錯安排，使觀眾得以完整感受法國號在室內樂領域中所具備的多元表現可能。演出曲目除經典法國號重奏作品與改編曲目外，亦將呈現屢獲國際獎項之作曲家Jacob Evarts之作品，並為其曲目之臺灣首演。",
-   "start": "2026-12-06T14:30+08:00",
-   "end": "2026-12-06T16:00+08:00",
-   "onSale": "2026-10-30T12:00+08:00",
-   "price": "500",
-   "city": "高雄市",
-   "source": "OPENTIX",
-   "genre": "古典",
-   "niuer": false
-  },
-  {
-   "id": "2101926215417958400",
-   "title": "從根系到繁星",
-   "url": "https://www.opentix.life/event/2101926215417958400",
-   "image": "https://s3.resource.opentix.life/upload/program/1789973131492QH2box98eh.jpeg",
-   "organizer": "微光合唱團",
-   "venue": "臺中國家歌劇院中劇院",
-   "desc": "地點:臺中國家歌劇院中劇院,主辦單位:微光合唱團,《從根系到繁星》From Roots To Stars日子總是過得很輕，卻又在某些不經意的時刻，留下沉甸甸的紋理。 日復一日，終究在時間裡刻畫了屬於我們的年輪。在隨著流光閃爍的縫隙裡，有著可能錯過的片刻，或是在異地風土裡留下的足跡，可能是心頭上的一陣悸動，也有可能是藏在每一首曲子裡、難以言說的私密情感。 在時間的碎片中成長，隨著根系蔓延向",
-   "start": "2026-12-06T14:30+08:00",
-   "end": "2026-12-06T16:20+08:00",
-   "onSale": "2026-10-17T12:00+08:00",
-   "price": "600–1000",
-   "city": "臺中市",
-   "source": "OPENTIX",
-   "genre": "古典",
-   "niuer": false
-  },
-  {
-   "id": "2092148722984304640",
-   "title": "《縱貫線嘉年華》ABO Fusion弦樂四重奏的黑白狂想",
-   "url": "https://www.opentix.life/event/2092148722984304640",
-   "image": "https://s3.resource.opentix.life/upload/program/1787641995571YPjsaDR8MR.jpeg",
-   "organizer": "ABO 似弦樂團 String Band",
-   "venue": "國家兩廳院演奏廳",
-   "desc": "地點:國家兩廳院演奏廳,衛武營國家藝術文化中心表演廳,主辦單位:ABO 似弦樂團 String Band,從西方街頭的危險浪漫，到東方草根的情義拉扯。在四條弦上，刻劃人性的權力與宿命。 ABO Fusion 弦樂四重奏由四位受過完整古典音樂訓練、長期活躍於跨界舞台的音樂家—小提琴家吳尚武、王茂榛，中提琴家林庭琬與大提琴家張道文組成。這一次，我們將挑戰室內樂的視聽極限，帶大家參與一場兼具情感張力與古典底蘊的《縱貫線嘉年華》。 本次演出打破傳統音",
-   "start": "2026-12-06T14:30+08:00",
-   "end": "2026-12-11T21:30+08:00",
-   "onSale": "2026-08-28T12:00+08:00",
-   "price": "500–1500",
-   "city": "臺北市",
-   "source": "OPENTIX",
-   "genre": "古典",
-   "niuer": false
-  },
-  {
-   "id": "2089646348479619073",
-   "title": "東西古今．四方遊藝—大鍵琴與絲竹之藝響世界",
-   "url": "https://www.opentix.life/event/2089646348479619073",
-   "image": "https://s3.resource.opentix.life/upload/program/1788097913943a9UjMECiER.jpeg",
-   "organizer": "曉韵古樂團",
-   "venue": "臺中國家歌劇院小劇場",
-   "desc": "地點:臺中國家歌劇院小劇場,主辦單位:曉韵古樂團,以古為舟，以創為帆；四方遊藝，創響未來。2026年【東西古今・四方遊藝－大鍵琴與絲竹之藝響世界】由曉韵古樂團團長暨大鍵琴家蔡佳璇籌畫，攜手國內頂尖絲竹演奏家－古箏郭靖沐、琵琶黃立騰、笛／簫熊仁岳等一同演出，並邀請獲獎無數的台、美作曲家－潘皇龍、陳士惠、熊仁岳、Rob McClure、Christopher Walczak等創作新曲。從東西古曲獨奏乃至當代室內",
-   "start": "2026-12-06T14:30+08:00",
-   "end": "2026-12-06T16:30+08:00",
-   "onSale": "2026-08-26T12:00+08:00",
-   "price": "500–800",
-   "city": "臺中市",
-   "source": "OPENTIX",
-   "genre": "國樂",
-   "niuer": false
-  },
-  {
-   "id": "2089278164781281281",
-   "title": "《創世之聲．啟程》",
-   "url": "https://www.opentix.life/event/2089278164781281281",
-   "image": "https://s3.resource.opentix.life/upload/program/1787728700107NmmoMi9f26.jpeg",
-   "organizer": "TK達高愛樂管弦樂團",
-   "venue": "衛武營國家藝術文化中心音樂廳",
-   "desc": "地點:衛武營國家藝術文化中心音樂廳,主辦單位:TK達高愛樂管弦樂團,TK達高愛樂管弦樂團（Takao Philharmonic Orchestra）由指揮家楊智欽創立，集結台灣新世代優秀音樂家，以高雄歷史地名「Takao」為名，期望以專業藝術水準與國際視野，打造立足南方、放眼世界的新世代管弦樂團。《創世之聲・啟程》為TK達高愛樂創團首製公演。音樂會以貝多芬《普羅米修斯的創造》序曲揭開序幕，象徵光明、智慧與創造精神，也為樂團的",
-   "start": "2026-12-06T14:30+08:00",
-   "end": "2026-12-06T16:30+08:00",
-   "onSale": "2026-09-01T12:00+08:00",
-   "price": "500–2000",
-   "city": "高雄市",
-   "source": "OPENTIX",
-   "genre": "古典",
-   "niuer": false
-  },
-  {
-   "id": "2086719960504127489",
-   "title": "《流浪者手冊》舒伯特＆江苙萁@地球",
-   "url": "https://www.opentix.life/event/2086719960504127489",
-   "image": "https://s3.resource.opentix.life/upload/program/1786347588620rGHAnvGYYt.jpeg",
-   "organizer": "江苙萁",
-   "venue": "臺灣大學藝文中心雅頌坊",
-   "desc": "地點:臺灣大學藝文中心雅頌坊,主辦單位:江苙萁,《流浪者手冊》音樂會以星際種子萁菈（Kira）的星際旅程為主軸，透過音樂與故事交織，敘述舒伯特的音樂創作如何成為星際流浪者們的地球生活指南。 故事中，萁菈來自距離地球十億光年的Mousike星球，受命前往地球執行代號 BIT1590的任務。出發前，她接受了「前輩」舒伯特（Franz Schubert）的指導與精神支持。舒伯特作為地球上著名的作曲家，",
-   "start": "2026-12-06T14:30+08:00",
-   "end": "2026-12-06T16:00+08:00",
-   "onSale": "2026-09-13T12:00+08:00",
-   "price": "500–1500",
-   "city": "臺北市",
-   "source": "OPENTIX",
-   "genre": "古典",
-   "niuer": false
-  },
-  {
    "id": "2010907685806804993",
    "title": "巴洛克獨奏家樂團《倫敦巴赫》",
    "url": "https://www.opentix.life/event/2010907685806804993",
@@ -150,40 +48,6 @@
    "onSale": "2026-01-16T12:00+08:00",
    "price": "800–2200",
    "city": "高雄市",
-   "source": "OPENTIX",
-   "genre": "古典",
-   "niuer": false
-  },
-  {
-   "id": "2107661532009619457",
-   "title": "《悲願》——聲音劇場",
-   "url": "https://www.opentix.life/event/2107661532009619457",
-   "image": "https://s3.resource.opentix.life/upload/program/1791340462344shdF8WHYAy.png",
-   "organizer": "嘉義民族管弦樂團",
-   "venue": "嘉義縣表演藝術中心實驗劇場",
-   "desc": "地點:嘉義縣表演藝術中心實驗劇場,主辦單位:嘉義民族管弦樂團,《悲願》——當鑼鼓震響宿命，神佛與凡人的靈魂對壘 百年世仇的兩座村落，在神像前劍拔弩張，在水源邊爭奪生存。當信仰化為盲從，貪婪點燃了仇恨的業火，一場無可挽回的悲劇在懸崖邊悄然逼近。然而，在命運的絕境之中，究竟是人心將世界推入深淵，還是慈悲能在煙硝與血色中迎來救贖？ 2026年全新製作 聲音劇場《悲願》，將傳統聲響結合當代詮釋，帶領觀眾走入一段交織著愛恨、宿",
-   "start": "2026-12-06T14:30+08:00",
-   "end": "2026-12-06T15:30+08:00",
-   "onSale": "2026-10-12T12:00+08:00",
-   "price": "300–800",
-   "city": "嘉義市",
-   "source": "OPENTIX",
-   "genre": "國樂",
-   "niuer": false
-  },
-  {
-   "id": "2089647192703549441",
-   "title": "《跨世代之音》—傳承．協奏．初響",
-   "url": "https://www.opentix.life/event/2089647192703549441",
-   "image": "https://s3.resource.opentix.life/upload/program/17945316819479jfUJFcdXQ.jpeg",
-   "organizer": "國立臺灣師範大學",
-   "venue": "臺灣戲曲中心大表演廳",
-   "desc": "地點:臺灣戲曲中心大表演廳,主辦單位:國立臺灣師範大學,國立傳統藝術中心,本場音樂會以「協奏曲」為核心主題，精選巴哈、莫札特與二十世紀作曲家李蓋悌三部極具代表性的作品，呈現協奏形式在不同時代中的轉化與延伸。從巴哈《布蘭登堡協奏曲》第三號中精密而平衡的複音結構，到莫札特《絃樂小夜曲》中充滿戲劇性與角色感的聲部對話，再到李蓋悌《小提琴協奏曲》對聲響空間與現代創作語法的大膽重構，展現協奏曲從傳統到當代的多元樣貌。李蓋悌《小提琴協奏曲》更",
-   "start": "2026-12-06T15:00+08:00",
-   "end": "2026-12-06T17:30+08:00",
-   "onSale": "2026-11-06T12:00+08:00",
-   "price": "300–1000",
-   "city": "臺北市",
    "source": "OPENTIX",
    "genre": "古典",
    "niuer": false
@@ -203,23 +67,6 @@
    "city": "臺北市",
    "source": "OPENTIX",
    "genre": "流行",
-   "niuer": false
-  },
-  {
-   "id": "2099766707927355393",
-   "title": "再創巔峰",
-   "url": "https://www.opentix.life/event/2099766707927355393",
-   "image": "https://s3.resource.opentix.life/upload/program/1790130040283XgCT7bAO69.png",
-   "organizer": "燈角樂團",
-   "venue": "國家兩廳院演奏廳",
-   "desc": "地點:國家兩廳院演奏廳,衛武營國家藝術文化中心表演廳,主辦單位:燈角樂團,2025年12月，由四位任職於美國職業樂團的首席們組成的巔峰單簧管四重奏，在南北台灣造成旋風。今年12月，四位演奏家回到台灣，同時合體臺灣單簧管教父陳威稜、享譽盛名的魔笛單簧管四重奏，以及在美就讀的優秀青年演奏家李晉毅同台。快快準備好你的掌聲，跟著他們一起「再創巔峰」！The Return of the Meridian brings the quartet",
-   "start": "2026-12-06T19:30+08:00",
-   "end": "2026-12-07T21:10+08:00",
-   "onSale": "2026-09-18T12:00+08:00",
-   "price": "500–1000",
-   "city": "臺北市",
-   "source": "OPENTIX",
-   "genre": "古典",
    "niuer": false
   },
   {
@@ -266,6 +113,23 @@
    "onSale": "2026-10-02T12:00+08:00",
    "price": "500–1500",
    "city": "臺北市",
+   "source": "OPENTIX",
+   "genre": "古典",
+   "niuer": false
+  },
+  {
+   "id": "2099766707927355393",
+   "title": "再創巔峰",
+   "url": "https://www.opentix.life/event/2099766707927355393",
+   "image": "https://s3.resource.opentix.life/upload/program/1790130040283XgCT7bAO69.png",
+   "organizer": "燈角樂團",
+   "venue": "衛武營國家藝術文化中心表演廳",
+   "desc": "地點:衛武營國家藝術文化中心表演廳,主辦單位:燈角樂團,2025年12月，由四位任職於美國職業樂團的首席們組成的巔峰單簧管四重奏，在南北台灣造成旋風。今年12月，四位演奏家回到台灣，同時合體臺灣單簧管教父陳威稜、享譽盛名的魔笛單簧管四重奏，以及在美就讀的優秀青年演奏家李晉毅同台。快快準備好你的掌聲，跟著他們一起「再創巔峰」！The Return of the Meridian brings the quartet",
+   "start": "2026-12-07T19:30+08:00",
+   "end": "2026-12-07T21:10+08:00",
+   "onSale": "2026-09-18T12:00+08:00",
+   "price": "500–1000",
+   "city": "高雄市",
    "source": "OPENTIX",
    "genre": "古典",
    "niuer": false
@@ -580,6 +444,23 @@
    "onSale": "2026-09-11T12:00+08:00",
    "price": "500–1000",
    "city": "臺北市",
+   "source": "OPENTIX",
+   "genre": "古典",
+   "niuer": false
+  },
+  {
+   "id": "2092148722984304640",
+   "title": "《縱貫線嘉年華》ABO Fusion弦樂四重奏的黑白狂想",
+   "url": "https://www.opentix.life/event/2092148722984304640",
+   "image": "https://s3.resource.opentix.life/upload/program/1787641995571YPjsaDR8MR.jpeg",
+   "organizer": "ABO 似弦樂團 String Band",
+   "venue": "衛武營國家藝術文化中心表演廳",
+   "desc": "地點:衛武營國家藝術文化中心表演廳,主辦單位:ABO 似弦樂團 String Band,從西方街頭的危險浪漫，到東方草根的情義拉扯。在四條弦上，刻劃人性的權力與宿命。 ABO Fusion 弦樂四重奏由四位受過完整古典音樂訓練、長期活躍於跨界舞台的音樂家—小提琴家吳尚武、王茂榛，中提琴家林庭琬與大提琴家張道文組成。這一次，我們將挑戰室內樂的視聽極限，帶大家參與一場兼具情感張力與古典底蘊的《縱貫線嘉年華》。 本次演出打破傳統音",
+   "start": "2026-12-11T19:30+08:00",
+   "end": "2026-12-11T21:30+08:00",
+   "onSale": "2026-08-28T12:00+08:00",
+   "price": "500–1500",
+   "city": "高雄市",
    "source": "OPENTIX",
    "genre": "古典",
    "niuer": false
@@ -2472,6 +2353,20 @@
    "niuer": false
   },
   {
+   "id": "bluenote-tai-bei-lan-diao-zhou-san-te-yan-tang-ning-chen-yu-jie-er-zhong-zou-1223",
+   "source": "Blue Note Taipei",
+   "title": "台北藍調 週三特演 唐寧╳陳昱潔 二重奏 | Roadtrip Playlist 1223",
+   "url": "https://www.bluenotetaipei.com/event-details/tai-bei-lan-diao-zhou-san-te-yan-tang-ning-chen-yu-jie-er-zhong-zou",
+   "start": "2026-12-23T21:00+08:00",
+   "end": "2026-12-23T23:00+08:00",
+   "venue": "Blue Note Taipei 台北藍調",
+   "city": "臺北市",
+   "organizer": "Blue Note Taipei",
+   "desc": "⊱藍調限定⊰ 唐寧與昱潔,兩位好友經常一起遛狗、吃飯、泡湯,分享生活中大小事 ◡̎ 每次開車出遊,也總會在車上分享各自最近喜歡的音樂𓂃討論歌曲裡那些聰明又有趣的安排 幾年下來,慢慢累積了一份屬於彼此的私房愛歌 lı.lıllı 此次兩人將以鋼琴╳吉他二重奏的形式,與大家分享她們的 Roadtrip Playlist. 演奏出兩人樸實無華的完美日常་۪ ✿◞ [ 唐寧 Tang Ning | Piano ] [ 陳昱潔 Yu Chieh Chen | Guitar ]",
+   "genre": "爵士",
+   "niuer": false
+  },
+  {
    "id": "2124710387561906177",
    "title": "《璀璨星聲》2026聖誕流行演唱音樂會",
    "url": "https://www.opentix.life/event/2124710387561906177",
@@ -2956,20 +2851,6 @@
    "city": "桃園市",
    "source": "OPENTIX",
    "genre": "古典",
-   "niuer": false
-  },
-  {
-   "id": "bluenote-tai-bei-lan-diao-zhou-liu-te-yan-wu-ye-xun-si-zhong-zou-2026-12-26-21-30-1226",
-   "source": "Blue Note Taipei",
-   "title": "台北藍調 週六特演 烏野薰四重奏 KUQ | Every Saturday",
-   "url": "https://www.bluenotetaipei.com/event-details/tai-bei-lan-diao-zhou-liu-te-yan-wu-ye-xun-si-zhong-zou-2026-12-26-21-30",
-   "start": "2026-12-26T21:30+08:00",
-   "end": "2026-12-26T23:30+08:00",
-   "venue": "Blue Note Taipei 台北藍調",
-   "city": "臺北市",
-   "organizer": "Blue Note Taipei",
-   "desc": "每個週六夜晚.ᐟ Kaoru Uno Quartet 烏野薰四重奏 由演奏/教學資歷豐富的鋼琴名家烏野薰老師領銜 搭檔樂壇摯友重奏組 跳脫音符的酷派爵士 意外體貼 繞樑入魂 Staying in Taiwan for decades, famous Japanese pianist Kaoru Uno is committed to promoting and sharing the passion for jazz with music lovers all around ",
-   "genre": "爵士",
    "niuer": false
   },
   {
