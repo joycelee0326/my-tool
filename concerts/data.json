@@ -1,37 +1,23 @@
 {
- "generated": "2026-12-07T22:34+08:00",
+ "generated": "2026-12-08T08:06+08:00",
  "sources": {
   "OPENTIX": {
    "ok": true,
    "count": 428,
-   "updated": "2026-12-07T22:34+08:00"
+   "updated": "2026-12-08T08:06+08:00"
   },
   "KKTIX": {
    "ok": true,
    "count": 0,
-   "updated": "2026-12-07T22:34+08:00"
+   "updated": "2026-12-08T08:06+08:00"
   },
   "Blue Note Taipei": {
    "ok": true,
    "count": 18,
-   "updated": "2026-12-07T22:34+08:00"
+   "updated": "2026-12-08T08:06+08:00"
   }
  },
  "events": [
-  {
-   "id": "bluenote-tai-bei-lan-diao-zhou-yi-te-yan-lin-wei-sheng-ji-ta-san-zhong-zou-16-1207",
-   "source": "Blue Note Taipei",
-   "title": "台北藍調 週一特演 林煒盛吉他三重奏 | Lin WeiSheng Guitar Trio 1207",
-   "url": "https://www.bluenotetaipei.com/event-details/tai-bei-lan-diao-zhou-yi-te-yan-lin-wei-sheng-ji-ta-san-zhong-zou-16",
-   "start": "2026-12-07T21:00+08:00",
-   "end": "2026-12-07T23:00+08:00",
-   "venue": "Blue Note Taipei 台北藍調",
-   "city": "臺北市",
-   "organizer": "Blue Note Taipei",
-   "desc": "擅長演奏吉他與貝斯的爵士名家林煒盛 搭檔貝斯手紀安及鼓手Teemu 滿載爵士經典的吉他三重奏 精彩可期𓂃Famous bass/guitar player Lin Weisheng will perform popular jazz standards with Julian Wittich on bass, Teemu Mustonen on drums.",
-   "genre": "爵士",
-   "niuer": false
-  },
   {
    "id": "2087079903211335680",
    "title": "韶光八秩──臺師大音樂系創系80週年音樂會",
@@ -3344,6 +3330,20 @@
    "city": "高雄市",
    "source": "OPENTIX",
    "genre": "古典",
+   "niuer": false
+  },
+  {
+   "id": "bluenote-tai-bei-lan-diao-kua-nian-ju-xian-wu-ye-xun-si-zhong-zou-2-1231",
+   "source": "Blue Note Taipei",
+   "title": "台北藍調 跨年鉅獻 烏野薫四重奏 New Year's Eve with KUQ | 1231",
+   "url": "https://www.bluenotetaipei.com/event-details/tai-bei-lan-diao-kua-nian-ju-xian-wu-ye-xun-si-zhong-zou-2",
+   "start": "2026-12-31T21:40+08:00",
+   "end": "2026-12-31T23:59+08:00",
+   "venue": "Blue Note Taipei 台北藍調",
+   "city": "臺北市",
+   "organizer": "Blue Note Taipei",
+   "desc": "\\ HAPPY NEW YEAR / ⊱跨年推薦⊰ 在台灣聽爵士樂絕對少不了的鋼琴名家 ┉ 烏野薰 Kaoru Uno ⟢꙳ 延續多年傳統𓂃搭檔拔尖組合𓂃盛邀觀眾在藍調摯情跨年.ᐟ [ 烏野薰 Kaoru Uno | Piano ] [ 李承育 Lee ChengYu | Sax ] [ 吳莉雯 Michelle Wu | Bass ] [ 吳純瑩 Brandy Wu | Drums ]",
+   "genre": "爵士",
    "niuer": false
   },
   {
