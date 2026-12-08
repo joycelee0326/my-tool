@@ -1,40 +1,23 @@
 {
- "generated": "2026-12-08T16:05+08:00",
+ "generated": "2026-12-08T23:07+08:00",
  "sources": {
   "OPENTIX": {
    "ok": true,
-   "count": 433,
-   "updated": "2026-12-08T16:05+08:00"
+   "count": 432,
+   "updated": "2026-12-08T23:07+08:00"
   },
   "KKTIX": {
    "ok": true,
    "count": 0,
-   "updated": "2026-12-08T16:05+08:00"
+   "updated": "2026-12-08T23:07+08:00"
   },
   "Blue Note Taipei": {
    "ok": true,
    "count": 18,
-   "updated": "2026-12-08T16:05+08:00"
+   "updated": "2026-12-08T23:07+08:00"
   }
  },
  "events": [
-  {
-   "id": "2087079903211335680",
-   "title": "韶光八秩──臺師大音樂系創系80週年音樂會",
-   "url": "https://www.opentix.life/event/2087079903211335680",
-   "image": "https://s3.resource.opentix.life/upload/program/1759216198795Xf2iitnXdY.jpeg",
-   "organizer": "國立臺灣師範大學",
-   "venue": "國家音樂廳",
-   "desc": "地點:國家音樂廳,主辦單位:國立臺灣師範大學,臺師大音樂系交響樂團每學期皆舉辦定期公演，致力於豐富國內音樂文化的內涵，呈現多元風格的音樂藝術，並啟發聽眾對音樂的探索與喜愛。 演出者：指揮｜陳美安 Mei-Ann Chen, conductor女高音｜簡曉琪 Hsiao-Chi Chien, soprano男高音｜侯宗佑 Tsung-Yu Hou, tenor男中音｜陳翰威 Han-Wei Ch",
-   "start": "2026-12-08T19:30+08:00",
-   "end": "2026-12-08T22:00+08:00",
-   "onSale": "2026-09-14T12:00+08:00",
-   "price": "200–1200",
-   "city": "臺北市",
-   "source": "OPENTIX",
-   "genre": "古典",
-   "niuer": false
-  },
   {
    "id": "2105249874267750401",
    "title": "2026就是愛管：預言者的號角—戰爭和救贖的交織",
@@ -4693,7 +4676,7 @@
    "id": "2118190479046057985",
    "title": "《頂尖對決X》陳冠宇＆陳文婉 2027四手聯彈音樂會",
    "url": "https://www.opentix.life/event/2118190479046057985",
-   "image": "https://s3.resource.opentix.life/upload/program/1796045264315DQYLkCYVB9.jpeg",
+   "image": "https://s3.resource.opentix.life/upload/program/17967198988997SC0zDeFPj.png",
    "organizer": "中原風雅頌室內樂集樂團",
    "venue": "國家兩廳院演奏廳",
    "desc": "地點:國家兩廳院演奏廳,主辦單位:中原風雅頌室內樂集樂團,當兩位鋼琴家在同一台鋼琴聚首，八十八個琴鍵將化為最精彩的對決與最默契的交響！本場音樂會以鋼琴四手聯彈的極致改編為核心，透過兩位演奏家的默契合作，展現一台鋼琴所蘊藏的豐富層次與無限可能。從雷史畢基《羅馬之松》出發，將管弦樂磅礡的氣勢濃縮於琴鍵之間，以鮮明的音色描繪羅馬的自然景致；安德森《夏日最後的玫瑰幻想曲》則將熟悉的旋律化為華麗優美的幻想篇章；拉赫瑪尼諾夫《",
@@ -5373,7 +5356,7 @@
    "id": "2126228395618832385",
    "title": "2027女高音王秋雯獨唱會 | 世紀末的餘韻 –跨世紀的義式詠嘆",
    "url": "https://www.opentix.life/event/2126228395618832385",
-   "image": "https://s3.resource.opentix.life/upload/program/1795767160096O1AUiKAg9l.jpeg",
+   "image": "https://s3.resource.opentix.life/upload/program/17967207950294apKQgH6xE.jpeg",
    "organizer": "縈弦室內樂團",
    "venue": "國家兩廳院演奏廳",
    "desc": "地點:國家兩廳院演奏廳,主辦單位:縈弦室內樂團,十九世紀末至二十世紀初，義大利音樂正處於一個輝煌且動盪的轉型節點。這段被稱為「世紀末」的時期，承載著浪漫主義最後的殘響，同時開啟了對人性真實情感的深度挖掘。本場獨唱會以「世紀末的餘韻」為名，透過「跨世紀」的選曲，呈現義大利聲樂藝術從優雅的線條美感，跨越至現代戲劇性表現的演進軌跡。由貝里尼純淨的藝術歌曲揭開序幕，其綿延不絕的旋律，正是義大利歌劇中最迷人的靈魂根",
