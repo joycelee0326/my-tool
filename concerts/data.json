@@ -1,20 +1,20 @@
 {
- "generated": "2026-12-08T08:06+08:00",
+ "generated": "2026-12-08T16:05+08:00",
  "sources": {
   "OPENTIX": {
    "ok": true,
-   "count": 428,
-   "updated": "2026-12-08T08:06+08:00"
+   "count": 433,
+   "updated": "2026-12-08T16:05+08:00"
   },
   "KKTIX": {
    "ok": true,
    "count": 0,
-   "updated": "2026-12-08T08:06+08:00"
+   "updated": "2026-12-08T16:05+08:00"
   },
   "Blue Note Taipei": {
    "ok": true,
    "count": 18,
-   "updated": "2026-12-08T08:06+08:00"
+   "updated": "2026-12-08T16:05+08:00"
   }
  },
  "events": [
@@ -1485,6 +1485,23 @@
    "niuer": false
   },
   {
+   "id": "2122219396624228353",
+   "title": "《尋》台北愛樂市民女聲合唱團歲末音樂會",
+   "url": "https://www.opentix.life/event/2122219396624228353",
+   "image": "https://s3.resource.opentix.life/default/programInfoDefault.png",
+   "organizer": "財團法人台北愛樂文教基金會",
+   "venue": "台北生技園區多功能廳",
+   "desc": "地點:台北生技園區多功能廳,主辦單位:財團法人台北愛樂文教基金會,在歲末年終之際，您在心中尋找著什麼？是一份純粹的感動，還是心靈的寧靜？《尋》台北愛樂市民女聲合唱團歲末音樂會即將溫暖獻聲！我們將以純淨、細膩的音色，帶您踏上一場向內尋訪的音樂之旅。本次演出更特別邀請「內湖社區大學合唱團」聯袂登台。當澄澈的女聲遇上充滿熱情與生命力的混聲合唱，兩種截然不同的聲音交織，將激盪出最動人的和諧共鳴。讓我們以歌聲作為歲末最溫暖的擁抱，在",
+   "start": "2026-12-19T14:30+08:00",
+   "end": "2026-12-19T16:30+08:00",
+   "onSale": "2026-12-08T12:00+08:00",
+   "price": "800–1200",
+   "city": "臺北市",
+   "source": "OPENTIX",
+   "genre": "古典",
+   "niuer": false
+  },
+  {
    "id": "2104818056804900865",
    "title": "這兒真好-邱奕勳／黃郁文 與 拉赫曼尼諾夫",
    "url": "https://www.opentix.life/event/2104818056804900865",
@@ -2512,7 +2529,7 @@
    "image": "https://s3.resource.opentix.life/upload/program/17921231591309rjIGIZZaB.jpeg",
    "organizer": "夥伴音樂",
    "venue": "苗北藝文中心演藝廳",
-   "desc": "地點:苗北藝文中心演藝廳,主辦單位:夥伴音樂,系列導聆活動傳送門(10/30啟售)：https://www.opentix.life/event/2109898373781938177套票購票傳送門(10/30啟售)：1+1=8折：https://www.opentix.life/ticketpackage/2110928616195821569 1+2=75折：https://www.ope",
+   "desc": "地點:苗北藝文中心演藝廳,主辦單位:夥伴音樂,2026 聖誕巨獻韓德爾《彌賽亞》選粹當百人的歌聲同時響起的那一刻，你不是在「聽」音樂，而是成為音樂的一部分。有些音樂，適合戴著耳機細細品味；有些音樂，卻一定要走進音樂廳，親自感受它迎面而來的震撼。韓德爾《彌賽亞》，就是這樣的一部作品。當第一道弦樂響起，當獨唱家的聲音穿越寂靜，當近百位歌者一同呼吸、開口，層層堆疊的人聲與管弦樂交織成巨大的聲響，你就會明白，為",
    "start": "2026-12-25T19:30+08:00",
    "end": "2026-12-25T21:50+08:00",
    "onSale": "2026-10-16T12:00+08:00",
@@ -3387,7 +3404,7 @@
    "image": "https://s3.resource.opentix.life/upload/program/1796578811126VPCfRYlMnc.jpeg",
    "organizer": "巴迪單簧管重奏團 Buddy Clarinet Ensemble",
    "venue": "台北生技園區多功能廳",
-   "desc": "地點:台北生技園區多功能廳,主辦單位:巴迪單簧管重奏團 Buddy Clarinet Ensemble,指揮／吳志桓獨奏／楊喬惠、李璧任主持人／楊元碩 【演出曲目】Paul Harvey: Young Person’s Guide to the Clarinet Choir哈維：青少年單簧管重奏團入門 Ernesto Cavallini (1807-1874): Carnavale di Venezia卡伐利尼／黃卜慶改編：威尼斯狂歡節變奏",
+   "desc": "地點:台北生技園區多功能廳,主辦單位:巴迪單簧管重奏團 Buddy Clarinet Ensemble,指揮／吳志桓獨奏／楊喬惠、李璧任主持人／楊元碩 【演出曲目】Paul Harvey: Young Person’s Guide to the Clarinet Choir哈維：青少年單簧管重奏團入門 Ernesto Cavallini (1807-1874): Carnevale di Venezia卡伐利尼／黃卜慶改編：威尼斯狂歡節變奏",
    "start": "2027-01-01T14:30+08:00",
    "end": "2027-01-01T16:30+08:00",
    "onSale": "2026-11-01T12:00+08:00",
@@ -4962,6 +4979,23 @@
    "niuer": false
   },
   {
+   "id": "2121161903505502208",
+   "title": "《六迴・間奏 The 6th Intermezzi》",
+   "url": "https://www.opentix.life/event/2121161903505502208",
+   "image": "https://s3.resource.opentix.life/upload/program/17961950929656vesX1GExj.png",
+   "organizer": "好聲樂集室內樂團",
+   "venue": "誠品表演廳",
+   "desc": "地點:誠品表演廳,主辦單位:好聲樂集室內樂團,《六迴・間奏 The 6th Intermezzi》好聲青弦 2027 新年音樂會琴聲迴盪，刻劃時光印記；樂章交織，淬鍊六載歲月。 邁入第六個年頭，好聲青少年弦樂團與音樂總監吳庭毓特別呈獻台灣樂壇鮮少演出、義大利晚期浪漫派大師博西（M. E. Bossi）的六樂章名作《高多尼間奏曲》（Intermezzi Goldoniani, Op. 127）。博西將義大",
+   "start": "2027-01-31T14:00+08:00",
+   "end": "2027-01-31T15:40+08:00",
+   "onSale": "2026-11-19T12:00+08:00",
+   "price": "500–1000",
+   "city": "臺北市",
+   "source": "OPENTIX",
+   "genre": "古典",
+   "niuer": false
+  },
+  {
    "id": "2116015245426507777",
    "title": "樂在途中",
    "url": "https://www.opentix.life/event/2116015245426507777",
@@ -4993,23 +5027,6 @@
    "city": "臺北市",
    "source": "OPENTIX",
    "genre": "國樂",
-   "niuer": false
-  },
-  {
-   "id": "2121161903505502208",
-   "title": "《六迴・間奏 The 6th Intermezzi》",
-   "url": "https://www.opentix.life/event/2121161903505502208",
-   "image": "https://s3.resource.opentix.life/upload/program/17961950929656vesX1GExj.png",
-   "organizer": "好聲樂集室內樂團",
-   "venue": "誠品表演廳",
-   "desc": "地點:誠品表演廳,主辦單位:好聲樂集室內樂團,《六迴・間奏 The 6th Intermezzi》好聲青弦 2027 新年音樂會琴聲迴盪，刻劃時光印記；樂章交織，淬鍊六載歲月。 邁入第六個年頭，好聲青少年弦樂團與音樂總監吳庭毓特別呈獻台灣樂壇鮮少演出、義大利晚期浪漫派大師博西（M. E. Bossi）的六樂章名作《高多尼間奏曲》（Intermezzi Goldoniani, Op. 127）。博西將義大",
-   "start": "2027-01-31T19:30+08:00",
-   "end": "2027-01-31T21:10+08:00",
-   "onSale": "2026-11-19T12:00+08:00",
-   "price": "500–1000",
-   "city": "臺北市",
-   "source": "OPENTIX",
-   "genre": "古典",
    "niuer": false
   },
   {
@@ -5217,6 +5234,23 @@
    "niuer": false
   },
   {
+   "id": "2128039137048248321",
+   "title": "台新銀行經典饗宴 — 北德廣播易北愛樂樂團",
+   "url": "https://www.opentix.life/event/2128039137048248321",
+   "image": "https://s3.resource.opentix.life/upload/program/1796271656092PX10t9ucv3.jpeg",
+   "organizer": "社團法人臺北市巴哈靈感音樂文化協會",
+   "venue": "國家音樂廳",
+   "desc": "地點:國家音樂廳,主辦單位:社團法人臺北市巴哈靈感音樂文化協會,【票圖預覽】(12/09 中午12:00將刪除)【演出曲目】 貝多芬：樂劇《艾格蒙》序曲BEETHOVEN: Overture to Egmont蓋希文：藍色狂想曲GERSHWIN: Rhapsody in Blue德弗札克：E小調第九號交響曲，作品95DVOŘÁK: Symphony No. 9 in E Minor, Op. 95首席指揮｜艾倫・吉伯特",
+   "start": "2027-02-17T19:30+08:00",
+   "end": "2027-02-17T21:30+08:00",
+   "onSale": "2026-12-09T12:00+08:00",
+   "price": "1200–6800",
+   "city": "臺北市",
+   "source": "OPENTIX",
+   "genre": "流行",
+   "niuer": false
+  },
+  {
    "id": "2115613410584772608",
    "title": "【2027衛武營小時光】恐龍的皮《恐龍木乃伊之復活の小時光》",
    "url": "https://www.opentix.life/event/2115613410584772608",
@@ -5248,6 +5282,23 @@
    "city": "臺北市",
    "source": "OPENTIX",
    "genre": "國樂",
+   "niuer": false
+  },
+  {
+   "id": "2127690908586717185",
+   "title": "力晶2027藝文饗宴 — 北德廣播易北愛樂樂團",
+   "url": "https://www.opentix.life/event/2127690908586717185",
+   "image": "https://s3.resource.opentix.life/upload/program/1796638706703CVcLkqOwuV.jpeg",
+   "organizer": "社團法人臺北市巴哈靈感音樂文化協會",
+   "venue": "國家音樂廳",
+   "desc": "地點:國家音樂廳,主辦單位:社團法人臺北市巴哈靈感音樂文化協會,【票圖預覽】(12/09 中午12:00將刪除)【演出曲目】布拉姆斯：大學慶典序曲，作品80 BRAHMS: Akademische Festouvertüre, Op. 80 蓋希文：F大調鋼琴協奏曲GERSHWIN: Piano Concerto in F Major布拉姆斯：E小調第四號交響曲，作品98 BRAHMS: Symphony No. 4",
+   "start": "2027-02-18T19:30+08:00",
+   "end": "2027-02-18T21:30+08:00",
+   "onSale": "2026-12-09T12:00+08:00",
+   "price": "1200–6800",
+   "city": "臺北市",
+   "source": "OPENTIX",
+   "genre": "流行",
    "niuer": false
   },
   {
@@ -5384,6 +5435,23 @@
    "city": "臺北市",
    "source": "OPENTIX",
    "genre": "流行",
+   "niuer": false
+  },
+  {
+   "id": "2112807762577281025",
+   "title": "李承育薩克斯風 獨奏會 ｜爵士鬧元宵",
+   "url": "https://www.opentix.life/event/2112807762577281025",
+   "image": "https://s3.resource.opentix.life/upload/program/17954191111311hqqOvbfeM.jpeg",
+   "organizer": "臺北爵士大樂隊",
+   "venue": "國家兩廳院演奏廳",
+   "desc": "地點:國家兩廳院演奏廳,主辦單位:臺北爵士大樂隊,2027年元宵夜，來場不一樣的爵士音樂會！ 薩克斯風演奏家李承育攜手鋼琴家Andrew Page，以多首耳熟能詳的爵士經典，邀請觀眾一起猜燈謎、聽爵士！當傳統元宵猜謎遇上爵士即興，音樂與驚喜隨時發生，在歡笑與旋律中共度充滿樂趣的爵士元宵夜！",
+   "start": "2027-02-20T19:30+08:00",
+   "end": "2027-02-20T21:00+08:00",
+   "onSale": "2026-12-08T12:00+08:00",
+   "price": "500–800",
+   "city": "臺北市",
+   "source": "OPENTIX",
+   "genre": "爵士",
    "niuer": false
   },
   {
@@ -5620,6 +5688,23 @@
    "onSale": "2026-12-01T12:00+08:00",
    "price": "800–1500",
    "city": "臺中市",
+   "source": "OPENTIX",
+   "genre": "古典",
+   "niuer": false
+  },
+  {
+   "id": "2122541482163834881",
+   "title": "李承育薩克斯風 獨奏會 ｜古典的搖擺篇章",
+   "url": "https://www.opentix.life/event/2122541482163834881",
+   "image": "https://s3.resource.opentix.life/upload/program/1792567539256GHgUturaI9.jpeg",
+   "organizer": "臺北爵士大樂隊",
+   "venue": "國家兩廳院演奏廳",
+   "desc": "地點:國家兩廳院演奏廳,主辦單位:臺北爵士大樂隊,古典音樂與爵士音樂，看似分屬不同時代與脈絡，卻同樣承載著人類對情感、信仰、社會與自由的追尋。古典音樂源自敬神聖樂，逐步發展為宮廷與貴族文化的重要象徵，透過嚴謹的結構、精緻的和聲與深厚的美學傳統，展現音樂藝術的高度形式之美。爵士音樂則誕生於民間，來自真摯的生活情感與社會底層的聲音，從不平之鳴中孕育出強烈的生命力，並在即興、搖擺與自由精神中，成為展現多元文化價值",
+   "start": "2027-03-04T19:30+08:00",
+   "end": "2027-03-04T21:00+08:00",
+   "onSale": "2026-12-08T12:00+08:00",
+   "price": "500–800",
+   "city": "臺北市",
    "source": "OPENTIX",
    "genre": "古典",
    "niuer": false
