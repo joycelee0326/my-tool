@@ -1,105 +1,23 @@
 {
- "generated": "2026-12-09T15:34+08:00",
+ "generated": "2026-12-10T01:34+08:00",
  "sources": {
   "OPENTIX": {
    "ok": true,
-   "count": 434,
-   "updated": "2026-12-09T15:34+08:00"
+   "count": 430,
+   "updated": "2026-12-10T01:34+08:00"
   },
   "KKTIX": {
    "ok": true,
    "count": 0,
-   "updated": "2026-12-09T15:34+08:00"
+   "updated": "2026-12-10T01:34+08:00"
   },
   "Blue Note Taipei": {
    "ok": true,
    "count": 18,
-   "updated": "2026-12-09T15:34+08:00"
+   "updated": "2026-12-10T01:34+08:00"
   }
  },
  "events": [
-  {
-   "id": "2105249874267750401",
-   "title": "2026就是愛管：預言者的號角—戰爭和救贖的交織",
-   "url": "https://www.opentix.life/event/2105249874267750401",
-   "image": "https://s3.resource.opentix.life/upload/program/1790770566044hVRrejlki3.png",
-   "organizer": "高雄市立陽明國民中學",
-   "venue": "衛武營國家藝術文化中心音樂廳",
-   "desc": "地點:衛武營國家藝術文化中心音樂廳,主辦單位:高雄市立陽明國民中學,陽明國中管樂班成立至今26年，常獲全國學生音樂比賽特優佳績，受到評審與觀眾大力肯定，在管樂個人賽、銅管五重奏、木管五重奏的比賽中也獲得相當優異的成績。近年積極參與各項校外展演，深獲好評，多年來培育出許多學藝專精的優秀人才。「2026就是愛管：預言者的號角—戰爭和救贖的交織」是陽明國中管樂團年度成果發表會，亦是陽中管樂歷年傳統，每年透過成果展演激勵學生練習動力",
-   "start": "2026-12-09T19:00+08:00",
-   "end": "2026-12-09T21:00+08:00",
-   "onSale": "2026-10-08T12:00+08:00",
-   "price": "200",
-   "city": "高雄市",
-   "source": "OPENTIX",
-   "genre": "古典",
-   "niuer": false
-  },
-  {
-   "id": "2096198561125683201",
-   "title": "小巨人絲竹室內樂系列【絲弦情 LXXIII】",
-   "url": "https://www.opentix.life/event/2096198561125683201",
-   "image": "https://s3.resource.opentix.life/upload/program/1790215715439UdwEyN4f9D.jpeg",
-   "organizer": "小巨人絲竹樂團",
-   "venue": "國家兩廳院演奏廳",
-   "desc": "地點:國家兩廳院演奏廳,主辦單位:小巨人絲竹樂團,音樂會將專場呈現新加坡著名作曲家王辰威的絲竹室內樂、協奏等多種編制作品。王辰威現任新加坡華樂團駐團作曲家，也是新加坡國家青年藝術家獎的獲獎者，他的作品量多且質精，不僅融合了新加坡、華人、馬來西亞、印度、印尼等多民族文化特色，更結合精湛的西方當代作品技法，為國樂開拓了一條嶄新的方向。演出者：音樂總監．指揮／陳志昇笛／賴郁潔、鄧馥芸笙／黃聖育阮／孫聿瑩演出／小巨",
-   "start": "2026-12-09T19:30+08:00",
-   "end": "2026-12-09T21:30+08:00",
-   "onSale": "2026-09-23T12:00+08:00",
-   "price": "300–500",
-   "city": "臺北市",
-   "source": "OPENTIX",
-   "genre": "國樂",
-   "niuer": false
-  },
-  {
-   "id": "2107665720462565377",
-   "title": "吟風踏歌~台北巿樂友合唱團62週年音樂會",
-   "url": "https://www.opentix.life/event/2107665720462565377",
-   "image": "https://s3.resource.opentix.life/upload/program/1791362955056gqVa7yeauw.jpeg",
-   "organizer": "台北市樂友合唱團",
-   "venue": "新北市藝文中心演藝廳",
-   "desc": "地點:新北市藝文中心演藝廳,主辦單位:台北市樂友合唱團,台北巿樂友合唱團62週年音樂會，以「吟風踏歌」為題，賦予「風」兼具「風尚之曲」及「含蘊情感」之意，擬帶領聽眾回顧往昔，重溫不同時代的經典金曲，感受不同曲風、不同面向的曲式意境，探尋音樂中的有情世界。曲目如下：Happy We、The Holy City 、Festival Sanctus、Can’t Help Falling in Love、屋頂",
-   "start": "2026-12-09T19:30+08:00",
-   "end": "2026-12-09T21:30+08:00",
-   "onSale": "2026-11-13T12:00+08:00",
-   "price": "400–800",
-   "city": "新北市",
-   "source": "OPENTIX",
-   "genre": "古典",
-   "niuer": false
-  },
-  {
-   "id": "2043960193015562241",
-   "title": "【2026衛武營小時光】茱蒂口琴樂團《跟著口琴去旅行》",
-   "url": "https://www.opentix.life/event/2043960193015562241",
-   "image": "https://s3.resource.opentix.life/upload/program/1777278950073VNWJUsWZBd.png",
-   "organizer": "國家表演藝術中心衛武營國家藝術文化中心",
-   "venue": "衛武營國家藝術文化中心表演廳",
-   "desc": "地點:衛武營國家藝術文化中心表演廳,主辦單位:國家表演藝術中心衛武營國家藝術文化中心,幻化呼吸為交響，在口琴的旅程中聆聽內心的聲音 當代口琴重奏指標——茱蒂口琴樂團首度登陸衛武營！ 這不僅是一場音樂會，更是一次橫跨銀幕與國界的心靈探險。 以三把半音階口琴、和弦口琴及倍低音口琴的五重奏編制，展現口琴演奏的極致可能。曲目選自好萊塢經典《樂來越愛你》的浪漫星光，到吉卜力動畫《魔女宅急便》的奇幻飛行；從坂本龍一扣人心弦的憂傷旋律，",
-   "start": "2026-12-09T20:00+08:00",
-   "end": "2026-12-09T21:00+08:00",
-   "onSale": "2026-05-14T12:00+08:00",
-   "price": "300–600",
-   "city": "高雄市",
-   "source": "OPENTIX",
-   "genre": "流行",
-   "niuer": false
-  },
-  {
-   "id": "bluenote-tai-bei-lan-diao-zhou-san-te-yan-jue-shi-ji-ta-san-zhong-zou-1209",
-   "source": "Blue Note Taipei",
-   "title": "台北藍調 週三特演 Roy Patterson 爵士吉他三重奏 | 1209",
-   "url": "https://www.bluenotetaipei.com/event-details/tai-bei-lan-diao-zhou-san-te-yan-jue-shi-ji-ta-san-zhong-zou",
-   "start": "2026-12-09T21:00+08:00",
-   "end": "2026-12-09T23:00+08:00",
-   "venue": "Blue Note Taipei 台北藍調",
-   "city": "臺北市",
-   "organizer": "Blue Note Taipei",
-   "desc": "꒰ 他所演奏的每一個音符,似乎都有其目的與定位,而這一切通常都圍繞著旋律展開 ꒱ؘ —《The Globe and Mail》 屢獲殊榮的加拿大吉他手 Roy Patterson 將重返台灣 .ᐟ 攜手鼓手林偉中、貝斯手劉育嘉,演出將帶來兩個樂段𓂃曲目涵蓋 Great American Songbook 中的經典爵士標準曲、Billy Strayhorn 與 Thelonious Monk 的經典作品,以及他自身的原創作品 ⟢꙳",
-   "genre": "爵士",
-   "niuer": false
-  },
   {
    "id": "2098321523546447873",
    "title": "佳人的光影與旋律鋼琴三重奏音樂會",
@@ -3006,6 +2924,20 @@
    "price": "900",
    "city": "臺北市",
    "source": "OPENTIX",
+   "genre": "爵士",
+   "niuer": false
+  },
+  {
+   "id": "bluenote-tai-bei-lan-diao-zhou-ri-te-yan-ye-he-pu-xu-yu-ying-er-zhong-zou-1227",
+   "source": "Blue Note Taipei",
+   "title": "台北藍調 週日特演 葉賀璞╳許郁瑛 二重奏 | 1227",
+   "url": "https://www.bluenotetaipei.com/event-details/tai-bei-lan-diao-zhou-ri-te-yan-ye-he-pu-xu-yu-ying-er-zhong-zou",
+   "start": "2026-12-27T21:00+08:00",
+   "end": "2026-12-27T23:00+08:00",
+   "venue": "Blue Note Taipei 台北藍調",
+   "city": "臺北市",
+   "organizer": "Blue Note Taipei",
+   "desc": "⊱藍調限定⊰ 知名吉他手葉賀璞 ╳爵士鋼琴名家許郁瑛,擁有豐富演奏經驗的彼此,將僅以吉他與鋼琴的聲響,詮釋各自喜愛的爵士樂曲目𓂃互相對話 ⊹ 互相碰撞 ⊹ 精彩可期+⊹ [ 葉賀璞 Hope Yeh | Guitar ] [ 許郁瑛 Yu Ying Hsu | Piano ]",
    "genre": "爵士",
    "niuer": false
   },
