@@ -1,20 +1,20 @@
 {
- "generated": "2026-12-09T06:07+08:00",
+ "generated": "2026-12-09T15:34+08:00",
  "sources": {
   "OPENTIX": {
    "ok": true,
-   "count": 432,
-   "updated": "2026-12-09T06:07+08:00"
+   "count": 434,
+   "updated": "2026-12-09T15:34+08:00"
   },
   "KKTIX": {
    "ok": true,
    "count": 0,
-   "updated": "2026-12-09T06:07+08:00"
+   "updated": "2026-12-09T15:34+08:00"
   },
   "Blue Note Taipei": {
    "ok": true,
    "count": 18,
-   "updated": "2026-12-09T06:07+08:00"
+   "updated": "2026-12-09T15:34+08:00"
   }
  },
  "events": [
@@ -269,7 +269,7 @@
   },
   {
    "id": "2101979205227089920",
-   "title": "《世界探戈日---探戈熠章》",
+   "title": "【節目取消】《世界探戈日---探戈熠章》",
    "url": "https://www.opentix.life/event/2101979205227089920",
    "image": "https://s3.resource.opentix.life/upload/program/1789985805093a7Ui1WZBfS.png",
    "organizer": "Tanvolution探戈樂團",
@@ -2359,7 +2359,7 @@
    "id": "2127603807209902081",
    "title": "Wow! SING! 2026 華新聖誕音樂會",
    "url": "https://www.opentix.life/event/2127603807209902081",
-   "image": "https://s3.resource.opentix.life/upload/program/1796109916183oII2woAlC3.png",
+   "image": "https://s3.resource.opentix.life/upload/program/1796789379795yE4ekjaKHD.png",
    "organizer": "臺北華新兒童合唱團",
    "venue": "新北市藝文中心演藝廳",
    "desc": "地點:新北市藝文中心演藝廳,主辦單位:臺北華新兒童合唱團,有些歌聲，長大了；有些感動，從未離開。臺北華新兒童合唱團，一年一度的聖誕音樂會，又要來啦！每年聖誕節前夕，我們習慣用歌聲陪伴大家，一起迎接聖誕。今年，我們想帶來一場有點不一樣、卻格外溫暖的音樂會。今年，除了臺北華新兒童合唱團的孩子們還特別邀請了三位優秀的團員與團友，站上華新的舞台，與我們一起分享音樂。從當年稚嫩的童聲，到如今各自在不同的人生舞台上發光；有些人",
@@ -5223,7 +5223,7 @@
    "image": "https://s3.resource.opentix.life/upload/program/1796271656092PX10t9ucv3.jpeg",
    "organizer": "社團法人臺北市巴哈靈感音樂文化協會",
    "venue": "國家音樂廳",
-   "desc": "地點:國家音樂廳,主辦單位:社團法人臺北市巴哈靈感音樂文化協會,【票圖預覽】(12/09 中午12:00將刪除)【演出曲目】 貝多芬：樂劇《艾格蒙》序曲BEETHOVEN: Overture to Egmont蓋希文：藍色狂想曲GERSHWIN: Rhapsody in Blue德弗札克：E小調第九號交響曲，作品95DVOŘÁK: Symphony No. 9 in E Minor, Op. 95首席指揮｜艾倫・吉伯特",
+   "desc": "地點:國家音樂廳,主辦單位:社團法人臺北市巴哈靈感音樂文化協會,【演出曲目】 貝多芬：樂劇《艾格蒙》序曲BEETHOVEN: Overture to Egmont蓋希文：藍色狂想曲GERSHWIN: Rhapsody in Blue德弗札克：E小調第九號交響曲，作品95DVOŘÁK: Symphony No. 9 in E Minor, Op. 95首席指揮｜艾倫・吉伯特 Alan Gilbert《葛萊美獎》得主艾倫・吉",
    "start": "2027-02-17T19:30+08:00",
    "end": "2027-02-17T21:30+08:00",
    "onSale": "2026-12-09T12:00+08:00",
@@ -5274,7 +5274,7 @@
    "image": "https://s3.resource.opentix.life/upload/program/1796638706703CVcLkqOwuV.jpeg",
    "organizer": "社團法人臺北市巴哈靈感音樂文化協會",
    "venue": "國家音樂廳",
-   "desc": "地點:國家音樂廳,主辦單位:社團法人臺北市巴哈靈感音樂文化協會,【票圖預覽】(12/09 中午12:00將刪除)【演出曲目】布拉姆斯：大學慶典序曲，作品80 BRAHMS: Akademische Festouvertüre, Op. 80 蓋希文：F大調鋼琴協奏曲GERSHWIN: Piano Concerto in F Major布拉姆斯：E小調第四號交響曲，作品98 BRAHMS: Symphony No. 4",
+   "desc": "地點:國家音樂廳,主辦單位:社團法人臺北市巴哈靈感音樂文化協會,【演出曲目】布拉姆斯：大學慶典序曲，作品80 BRAHMS: Akademische Festouvertüre, Op. 80 蓋希文：F大調鋼琴協奏曲GERSHWIN: Piano Concerto in F Major布拉姆斯：E小調第四號交響曲，作品98 BRAHMS: Symphony No. 4 in E Minor, Op. 98首席指揮｜艾",
    "start": "2027-02-18T19:30+08:00",
    "end": "2027-02-18T21:30+08:00",
    "onSale": "2026-12-09T12:00+08:00",
@@ -6033,6 +6033,23 @@
    "niuer": false
   },
   {
+   "id": "2127316666197835777",
+   "title": "《璀璨新星》児玉隼人與高雄市管樂團",
+   "url": "https://www.opentix.life/event/2127316666197835777",
+   "image": "https://s3.resource.opentix.life/upload/program/1796026385609sbwRgaxXV5.jpeg",
+   "organizer": "高雄市管樂團",
+   "venue": "衛武營國家藝術文化中心音樂廳",
+   "desc": "地點:衛武營國家藝術文化中心音樂廳,主辦單位:高雄市管樂團,《KCWO 早鳥啾揪優惠》12/14-12/21加入高雄市管樂團Line@https://lin.ee/KTi1JJe， 獲取早鳥代碼，享8折優惠15 歲奪下日本管打樂器大賽冠軍、17 歲創下東京三得利音樂廳最年輕管樂獨奏會紀錄！ 日本樂壇最受矚目的小號超新星—児玉隼人首度來台演出提到小號，許多人腦中浮現的是高亢、嘹亮、氣勢逼人的號角聲。日本札幌樂評刊物《さ",
+   "start": "2027-03-27T19:00+08:00",
+   "end": "2027-03-27T21:20+08:00",
+   "onSale": "2026-12-14T12:00+08:00",
+   "price": "600–2500",
+   "city": "高雄市",
+   "source": "OPENTIX",
+   "genre": "古典",
+   "niuer": false
+  },
+  {
    "id": "2117196416535519232",
    "title": "史詩與交響—TCO學院國樂團音樂會",
    "url": "https://www.opentix.life/event/2117196416535519232",
@@ -6147,6 +6164,23 @@
    "onSale": "2026-07-29T12:00+08:00",
    "price": "100–1000",
    "city": "臺中市",
+   "source": "OPENTIX",
+   "genre": "古典",
+   "niuer": false
+  },
+  {
+   "id": "2123370535141773313",
+   "title": "謝列波夫鋼琴獨奏會─葛令卡如是說",
+   "url": "https://www.opentix.life/event/2123370535141773313",
+   "image": "https://s3.resource.opentix.life/upload/program/1795085675787o2nXlqWT55.jpeg",
+   "organizer": "我己文創有限公司",
+   "venue": "國家音樂廳",
+   "desc": "地點:國家音樂廳,主辦單位:我己文創有限公司,「他的演奏建立在敏銳的直覺、對古樂器的深厚認識，以及對音樂風格的精準掌握之上。聆聽他的琴聲，彷彿看見一隻雄鷹自在翱翔於天際，散發耀眼的光芒。」─魯比莫夫（Alexei Lubimov）「他不僅深諳歷史知情演奏的傳統與規範，更懂得如何超越既有框架。」─作曲家Boris Filanovsky俄國鋼琴家謝列波夫（Viacheslav Shelepov）曾榮獲比利時",
+   "start": "2027-03-31T19:30+08:00",
+   "end": "2027-03-31T21:10+08:00",
+   "onSale": "2026-12-09T12:00+08:00",
+   "price": "500–2500",
+   "city": "臺北市",
    "source": "OPENTIX",
    "genre": "古典",
    "niuer": false
@@ -6697,7 +6731,7 @@
   },
   {
    "id": "2125443920689467393",
-   "title": "【2027 TSO 大師系列】殷巴爾與TSO之馬勒第三",
+   "title": "【2027 TSO 大師系列】殷巴爾與TSO之馬勒第三號",
    "url": "https://www.opentix.life/event/2125443920689467393",
    "image": "https://s3.resource.opentix.life/upload/program/17963520814848oEfEeDzmD.jpeg",
    "organizer": "臺北市立交響樂團",
