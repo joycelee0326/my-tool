@@ -1,20 +1,20 @@
 {
- "generated": "2026-12-10T09:10+08:00",
+ "generated": "2026-12-10T19:11+08:00",
  "sources": {
   "OPENTIX": {
    "ok": true,
-   "count": 430,
-   "updated": "2026-12-10T09:10+08:00"
+   "count": 437,
+   "updated": "2026-12-10T19:11+08:00"
   },
   "KKTIX": {
    "ok": true,
    "count": 0,
-   "updated": "2026-12-10T09:10+08:00"
+   "updated": "2026-12-10T19:11+08:00"
   },
   "Blue Note Taipei": {
    "ok": true,
    "count": 18,
-   "updated": "2026-12-10T09:10+08:00"
+   "updated": "2026-12-10T19:11+08:00"
   }
  },
  "events": [
@@ -2366,7 +2366,7 @@
    "start": "2026-12-25T17:00+08:00",
    "end": "2026-12-25T19:50+08:00",
    "onSale": "2026-10-25T12:00+08:00",
-   "price": "1200",
+   "price": "1200–1800",
    "city": "臺中市",
    "source": "OPENTIX",
    "genre": "古典",
@@ -3316,7 +3316,7 @@
    "id": "2090705365525647360",
    "title": "巴迪好拾光—巴迪2027年度公演I",
    "url": "https://www.opentix.life/event/2090705365525647360",
-   "image": "https://s3.resource.opentix.life/upload/program/1796578811126VPCfRYlMnc.jpeg",
+   "image": "https://s3.resource.opentix.life/upload/program/1796888106438GHqTk1VSxf.jpeg",
    "organizer": "巴迪單簧管重奏團 Buddy Clarinet Ensemble",
    "venue": "台北生技園區多功能廳",
    "desc": "地點:台北生技園區多功能廳,主辦單位:巴迪單簧管重奏團 Buddy Clarinet Ensemble,指揮／吳志桓獨奏／楊喬惠、李璧任主持人／楊元碩 【演出曲目】Paul Harvey: Young Person’s Guide to the Clarinet Choir哈維：青少年單簧管重奏團入門 Ernesto Cavallini (1807-1874): Carnevale di Venezia卡伐利尼／黃卜慶改編：威尼斯狂歡節變奏",
@@ -4174,6 +4174,23 @@
    "end": "2027-01-10T17:00+08:00",
    "onSale": "2026-11-01T12:00+08:00",
    "price": "400–3000",
+   "city": "臺北市",
+   "source": "OPENTIX",
+   "genre": "古典",
+   "niuer": false
+  },
+  {
+   "id": "2128371150787457024",
+   "title": "時之迴響-弦樂室內樂音樂會",
+   "url": "https://www.opentix.life/event/2128371150787457024",
+   "image": "https://s3.resource.opentix.life/default/programInfoDefault.png",
+   "organizer": "紀昊妘",
+   "venue": "誠品表演廳",
+   "desc": "地點:誠品表演廳,主辦單位:紀昊妘,十年光陰，九位音樂夥伴，一場以弦樂寫下的青春篇章。《Echoes of Time 時之迴響》不僅是一場室內樂音樂會，更是一群相識十年的音樂夥伴，以音樂回望成長、致敬初心的藝術實踐。九位演奏者來自不同學校、年級與專業領域，從國小初次拿起樂器，到如今步入大學，音樂始終是串聯彼此生命的重要語言。即使多數成員並非音樂科班出身，對音樂的熱愛卻從未因不同的人生選擇而止步",
+   "start": "2027-01-10T19:30+08:00",
+   "end": "2027-01-10T21:00+08:00",
+   "onSale": "2026-12-10T12:00+08:00",
+   "price": "300",
    "city": "臺北市",
    "source": "OPENTIX",
    "genre": "古典",
@@ -5319,6 +5336,23 @@
    "niuer": false
   },
   {
+   "id": "2115283923164205057",
+   "title": "2027吳奇叡首場創作音樂會",
+   "url": "https://www.opentix.life/event/2115283923164205057",
+   "image": "https://s3.resource.opentix.life/upload/program/1795618219959VwLFIO2TNB.jpeg",
+   "organizer": "D.S.室內樂坊",
+   "venue": "誠品表演廳",
+   "desc": "地點:誠品表演廳,主辦單位:D.S.室內樂坊,FIRST｜The Music of Ray WuFIRST｜The Music of Ray Wu 是吳奇叡首場以個人創作為核心的音樂會。從合成器的電子聲響、鋼琴獨奏，到大提琴與鋼琴、鋼琴三重奏等室內樂編制，作品在不同樂器與聲響之間展開。《浮世三景》取材自葛飾北齋的浮世繪，透過合成器描繪三幅不同景象；《為三重奏所寫的風格小品》、《敘事曲——給鋼琴、大提琴》",
+   "start": "2027-02-20T19:00+08:00",
+   "end": "2027-02-20T21:30+08:00",
+   "onSale": "2026-12-10T12:00+08:00",
+   "price": "300",
+   "city": "臺北市",
+   "source": "OPENTIX",
+   "genre": "古典",
+   "niuer": false
+  },
+  {
    "id": "2120153352416075777",
    "title": "《和鳴・迎春》桃園市國樂團新春音樂會",
    "url": "https://www.opentix.life/event/2120153352416075777",
@@ -5399,6 +5433,23 @@
    "onSale": "2026-09-10T12:00+08:00",
    "price": "800",
    "city": "高雄市",
+   "source": "OPENTIX",
+   "genre": "古典",
+   "niuer": false
+  },
+  {
+   "id": "2127613880251867137",
+   "title": "台大交響樂團2027冬季公演《暗夜晨光》",
+   "url": "https://www.opentix.life/event/2127613880251867137",
+   "image": "https://s3.resource.opentix.life/upload/program/1796117610354Ddcnw3lCzR.jpeg",
+   "organizer": "台大交響樂團",
+   "venue": "國家音樂廳",
+   "desc": "地點:國家音樂廳,主辦單位:台大交響樂團,台大交響樂團成立於1968年，傳承至今超過半世紀，現為台灣最頂尖的學生樂團之一。樂團由一群非科班學生所組成，目前指揮為長榮交響樂團莊文貞老師，團員在忙碌的課業之餘，仍不忘對音樂的堅持與熱愛，持續在舞台上揮灑生命熱力，並定期於台北國家音樂廳及國內外各地巡迴演出。樂團近年來在台大校方全力支持以及許多位畢業校友熱心支援下，不論在演奏水準的精進及演出規模的日益龐大，",
+   "start": "2027-02-21T19:30+08:00",
+   "end": "2027-02-21T22:00+08:00",
+   "onSale": "2026-12-09T12:00+08:00",
+   "price": "300–1000",
+   "city": "臺北市",
    "source": "OPENTIX",
    "genre": "古典",
    "niuer": false
@@ -5676,6 +5727,23 @@
    "niuer": false
   },
   {
+   "id": "2128009918010650625",
+   "title": "KSAF 《馴龍高手2》電影草地音樂會",
+   "url": "https://www.opentix.life/event/2128009918010650625",
+   "image": "https://s3.resource.opentix.life/upload/program/1796197406727sWqWkhkZ3E.png",
+   "organizer": "財團法人高雄市愛樂文化藝術基金會",
+   "venue": "高美館草坡",
+   "desc": "地點:高美館草坡,主辦單位:財團法人高雄市愛樂文化藝術基金會,榮獲金球獎最佳動畫長片，並獲安妮獎六項肯定的夢工廠動畫《馴龍高手2》，即將在2027年登上草地音樂會舞台！ 作為系列續作，《馴龍高手2》更將以台灣首演之姿，邀請觀眾跨越天際、與龍同行，再度走進充滿冒險與想像的奇幻世界。磅礡的冒險場面、突破性的動畫與動人情感，交織成一段精彩動人的篇章，深受影評人與觀眾喜愛。 小嗝嗝與沒牙意外發現一座神祕冰",
+   "start": "2027-03-06T19:00+08:00",
+   "end": "2027-03-07T20:55+08:00",
+   "onSale": "2026-12-22T12:00+08:00",
+   "price": "499",
+   "city": "高雄市",
+   "source": "OPENTIX",
+   "genre": "其他",
+   "niuer": false
+  },
+  {
    "id": "2106009544354365440",
    "title": "2027TIFA 史蒂芬．伊瑟利斯 大提琴獨奏會",
    "url": "https://www.opentix.life/event/2106009544354365440",
@@ -5756,6 +5824,23 @@
    "onSale": "2026-11-04T12:00+08:00",
    "price": "1000",
    "city": "臺北市",
+   "source": "OPENTIX",
+   "genre": "古典",
+   "niuer": false
+  },
+  {
+   "id": "2128065636324192257",
+   "title": "KSAF《麻雀變公主》電影草地音樂會",
+   "url": "https://www.opentix.life/event/2128065636324192257",
+   "image": "https://s3.resource.opentix.life/upload/program/1796622548944bHvebf9YzE.jpeg",
+   "organizer": "財團法人高雄市愛樂文化藝術基金會",
+   "venue": "高美館草坡",
+   "desc": "地點:高美館草坡,主辦單位:財團法人高雄市愛樂文化藝術基金會,★《麻雀變公主》電影交響音樂會✦亞洲首演✦在KSAF！ ★ 熱愛魔法的捷諾維亞王國即將躍上大銀幕 ★ 指揮Macy Schmidt首度赴台率領高雄市交響樂團現場演奏ღ來自捷諾維亞的邀請已經送達ღ與安海瑟薇及茱莉安德魯絲一同重返捷諾維亞王國，重溫蜜亞瑟莫波利斯從平凡少女蛻變為捷諾維亞公主的精彩歷程，重新感受這部迪士尼經典電影《麻雀變公主》數十年來深受觀眾喜",
+   "start": "2027-03-13T19:00+08:00",
+   "end": "2027-03-14T21:15+08:00",
+   "onSale": "2026-12-22T12:00+08:00",
+   "price": "499",
+   "city": "高雄市",
    "source": "OPENTIX",
    "genre": "古典",
    "niuer": false
@@ -5875,6 +5960,23 @@
    "onSale": "2026-07-29T12:00+08:00",
    "price": "100–800",
    "city": "彰化縣",
+   "source": "OPENTIX",
+   "genre": "古典",
+   "niuer": false
+  },
+  {
+   "id": "2127730866382942209",
+   "title": "KSAF《當是貝多芬III：晴光之境》",
+   "url": "https://www.opentix.life/event/2127730866382942209",
+   "image": "https://s3.resource.opentix.life/upload/program/17967055593021GCbdsspAW.jpeg",
+   "organizer": "財團法人高雄市愛樂文化藝術基金會",
+   "venue": "大東文化藝術中心",
+   "desc": "地點:大東文化藝術中心,主辦單位:財團法人高雄市愛樂文化藝術基金會,高雄市交響樂團貝多芬兩百週年系列計畫「當是貝多芬Now,Beethoven」第三篇章--「晴光之境」 「當是貝多芬 Now,Beethoven 」並非只是回望一位偉大作曲家的歷史身影，而是一場關於當下的提問——當Ludwig van Beethoven 的音樂再次響起，它如何依然與我們的生命共振？ 為紀念貝多芬逝世 200 週年，高雄市交",
+   "start": "2027-03-21T14:30+08:00",
+   "end": "2027-03-21T16:40+08:00",
+   "onSale": "2026-12-22T12:00+08:00",
+   "price": "300–1500",
+   "city": "高雄市",
    "source": "OPENTIX",
    "genre": "古典",
    "niuer": false
@@ -6081,6 +6183,23 @@
    "city": "臺南市",
    "source": "OPENTIX",
    "genre": "古典",
+   "niuer": false
+  },
+  {
+   "id": "2127737790930202624",
+   "title": "KSAF《山河．長歌》柯容軒&高雄市國樂團",
+   "url": "https://www.opentix.life/event/2127737790930202624",
+   "image": "https://s3.resource.opentix.life/upload/program/1796371037700DUBwKZUS01.jpeg",
+   "organizer": "財團法人高雄市愛樂文化藝術基金會",
+   "venue": "衛武營國家藝術文化中心音樂廳",
+   "desc": "地點:衛武營國家藝術文化中心音樂廳,主辦單位:財團法人高雄市愛樂文化藝術基金會,當西方大提琴遇見東方國樂，當深沉醇厚的弦音與氣勢磅礡的民族管弦交會，一場跨越文化與音樂疆界的精彩對話，即將展開！本場音樂會特別邀請現任舊金山歌劇院（San Francisco Opera）終身職大提琴手柯容軒擔綱獨奏。柯容軒以精湛的演奏技巧與細膩豐富的音樂詮釋活躍於國際樂壇，同時經營擁有七萬訂閱者的YouTube頻道「CelloKoko柯柯來了」，透過音樂分",
+   "start": "2027-03-28T14:30+08:00",
+   "end": "2027-03-28T16:10+08:00",
+   "onSale": "2026-12-22T12:00+08:00",
+   "price": "300–1500",
+   "city": "高雄市",
+   "source": "OPENTIX",
+   "genre": "國樂",
    "niuer": false
   },
   {
