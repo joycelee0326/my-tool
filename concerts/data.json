@@ -1,105 +1,23 @@
 {
- "generated": "2026-12-10T19:11+08:00",
+ "generated": "2026-12-11T03:09+08:00",
  "sources": {
   "OPENTIX": {
    "ok": true,
-   "count": 437,
-   "updated": "2026-12-10T19:11+08:00"
+   "count": 433,
+   "updated": "2026-12-11T03:09+08:00"
   },
   "KKTIX": {
    "ok": true,
    "count": 0,
-   "updated": "2026-12-10T19:11+08:00"
+   "updated": "2026-12-11T03:09+08:00"
   },
   "Blue Note Taipei": {
    "ok": true,
    "count": 18,
-   "updated": "2026-12-10T19:11+08:00"
+   "updated": "2026-12-11T03:09+08:00"
   }
  },
  "events": [
-  {
-   "id": "2098321523546447873",
-   "title": "佳人的光影與旋律鋼琴三重奏音樂會",
-   "url": "https://www.opentix.life/event/2098321523546447873",
-   "image": "https://s3.resource.opentix.life/upload/program/1791294857786bG8HzPGakC.jpeg",
-   "organizer": "縈弦室內樂團",
-   "venue": "國家兩廳院演奏廳",
-   "desc": "地點:國家兩廳院演奏廳,主辦單位:縈弦室內樂團,在音樂史的長河中，女性作曲家的聲音曾一度被淹沒，卻始終以堅定而細膩的筆觸，譜寫屬於自己的篇章。本場鋼琴三重奏音樂會，以 Clara Schumann、 Cécile Chaminade 與Amy Beach三位佳人的作品為主軸，展現橫跨德國、法國與美國的女性音樂創作風貌。克拉拉.舒曼 的作品深沉典雅，流露浪漫時期女性獨有的抒情語彙；法國作曲家夏米娜德，則以輕",
-   "start": "2026-12-10T19:30+08:00",
-   "end": "2026-12-10T21:00+08:00",
-   "onSale": "2026-09-29T12:00+08:00",
-   "price": "500–800",
-   "city": "臺北市",
-   "source": "OPENTIX",
-   "genre": "古典",
-   "niuer": false
-  },
-  {
-   "id": "2079194709134209025",
-   "title": "NTSO樫本大進與國臺交室內樂音樂會",
-   "url": "https://www.opentix.life/event/2079194709134209025",
-   "image": "https://s3.resource.opentix.life/upload/program/17848596885793VIZYymMu6.jpeg",
-   "organizer": "國立臺灣交響樂團",
-   "venue": "嘉義市政府文化局音樂廳",
-   "desc": "地點:嘉義市政府文化局音樂廳,主辦單位:國立臺灣交響樂團,♦ 2026/07/29啟售，07/29會員先GO，08/03全民GO GO！*還沒加入會員？馬上加入！♦ 限時優惠：2026/08/07前快閃65折，各式套票6折限時熱賣。NTSO 2026/27樂季 樫本大進與國臺交室內樂音樂會 Daishin Kashimoto & NTSO Chamber Music Concert202",
-   "start": "2026-12-10T19:30+08:00",
-   "end": "2026-12-10T21:30+08:00",
-   "onSale": "2026-07-29T12:00+08:00",
-   "price": "100–1000",
-   "city": "嘉義市",
-   "source": "OPENTIX",
-   "genre": "古典",
-   "niuer": false
-  },
-  {
-   "id": "2071788709521534976",
-   "title": "《光影與詩》馬利歐．凡薩戈、安德烈．古寧與NSO",
-   "url": "https://www.opentix.life/event/2071788709521534976",
-   "image": "https://s3.resource.opentix.life/upload/program/1793932622023F7C8k9TsID.png",
-   "organizer": "國家表演藝術中心國家交響樂團",
-   "venue": "國家音樂廳",
-   "desc": "地點:國家音樂廳,主辦單位:國家表演藝術中心國家交響樂團,請留意，本演出有節目異動，請詳見下方異動公告。一場鄉土之旅，啟動了作曲家的敏銳靈感，寫下觸動人心的樂章。顏名秀《山線尋客》帶著我們尋訪苗栗山線的客家風情，彷彿身歷其境。1850年，舒曼移居杜塞朵夫，萊茵河畔的景色在他腦海中，建構成《第三號交響曲》壯麗與生動的音符。拉威爾《G大調鋼琴協奏曲》瀰漫著濃郁的法式情調、以及美國爵士樂風味，讓人不自覺神遊異地。 數次應",
-   "start": "2026-12-10T19:30+08:00",
-   "end": "2026-12-10T21:30+08:00",
-   "onSale": "2026-10-01T12:00+08:00",
-   "price": "500–3600",
-   "city": "臺北市",
-   "source": "OPENTIX",
-   "genre": "古典",
-   "niuer": false
-  },
-  {
-   "id": "2107357077277462529",
-   "title": "2026盧卡蘇利克『LIFE』世界巡迴演出－台中站",
-   "url": "https://www.opentix.life/event/2107357077277462529",
-   "image": "https://s3.resource.opentix.life/upload/program/1792024929191gcNqdGzSuF.jpeg",
-   "organizer": "好滿意音樂有限公司",
-   "venue": "Legacy Taichung傳音樂展演空間",
-   "desc": "地點:Legacy Taichung傳音樂展演空間,主辦單位:好滿意音樂有限公司, 𝐋𝐔𝐊𝐀 Š𝐔𝐋𝐈Ć — 𝐋𝐈𝐅𝐄 𝐖𝐎𝐑𝐋𝐃 𝐓𝐎𝐔𝐑 𝟐𝟎𝟐𝟔 10.14 正式開票｜台中站2025 台北、高雄好評如潮・一票難求2026 世界巡演持續進化・傳奇再臨台灣━━━━━━━━━━━━━━━━ 𝐅𝐑𝐎𝐌 𝐓𝐇𝐄 𝐖𝐎𝐑𝐋𝐃, 𝐓𝐎 𝐓�",
-   "start": "2026-12-10T19:30+08:00",
-   "end": "2026-12-10T21:30+08:00",
-   "onSale": "2026-10-14T12:00+08:00",
-   "price": "1200–4800",
-   "city": "臺中市",
-   "source": "OPENTIX",
-   "genre": "流行",
-   "niuer": false
-  },
-  {
-   "id": "bluenote-tai-bei-lan-diao-di-er-zhou-si-te-yan-xu-cong-yi-si-zhong-zou-1210",
-   "source": "Blue Note Taipei",
-   "title": "台北藍調 第二週四特演 許聰義四重奏 Guras Batu Quartet | Every 2nd Thurs 1210",
-   "url": "https://www.bluenotetaipei.com/event-details/tai-bei-lan-diao-di-er-zhou-si-te-yan-xu-cong-yi-si-zhong-zou",
-   "start": "2026-12-10T21:00+08:00",
-   "end": "2026-12-10T23:00+08:00",
-   "venue": "Blue Note Taipei 台北藍調",
-   "city": "臺北市",
-   "organizer": "Blue Note Taipei",
-   "desc": "每月的第二個週四夜晚 演出經歷豐富的鋼琴名家許聰義 搭檔薩克斯風名家劉騰文 貝斯手劉育嘉 鼓手林加恩為您帶來精彩的爵士經典曲目 Amazing pianist Guras Batu will perform popular jazz standards, featuring Kevin Liu on saxophone, Yu Jia Liu on bass and Hans Lin",
-   "genre": "爵士",
-   "niuer": false
-  },
   {
    "id": "2118227596420587521",
    "title": "《瀟灑走一回》采韻合唱團 20 週年音樂會",
@@ -3024,6 +2942,20 @@
    "city": "臺北市",
    "source": "OPENTIX",
    "genre": "古典",
+   "niuer": false
+  },
+  {
+   "id": "bluenote-tai-bei-lan-diao-zhou-yi-te-yan-14-1228",
+   "source": "Blue Note Taipei",
+   "title": "台北藍調 週一特演 Hermon Mehari╳Damian Garcia╳Yu Jia Liu╳Hans Lin | 1228",
+   "url": "https://www.bluenotetaipei.com/event-details/tai-bei-lan-diao-zhou-yi-te-yan-14",
+   "start": "2026-12-28T21:00+08:00",
+   "end": "2026-12-28T23:00+08:00",
+   "venue": "Blue Note Taipei 台北藍調",
+   "city": "臺北市",
+   "organizer": "Blue Note Taipei",
+   "desc": "Hermon Mehari ┉ 一位屢獲殊榮、現居巴黎的美國爵士小號手,將帶來小號╳鋼琴╳貝斯╳ 鼓組的重奏團𓂃誠摯邀請觀眾把握機會,觀賞重量級嘉賓近距離的演奏,共同沈浸在優美又充滿能量的小號聲響 .ᐟ [ Hermon Mehari | Trumpet ] [ Damian Garcia | Piano ] [ 劉育嘉 Yu Jia Liu | Bass ] [ 林加恩 Hans Lin | Drums ]",
+   "genre": "爵士",
    "niuer": false
   },
   {
