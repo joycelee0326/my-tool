@@ -1,20 +1,20 @@
 {
- "generated": "2026-12-13T03:12+08:00",
+ "generated": "2026-12-13T10:26+08:00",
  "sources": {
   "OPENTIX": {
    "ok": true,
-   "count": 417,
-   "updated": "2026-12-13T03:12+08:00"
+   "count": 418,
+   "updated": "2026-12-13T10:26+08:00"
   },
   "KKTIX": {
    "ok": true,
    "count": 0,
-   "updated": "2026-12-13T03:12+08:00"
+   "updated": "2026-12-13T10:26+08:00"
   },
   "Blue Note Taipei": {
    "ok": true,
    "count": 18,
-   "updated": "2026-12-13T03:12+08:00"
+   "updated": "2026-12-13T10:26+08:00"
   }
  },
  "events": [
@@ -3041,20 +3041,6 @@
    "city": "臺北市",
    "source": "OPENTIX",
    "genre": "古典",
-   "niuer": false
-  },
-  {
-   "id": "bluenote-tai-bei-lan-diao-shou-zhou-zhou-liu-te-yan-xiao-jiu-guan-li-de-da-le-tuan-9-0102",
-   "source": "Blue Note Taipei",
-   "title": "台北藍調 首週週六特演 小酒館裡的大樂團 Sing Sang Sung with ETO | Every 1st Sat",
-   "url": "https://www.bluenotetaipei.com/event-details/tai-bei-lan-diao-shou-zhou-zhou-liu-te-yan-xiao-jiu-guan-li-de-da-le-tuan-9",
-   "start": "2027-01-02T21:00+08:00",
-   "end": "2027-01-02T23:30+08:00",
-   "venue": "Blue Note Taipei 台北藍調",
-   "city": "臺北市",
-   "organizer": "Blue Note Taipei",
-   "desc": "꒰ 每月的首週週六 晚間九點開演 ꒱ ETO爵士大樂團將帶來長達三小時的熱力演出𓂃邀請您咫尺領受大樂團的奔騰狂放𓂃以及簡約編制的小樂隊協奏 ⊹+ SING SANG SUNG WITH ETO.ᐟ BIG BAND SHOWTIME & COMBOS.ᐟ",
-   "genre": "爵士",
    "niuer": false
   },
   {
@@ -7357,6 +7343,22 @@
    "source": "OPENTIX",
    "genre": "古典",
    "niuer": false
+  },
+  {
+   "id": "2122159811095896065",
+   "title": "薪格音樂教室2026學生發表會",
+   "url": "https://www.opentix.life/event/2122159811095896065",
+   "image": "https://s3.resource.opentix.life/default/programInfoDefault.png",
+   "organizer": "邱玟翠",
+   "venue": "",
+   "desc": "代印票券",
+   "start": null,
+   "end": null,
+   "onSale": null,
+   "source": "OPENTIX",
+   "genre": "其他",
+   "niuer": false,
+   "city": ""
   }
  ]
 }
