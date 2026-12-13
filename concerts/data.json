@@ -1,108 +1,23 @@
 {
- "generated": "2026-12-13T17:56+08:00",
+ "generated": "2026-12-14T02:45+08:00",
  "sources": {
   "OPENTIX": {
    "ok": true,
-   "count": 406,
-   "updated": "2026-12-13T17:56+08:00"
+   "count": 400,
+   "updated": "2026-12-14T02:45+08:00"
   },
   "KKTIX": {
    "ok": true,
    "count": 0,
-   "updated": "2026-12-13T17:56+08:00"
+   "updated": "2026-12-14T02:45+08:00"
   },
   "Blue Note Taipei": {
    "ok": true,
    "count": 18,
-   "updated": "2026-12-13T17:56+08:00"
+   "updated": "2026-12-14T02:45+08:00"
   }
  },
  "events": [
-  {
-   "id": "2099373541972262913",
-   "title": "《古典・當代・跨界》尤里·凱恩 與 新藝術管弦樂團",
-   "url": "https://www.opentix.life/event/2099373541972262913",
-   "image": "https://s3.resource.opentix.life/upload/program/1789364287351MxAUpbFqp1.png",
-   "organizer": "台灣Sappho跨界音樂協會",
-   "venue": "誠品表演廳",
-   "desc": "地點:誠品表演廳,主辦單位:台灣Sappho跨界音樂協會,《古典・當代・跨界》URI CAINE・TAIPEI 2026尤里・凱恩 與 新藝術管弦樂團Uri Caine with Ars Nova Chamber & Sinfonietta Orchestra ——2026.12.13｜誠品表演廳 Eslite Performance Hall——Uri Caine 尤里・凱恩｜鋼琴・作曲・編曲新",
-   "start": "2026-12-13T19:30+08:00",
-   "end": "2026-12-13T21:00+08:00",
-   "onSale": "2026-09-18T17:00+08:00",
-   "price": "800–2500",
-   "city": "臺北市",
-   "source": "OPENTIX",
-   "genre": "古典",
-   "niuer": false
-  },
-  {
-   "id": "2096886851738198017",
-   "title": "2026  VoxUnity International Choral Festival 沃！國際合唱音樂節",
-   "url": "https://www.opentix.life/event/2096886851738198017",
-   "image": "https://s3.resource.opentix.life/upload/program/1788787852015nmlabFcETu.jpeg",
-   "organizer": "台北室內合唱團",
-   "venue": "新北市藝文中心演藝廳",
-   "desc": "地點:新北市藝文中心演藝廳,主辦單位:台北室內合唱團,VoxUnity 沃！國際合唱音樂節－跨國攜手，營造在地藝術文化特色 VoxUnity 國際合唱音樂節前身為「室內同樂會」系列音樂會，自 2014 年啟動，在十年之間，台北室內合唱學苑下設的合唱團隊，結合國內外合唱團體，從社區文化營造的概念出發，呈現合唱豐富多元的層次，傳達與觀眾共鳴、與社會共識的動人音樂。2026 VoxUnity 國際合唱音樂節是台北室",
-   "start": "2026-12-13T19:30+08:00",
-   "end": "2026-12-13T21:30+08:00",
-   "onSale": "2026-09-16T12:00+08:00",
-   "price": "500–2500",
-   "city": "新北市",
-   "source": "OPENTIX",
-   "genre": "古典",
-   "niuer": false
-  },
-  {
-   "id": "2093894064069353473",
-   "title": "絕美蕭邦 ～ 林瑋祺2026鋼琴獨奏會",
-   "url": "https://www.opentix.life/event/2093894064069353473",
-   "image": "https://s3.resource.opentix.life/upload/program/17885133606572LdGr6axZY.png",
-   "organizer": "斐亞文化藝術股份有限公司",
-   "venue": "國家兩廳院演奏廳",
-   "desc": "地點:國家兩廳院演奏廳,主辦單位:斐亞文化藝術股份有限公司,鋼琴家林瑋祺在2026年以『絕美蕭邦Exquisite Chopin』為主題，規劃了這一場完全蕭邦的音樂會，分享蕭邦留給後世的絕美珍寶，是讓我們望向悠遠詩意、如歌的船歌、是我們在靜夜裡沉澱反思的夜曲、是明快充滿生命力的馬厝卡舞曲、結合幻想曲風令人眩目懾服的幻想波蘭舞曲、以及他最後一首鋼琴奏鳴曲。 陪伴著我們的蕭邦作品永遠都在，十九世紀燦爛的藝術，在",
-   "start": "2026-12-13T19:30+08:00",
-   "end": "2026-12-13T21:30+08:00",
-   "onSale": "2026-09-07T12:00+08:00",
-   "price": "500–1500",
-   "city": "臺北市",
-   "source": "OPENTIX",
-   "genre": "古典",
-   "niuer": false
-  },
-  {
-   "id": "1955916913608867841",
-   "title": "2026風動室內樂團《無限》ACG電玩動漫音樂會",
-   "url": "https://www.opentix.life/event/1955916913608867841",
-   "image": "https://s3.resource.opentix.life/upload/program/1790956339672p0u8fzUvTu.jpeg",
-   "organizer": "花格子藝術有限公司",
-   "venue": "臺北表演藝術中心 大劇院",
-   "desc": "地點:臺北表演藝術中心 大劇院,主辦單位:花格子藝術有限公司,風動室內樂團,📰《FF7》「片翼天使」震撼全場、《還願》催淚壓軸！📰WirForce交響曲動畫金曲連發，童年殺回憶最終章！🔥《無限》ACG 電玩動畫音樂會 熱血集結🔥✨ 全台ACG迷瘋狂敲碗，巡迴場次場場爆滿🎺✨ 舞台效果震撼現場，專業演奏家同台共鳴❤️‍🔥✨ 超嗨！直接從音樂會變成演唱會🤣💖演出曲目💖每場曲目不盡相同，購票前請參考公告內容，確認後再購票",
-   "start": "2026-12-13T19:30+08:00",
-   "end": "2026-12-13T21:10+08:00",
-   "onSale": "2026-06-01T12:00+08:00",
-   "price": "800–2200",
-   "city": "臺北市",
-   "source": "OPENTIX",
-   "genre": "古典",
-   "niuer": false
-  },
-  {
-   "id": "2107375075751231488",
-   "title": "林佳鋐2026鋼琴獨奏會",
-   "url": "https://www.opentix.life/event/2107375075751231488",
-   "image": "https://s3.resource.opentix.life/upload/program/1794815871170E7vBP4IpwB.jpeg",
-   "organizer": "黎門藝術工作室",
-   "venue": "國家音樂廳",
-   "desc": "地點:國家音樂廳,主辦單位:黎門藝術工作室,一場探索巴哈鍵盤音樂靈魂的旅程即將展開，從《音樂的奉獻》精妙而嚴謹的賦格藝術，到《C大調薩拉邦德變奏曲》與《義大利風格的A小調詠嘆調變奏曲》的細膩變化，再走進經典鉅作《郭德堡變奏曲》，感受理性與情感在層層對位與變奏之間交織出的無窮色彩，邀請您走進巴哈深邃而迷人的音樂世界，探索鍵盤音樂無限的藝術可能。【演出曲目】Johann Sebastian Bach: 約",
-   "start": "2026-12-13T19:30+08:00",
-   "end": "2026-12-13T21:30+08:00",
-   "onSale": "2026-10-26T12:00+08:00",
-   "price": "500–1600",
-   "city": "臺北市",
-   "source": "OPENTIX",
-   "genre": "古典",
-   "niuer": false
-  },
   {
    "id": "bluenote-tai-bei-lan-diao-di-er-zhou-ri-te-yan-chen-zi-zhang-san-zhong-zou-1213",
    "source": "Blue Note Taipei",
@@ -2820,20 +2735,6 @@
    "city": "臺北市",
    "source": "OPENTIX",
    "genre": "古典",
-   "niuer": false
-  },
-  {
-   "id": "bluenote-tai-bei-lan-diao-shou-zhou-zhou-liu-te-yan-xiao-jiu-guan-li-de-da-le-tuan-9-0102",
-   "source": "Blue Note Taipei",
-   "title": "台北藍調 首週週六特演 小酒館裡的大樂團 Sing Sang Sung with ETO | Every 1st Sat",
-   "url": "https://www.bluenotetaipei.com/event-details/tai-bei-lan-diao-shou-zhou-zhou-liu-te-yan-xiao-jiu-guan-li-de-da-le-tuan-9",
-   "start": "2027-01-02T21:00+08:00",
-   "end": "2027-01-02T23:30+08:00",
-   "venue": "Blue Note Taipei 台北藍調",
-   "city": "臺北市",
-   "organizer": "Blue Note Taipei",
-   "desc": "꒰ 每月的首週週六 晚間九點開演 ꒱ ETO爵士大樂團將帶來長達三小時的熱力演出𓂃邀請您咫尺領受大樂團的奔騰狂放𓂃以及簡約編制的小樂隊協奏 ⊹+ SING SANG SUNG WITH ETO.ᐟ BIG BAND SHOWTIME & COMBOS.ᐟ",
-   "genre": "爵士",
    "niuer": false
   },
   {
@@ -7136,22 +7037,6 @@
    "source": "OPENTIX",
    "genre": "古典",
    "niuer": false
-  },
-  {
-   "id": "2095048717894885376",
-   "title": "納莫拉澤2026鋼琴獨奏會",
-   "url": "https://www.opentix.life/event/2095048717894885376",
-   "image": "https://s3.resource.opentix.life/upload/program/1788333418016rW5xkNkKVl.jpeg",
-   "organizer": "鵬博藝術股份有限公司",
-   "venue": "",
-   "desc": "「擁有所有你能想像的色彩和風格，以及令人敬畏的技巧。他的演奏就像一部引人入勝的小說，讓你迫不及待想知道接下來會發生什麼。」《留聲機雜誌》納莫拉澤是一位極具遠見的鋼琴家和作曲家，2018年他榮獲加拿大卡加利霍恩斯國際鋼琴大賽冠軍，從此聲名鵲起，憑藉精彩的演奏與錄音贏得國際讚譽。他被《BBC音樂雜誌》評為「明日之星」，並被《留聲機雜誌》評為「值得關注的音樂家」。",
-   "start": null,
-   "end": null,
-   "onSale": null,
-   "source": "OPENTIX",
-   "genre": "古典",
-   "niuer": false,
-   "city": ""
   },
   {
    "id": "2080669466082271233",
