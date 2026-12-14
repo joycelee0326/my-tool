@@ -1,20 +1,20 @@
 {
- "generated": "2026-12-14T10:14+08:00",
+ "generated": "2026-12-14T18:36+08:00",
  "sources": {
   "OPENTIX": {
    "ok": true,
-   "count": 400,
-   "updated": "2026-12-14T10:14+08:00"
+   "count": 404,
+   "updated": "2026-12-14T18:36+08:00"
   },
   "KKTIX": {
    "ok": true,
    "count": 0,
-   "updated": "2026-12-14T10:14+08:00"
+   "updated": "2026-12-14T18:36+08:00"
   },
   "Blue Note Taipei": {
    "ok": true,
    "count": 18,
-   "updated": "2026-12-14T10:14+08:00"
+   "updated": "2026-12-14T18:36+08:00"
   }
  },
  "events": [
@@ -3840,6 +3840,23 @@
    "niuer": false
   },
   {
+   "id": "2129792307380662273",
+   "title": "Sailing with Music 與音樂同航",
+   "url": "https://www.opentix.life/event/2129792307380662273",
+   "image": "https://s3.resource.opentix.life/upload/program/1796616677080ARAgDhQKvG.png",
+   "organizer": "沐威愛樂管樂團",
+   "venue": "台北生技園區多功能廳",
+   "desc": "地點:台北生技園區多功能廳,主辦單位:沐威愛樂管樂團,｜演出曲目｜Sailing with Whales／Rossano GalanteAt Dawn They Slept／Jay BocookThe Legend of 1900／Ennio Morricone, arr. Jun NagaoTitanic／James Horner, arr. Calvin Custer…and more《Sailing wi",
+   "start": "2027-01-23T14:00+08:00",
+   "end": "2027-01-23T16:00+08:00",
+   "onSale": "2026-12-14T12:00+08:00",
+   "price": "150",
+   "city": "臺北市",
+   "source": "OPENTIX",
+   "genre": "古典",
+   "niuer": false
+  },
+  {
    "id": "2122208767293202433",
    "title": "跨樂鋼琴三重奏 跨樂知音II",
    "url": "https://www.opentix.life/event/2122208767293202433",
@@ -4294,6 +4311,23 @@
    "onSale": "2026-09-04T12:00+08:00",
    "price": "600–3000",
    "city": "高雄市",
+   "source": "OPENTIX",
+   "genre": "古典",
+   "niuer": false
+  },
+  {
+   "id": "2125483689462870017",
+   "title": "《新世界號角》王濟揚法國號獨奏會",
+   "url": "https://www.opentix.life/event/2125483689462870017",
+   "image": "https://s3.resource.opentix.life/upload/program/17959675039586DcT6cUfzB.jpeg",
+   "organizer": "王濟揚",
+   "venue": "國家兩廳院演奏廳",
+   "desc": "地點:國家兩廳院演奏廳,主辦單位:王濟揚,本場音樂會由王濟揚攜手鋼琴合作藝術家黃奕瑜，以「新世界號角」為題，呈現有別於歐洲古典傳統的法國號音樂風貌。曲目從旅美期間接觸的曲目出發，透過法國號獨奏與鋼琴的對話，呈現當代作曲家融合古典結構、藍調色彩與個人語言的樂句，勾勒出法國號跨越傳統框架的音樂軌跡。【演出者】法國號｜王濟揚鋼琴｜黃奕瑜【演出曲目】Kerry Turner: Sonata for Horn",
+   "start": "2027-02-01T19:30+08:00",
+   "end": "2027-02-01T21:00+08:00",
+   "onSale": "2026-12-14T12:00+08:00",
+   "price": "300–500",
+   "city": "臺北市",
    "source": "OPENTIX",
    "genre": "古典",
    "niuer": false
@@ -5285,6 +5319,23 @@
    "niuer": false
   },
   {
+   "id": "2130551732023906305",
+   "title": "2027春夏樂季《曉》陳美安與ESO",
+   "url": "https://www.opentix.life/event/2130551732023906305",
+   "image": "https://s3.resource.opentix.life/upload/program/1797220205265yFY8PJyyow.jpeg",
+   "organizer": "長榮交響樂團",
+   "venue": "臺中國家歌劇院大劇院",
+   "desc": "地點:臺中國家歌劇院大劇院,國家音樂廳,主辦單位:長榮交響樂團,現在就免費加入ESO會員（點我註冊），並完成OPENTIX綁定會員，獨享會員預購折扣！聖彼得堡、美國、巴黎，下一站，福爾摩沙。 長年活躍國際樂壇的指揮家陳美安首度攜手長榮交響樂團，以葛令卡《魯斯蘭與柳德米拉》序曲揭開序幕；並攜手甫獲2026年印第安納波利斯國際小提琴比賽金獎的裘敏芝(Karisa Chiu)，演出巴伯《小提琴協奏曲》，在悠長歌唱與炫",
+   "start": "2027-03-19T19:30+08:00",
+   "end": "2027-03-21T16:00+08:00",
+   "onSale": "2026-12-14T12:00+08:00",
+   "price": "600–3600",
+   "city": "臺中市",
+   "source": "OPENTIX",
+   "genre": "古典",
+   "niuer": false
+  },
+  {
    "id": "2079207431066738689",
    "title": "NTSO波希米亞隨想",
    "url": "https://www.opentix.life/event/2079207431066738689",
@@ -5299,6 +5350,23 @@
    "city": "彰化縣",
    "source": "OPENTIX",
    "genre": "古典",
+   "niuer": false
+  },
+  {
+   "id": "2130140036444590080",
+   "title": "《探戈小酒館》阿根廷探戈音樂 X 舞蹈",
+   "url": "https://www.opentix.life/event/2130140036444590080",
+   "image": "https://s3.resource.opentix.life/upload/program/1796949209493E5UNYhfcUz.jpeg",
+   "organizer": "艾瑪探戈樂團",
+   "venue": "臺北市客家音樂戲劇中心二樓劇場",
+   "desc": "地點:臺北市客家音樂戲劇中心二樓劇場,主辦單位:艾瑪探戈樂團,在新探戈之父皮亞佐拉的作品《Yo Soy María我是瑪莉亞》中，瑪莉亞是布宜諾斯艾利斯市的化身，帶著夜晚的神祕、探戈的激情，以及令人無法抗拒的魅惑。她讓男人為之瘋狂，讓女人心生嫉妒；她經歷死亡與重生，如同這座探戈之城的命運，在愛與慾望、毀滅與新生之間輪迴。而在瑪莉亞出現之前，探戈早已收藏了無數人生的片段。那些發生在街角、舞池與深夜酒館裡的故事，關於思念、",
+   "start": "2027-03-20T19:30+08:00",
+   "end": "2027-03-20T21:00+08:00",
+   "onSale": "2026-12-14T12:00+08:00",
+   "price": "1000–2000",
+   "city": "臺北市",
+   "source": "OPENTIX",
+   "genre": "流行",
    "niuer": false
   },
   {
