@@ -1,37 +1,23 @@
 {
- "generated": "2026-12-14T02:45+08:00",
+ "generated": "2026-12-14T10:14+08:00",
  "sources": {
   "OPENTIX": {
    "ok": true,
    "count": 400,
-   "updated": "2026-12-14T02:45+08:00"
+   "updated": "2026-12-14T10:14+08:00"
   },
   "KKTIX": {
    "ok": true,
    "count": 0,
-   "updated": "2026-12-14T02:45+08:00"
+   "updated": "2026-12-14T10:14+08:00"
   },
   "Blue Note Taipei": {
    "ok": true,
    "count": 18,
-   "updated": "2026-12-14T02:45+08:00"
+   "updated": "2026-12-14T10:14+08:00"
   }
  },
  "events": [
-  {
-   "id": "bluenote-tai-bei-lan-diao-di-er-zhou-ri-te-yan-chen-zi-zhang-san-zhong-zou-1213",
-   "source": "Blue Note Taipei",
-   "title": "台北藍調 第二週日特演 陳子彰三重奏 Daniel Chen Trio | 1213",
-   "url": "https://www.bluenotetaipei.com/event-details/tai-bei-lan-diao-di-er-zhou-ri-te-yan-chen-zi-zhang-san-zhong-zou",
-   "start": "2026-12-13T21:00+08:00",
-   "end": "2026-12-13T23:00+08:00",
-   "venue": "Blue Note Taipei 台北藍調",
-   "city": "臺北市",
-   "organizer": "Blue Note Taipei",
-   "desc": "由爵士吉他手陳子彰領銜的重奏團 為您帶來經典雋永的爵士曲目 Led by guitarist Daniel Chen, the group will perform mellow jazz standards. [ 陳子彰 Daniel Chen | Guitar ] [ 林后進 Hou Chin Lin | Bass ] [ 林俊宏 Jeffrey Lin | Drums ]",
-   "genre": "爵士",
-   "niuer": false
-  },
   {
    "id": "2117526901913120769",
    "title": "《人聲之書：合唱的藝術時光》",
@@ -2738,6 +2724,20 @@
    "niuer": false
   },
   {
+   "id": "bluenote-tai-bei-lan-diao-shou-zhou-zhou-liu-te-yan-xiao-jiu-guan-li-de-da-le-tuan-9-0102",
+   "source": "Blue Note Taipei",
+   "title": "台北藍調 首週週六特演 小酒館裡的大樂團 Sing Sang Sung with ETO | Every 1st Sat",
+   "url": "https://www.bluenotetaipei.com/event-details/tai-bei-lan-diao-shou-zhou-zhou-liu-te-yan-xiao-jiu-guan-li-de-da-le-tuan-9",
+   "start": "2027-01-02T21:00+08:00",
+   "end": "2027-01-02T23:30+08:00",
+   "venue": "Blue Note Taipei 台北藍調",
+   "city": "臺北市",
+   "organizer": "Blue Note Taipei",
+   "desc": "꒰ 每月的首週週六 晚間九點開演 ꒱ ETO爵士大樂團將帶來長達三小時的熱力演出𓂃邀請您咫尺領受大樂團的奔騰狂放𓂃以及簡約編制的小樂隊協奏 ⊹+ SING SANG SUNG WITH ETO.ᐟ BIG BAND SHOWTIME & COMBOS.ᐟ",
+   "genre": "爵士",
+   "niuer": false
+  },
+  {
    "id": "2121121356337750017",
    "title": "Give Me FIve - 基隆少年合唱團五周年團慶音樂會",
    "url": "https://www.opentix.life/event/2121121356337750017",
@@ -2837,6 +2837,20 @@
    "city": "臺北市",
    "source": "OPENTIX",
    "genre": "古典",
+   "niuer": false
+  },
+  {
+   "id": "bluenote-tai-bei-lan-diao-shou-zhou-zhou-ri-te-yan-mai-ke-wang-yuan-chuang-si-zhong-zou-6-0103",
+   "source": "Blue Note Taipei",
+   "title": "台北藍調 首週週日特演 麥可王原創四重奏 MWQ | Every 1st Sunday 0103",
+   "url": "https://www.bluenotetaipei.com/event-details/tai-bei-lan-diao-shou-zhou-zhou-ri-te-yan-mai-ke-wang-yuan-chuang-si-zhong-zou-6",
+   "start": "2027-01-03T21:00+08:00",
+   "end": "2027-01-03T23:00+08:00",
+   "venue": "Blue Note Taipei 台北藍調",
+   "city": "臺北市",
+   "organizer": "Blue Note Taipei",
+   "desc": "每月的首週週日夜晚 長號名家王于維 集結樂壇拔尖好手 將帶來精彩的個人原創曲目𓂃 Every 1st Sunday, led by amazing trombonist Michael Wang, the stellar group will perform his originals. [ 王于維 Michael Wang | Trombone ] [ 曾增譯 Tseng Tseng-Yi | Piano ] [ 紀安 Julian Wittich | Bass ] [ 林",
+   "genre": "爵士",
    "niuer": false
   },
   {
