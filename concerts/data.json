@@ -1,105 +1,23 @@
 {
- "generated": "2026-12-14T18:36+08:00",
+ "generated": "2026-12-15T04:20+08:00",
  "sources": {
   "OPENTIX": {
    "ok": true,
-   "count": 404,
-   "updated": "2026-12-14T18:36+08:00"
+   "count": 400,
+   "updated": "2026-12-15T04:20+08:00"
   },
   "KKTIX": {
    "ok": true,
    "count": 0,
-   "updated": "2026-12-14T18:36+08:00"
+   "updated": "2026-12-15T04:20+08:00"
   },
   "Blue Note Taipei": {
    "ok": true,
    "count": 18,
-   "updated": "2026-12-14T18:36+08:00"
+   "updated": "2026-12-15T04:20+08:00"
   }
  },
  "events": [
-  {
-   "id": "2117526901913120769",
-   "title": "《人聲之書：合唱的藝術時光》",
-   "url": "https://www.opentix.life/event/2117526901913120769",
-   "image": "https://s3.resource.opentix.life/upload/program/17945365615700rOlwwIKvb.png",
-   "organizer": "高市府聲樂合唱團",
-   "venue": "衛武營國家藝術文化中心音樂廳",
-   "desc": "地點:衛武營國家藝術文化中心音樂廳,主辦單位:高市府聲樂合唱團,節目介紹:多元融滙，聲樂美學全面展現節目跨越宗教心靈樂章、中國藝術歌曲、經典歌劇選粹至在地台語民謠與通俗金曲，展現聲樂合唱的豐富面貌與深厚渲染力。歌劇選粹曲目，原汁原味澎湃呈現精選馬斯卡尼《鄉村騎士》熱烈大膽的合唱與獨唱片段，以及多尼采蒂、普契尼經典詠嘆調，由獨唱家與合唱團攜手交織戲劇張力。深耕在地，經典民歌重塑新聲特別安排《望你早歸》、《雨月花》及《雨中即",
-   "start": "2026-12-14T19:30+08:00",
-   "end": "2026-12-14T21:20+08:00",
-   "onSale": "2026-11-12T12:00+08:00",
-   "price": "600–1600",
-   "city": "高雄市",
-   "source": "OPENTIX",
-   "genre": "古典",
-   "niuer": false
-  },
-  {
-   "id": "2110562283313065984",
-   "title": "光之境-吳思潔、林灝維&台北愛樂",
-   "url": "https://www.opentix.life/event/2110562283313065984",
-   "image": "https://s3.resource.opentix.life/upload/program/1792567509219vCQ0AF3kQn.jpeg",
-   "organizer": "台北愛樂青年管弦樂團",
-   "venue": "國家音樂廳",
-   "desc": "地點:國家音樂廳,主辦單位:台北愛樂青年管弦樂團,財團法人台北愛樂文教基金會,從熟悉的旋律，到充滿北國氣息的交響樂章，一場有故事、有亮點，也有滿滿青春能量的音樂會，即將登上國家音樂廳！ 曾是台北愛樂青年管弦樂團團員的指揮吳思潔，如今已活躍於國際舞台，曾獲英國 BBC 交響樂團指揮大賽首獎，並受指揮大師里卡多・慕提（Riccardo Muti）邀請參與歌劇製作，更曾臨時接棒指揮《納布果》。這一次，她將帶著多年累積的國際經驗，回",
-   "start": "2026-12-14T19:30+08:00",
-   "end": "2026-12-14T21:30+08:00",
-   "onSale": "2026-10-22T12:00+08:00",
-   "price": "500–1500",
-   "city": "臺北市",
-   "source": "OPENTIX",
-   "genre": "古典",
-   "niuer": false
-  },
-  {
-   "id": "2101925846912507905",
-   "title": "彌賽亞：永不止息的樂章",
-   "url": "https://www.opentix.life/event/2101925846912507905",
-   "image": "https://s3.resource.opentix.life/upload/program/1789972250110hOqxp0Gg8P.jpeg",
-   "organizer": "沈新欽美聲團",
-   "venue": "臺中國家歌劇院中劇院",
-   "desc": "地點:臺中國家歌劇院中劇院,主辦單位:沈新欽美聲團,彌賽亞：永不止息的樂章Messiah: Music that Lives on Forever《彌賽亞》是韓德爾最受推崇的神劇，也是⻄⽅⾳樂史上最具代表性的經典之⼀。全曲以《聖經》經⽂為唯⼀⽂本，由詩⼈查爾斯．詹寧斯（Charles Jennens）精⼼編纂。本場⾳樂會將以三個部分中的精華選粹演出，透過優美細膩的宣敘調、動⼈的詠嘆調與戲劇張⼒⼗⾜的合唱，交織",
-   "start": "2026-12-14T19:30+08:00",
-   "end": "2026-12-14T21:30+08:00",
-   "onSale": "2026-10-01T12:00+08:00",
-   "price": "500–1800",
-   "city": "臺中市",
-   "source": "OPENTIX",
-   "genre": "古典",
-   "niuer": false
-  },
-  {
-   "id": "2095692054400499713",
-   "title": "臺灣國際吉他藝術節2026「世紀新星 II」",
-   "url": "https://www.opentix.life/event/2095692054400499713",
-   "image": "https://s3.resource.opentix.life/upload/program/1788664204573GTyn0xZdY2.png",
-   "organizer": "台北創世紀室內暨吉他樂團",
-   "venue": "國家兩廳院演奏廳",
-   "desc": "地點:國家兩廳院演奏廳,主辦單位:台北創世紀室內暨吉他樂團,猪居亜美𝐀𝐌𝐈 𝐈𝐍𝐎𝐈 X 岡本拓也𝐓𝐀𝐊𝐔𝐘𝐀 𝐎𝐊𝐀𝐌𝐎𝐓𝐎兩位新世代吉他新星，同晚震撼登場 六弦穿越時空~一位以歷史琴音描繪優雅與層次，一位以古典吉他釋放搖滾能量，探索古典吉他的全新可能！ 兩位演奏家、兩種鮮明風格：岡本拓也𝐓𝐀𝐊𝐔𝐘𝐀 𝐎𝐊𝐀𝐌𝐎𝐓𝐎以十",
-   "start": "2026-12-14T19:30+08:00",
-   "end": "2026-12-14T21:30+08:00",
-   "onSale": "2026-10-06T12:00+08:00",
-   "price": "1000–1200",
-   "city": "臺北市",
-   "source": "OPENTIX",
-   "genre": "古典",
-   "niuer": false
-  },
-  {
-   "id": "bluenote-tai-bei-lan-diao-zhou-yi-te-yan-ta-ta-men-yan-zhong-de-shi-jie-1214",
-   "source": "Blue Note Taipei",
-   "title": "台北藍調 週一特演 他⌁她們眼中的世界 Through the Eyes of Jazz Songwriters | 1214",
-   "url": "https://www.bluenotetaipei.com/event-details/tai-bei-lan-diao-zhou-yi-te-yan-ta-ta-men-yan-zhong-de-shi-jie",
-   "start": "2026-12-14T21:00+08:00",
-   "end": "2026-12-14T23:00+08:00",
-   "venue": "Blue Note Taipei 台北藍調",
-   "city": "臺北市",
-   "organizer": "Blue Note Taipei",
-   "desc": "當代歐美已逐漸發展出有別於傳統爵士樂的創作語彙 +⊹ 更融入歐洲古典音樂的語彙與美學思維,在他們的音樂與演唱之中展現了哪些不同於以往的當代特色? 本場演出集結優秀音樂家演繹𓂃Esperanza Spalding、 Gabriel Kahane、Emma Frank 及 Norma Winstone等當代重要音樂家的作品 ̊‧ 這不僅是一場音樂演出,更是一次深入聲音創作的交流 ⊰ 我們將透過演奏細細品味當代爵士人聲作品中動人的細節, 探索這些創作者如何以獨特的音樂語言,描繪他們",
-   "genre": "爵士",
-   "niuer": false
-  },
   {
    "id": "2114926880582537216",
    "title": "立陶宛Vilnius國家合唱團-首度訪台音樂會",
@@ -367,7 +285,7 @@
    "id": "2110677919551815681",
    "title": "夜之靜域 何婉甄鋼琴獨奏會~~你不在的地方，才有幸福",
    "url": "https://www.opentix.life/event/2110677919551815681",
-   "image": "https://s3.resource.opentix.life/default/programInfoDefault.png",
+   "image": "https://s3.resource.opentix.life/upload/program/1797247924076EFTNjyG6iL.png",
    "organizer": "何婉甄",
    "venue": "國家兩廳院演奏廳",
    "desc": "地點:國家兩廳院演奏廳,主辦單位:何婉甄,本場音樂會以 “Hymne à la Nuit”／〈夜之靜域〉為題，將「夜」作為引導聽覺的隱形軸線。在舒伯特與李斯特的作品中，我們聽見的並非單純的情緒抒發，而是人在夜色籠罩下，面對自身的種種姿態。 這是一趟從呼喚走向成形的旅程。從夜裡靜謐的懇切，到如微光般閃爍的明暗交替；中場過後，經歷意識的消散與停滯、對命運的叩問，最終匯聚成龐大而堅實的音樂結構，",
@@ -2854,6 +2772,20 @@
    "niuer": false
   },
   {
+   "id": "bluenote-tai-bei-lan-diao-zhou-yi-te-yan-lin-wei-sheng-ji-ta-san-zhong-zou-18-0104",
+   "source": "Blue Note Taipei",
+   "title": "台北藍調 週一特演 林煒盛吉他三重奏 | Lin WeiSheng Guitar Trio 0104",
+   "url": "https://www.bluenotetaipei.com/event-details/tai-bei-lan-diao-zhou-yi-te-yan-lin-wei-sheng-ji-ta-san-zhong-zou-18",
+   "start": "2027-01-04T21:00+08:00",
+   "end": "2027-01-04T23:00+08:00",
+   "venue": "Blue Note Taipei 台北藍調",
+   "city": "臺北市",
+   "organizer": "Blue Note Taipei",
+   "desc": "擅長演奏吉他與貝斯的爵士名家林煒盛 搭檔貝斯手紀安及鼓手Teemu 滿載爵士經典的吉他三重奏 精彩可期𓂃Famous bass/guitar player Lin Weisheng will perform popular jazz standards with Julian Wittich on bass, Teemu Mustonen on drums.",
+   "genre": "爵士",
+   "niuer": false
+  },
+  {
    "id": "2116506394101301249",
    "title": "絢麗系列 — 馬洛費耶夫鋼琴獨奏會",
    "url": "https://www.opentix.life/event/2116506394101301249",
@@ -4322,7 +4254,7 @@
    "image": "https://s3.resource.opentix.life/upload/program/17959675039586DcT6cUfzB.jpeg",
    "organizer": "王濟揚",
    "venue": "國家兩廳院演奏廳",
-   "desc": "地點:國家兩廳院演奏廳,主辦單位:王濟揚,本場音樂會由王濟揚攜手鋼琴合作藝術家黃奕瑜，以「新世界號角」為題，呈現有別於歐洲古典傳統的法國號音樂風貌。曲目從旅美期間接觸的曲目出發，透過法國號獨奏與鋼琴的對話，呈現當代作曲家融合古典結構、藍調色彩與個人語言的樂句，勾勒出法國號跨越傳統框架的音樂軌跡。【演出者】法國號｜王濟揚鋼琴｜黃奕瑜【演出曲目】Kerry Turner: Sonata for Horn",
+   "desc": "地點:國家兩廳院演奏廳,主辦單位:王濟揚,本場音樂會由王濟揚攜手鋼琴合作藝術家黃奕瑜，以「新世界號角」為題，呈現有別於歐洲古典傳統的法國號音樂風貌。由旅美期間接觸的曲目出發，透過法國號與鋼琴的對話，呈現當代作曲家融合古典結構、藍調色彩與個人語言的樂句，勾勒出法國號跨越傳統框架的音樂軌跡。【演出者】法國號｜王濟揚鋼琴｜黃奕瑜【演出曲目】Kerry Turner: Sonata for Horn and",
    "start": "2027-02-01T19:30+08:00",
    "end": "2027-02-01T21:00+08:00",
    "onSale": "2026-12-14T12:00+08:00",
@@ -4509,7 +4441,7 @@
    "image": "https://s3.resource.opentix.life/upload/program/1796820507082G1A1QsyVVH.jpeg",
    "organizer": "香頌室內樂團",
    "venue": "臺北市中山堂光復廳",
-   "desc": "地點:臺北市中山堂光復廳,主辦單位:香頌室內樂團,",
+   "desc": "地點:臺北市中山堂光復廳,主辦單位:香頌室內樂團,臺北香頌青年管弦樂團台北香頌致力於古典音樂藝術教育推廣，2010年成立附設團 - 台北香頌青年管弦樂團（Chansontpe Youth Orchestra, CYO），以〝音樂是一生的興趣〞為號召，招募 5 年以上音樂基礎，來自各地的優秀演奏者，透過最優秀音樂家們指導，專業的分部、合奏、室內樂訓練。目標是用音樂陪伴成長，成為一生的好夥伴。除了定期依照各式主",
    "start": "2027-02-14T14:30+08:00",
    "end": "2027-02-14T16:30+08:00",
    "onSale": "2026-12-11T12:00+08:00",
