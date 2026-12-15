@@ -1,88 +1,23 @@
 {
- "generated": "2026-12-15T16:05+08:00",
+ "generated": "2026-12-16T00:36+08:00",
  "sources": {
   "OPENTIX": {
    "ok": true,
-   "count": 410,
-   "updated": "2026-12-15T16:05+08:00"
+   "count": 409,
+   "updated": "2026-12-16T00:36+08:00"
   },
   "KKTIX": {
    "ok": true,
    "count": 0,
-   "updated": "2026-12-15T16:05+08:00"
+   "updated": "2026-12-16T00:36+08:00"
   },
   "Blue Note Taipei": {
    "ok": true,
    "count": 18,
-   "updated": "2026-12-15T16:05+08:00"
+   "updated": "2026-12-16T00:36+08:00"
   }
  },
  "events": [
-  {
-   "id": "2114926880582537216",
-   "title": "立陶宛Vilnius國家合唱團-首度訪台音樂會",
-   "url": "https://www.opentix.life/event/2114926880582537216",
-   "image": "https://s3.resource.opentix.life/upload/program/1794379716242EuoWtNHcql.jpeg",
-   "organizer": "財團法人台北愛樂文教基金會",
-   "venue": "臺中國家歌劇院大劇院",
-   "desc": "地點:臺中國家歌劇院大劇院,屏東演藝廳音樂廳,國家音樂廳,主辦單位:財團法人台北愛樂文教基金會,#立陶宛國家級合唱團 #純粹人聲唱響立陶宛的聲音風景 首次來臺立陶宛擁有深厚的合唱傳統，歌唱不僅是音樂藝術，更承載著民族的文化記憶。成立於1970年的立陶宛國家Vilnius合唱團（State Choir Vilnius），是立陶宛最具代表性的專業合唱團之一，並於2010年正式獲授「國家合唱團」地位。自2015年起，由藝術總監暨首席指揮-丹布勞斯卡",
-   "start": "2026-12-15T19:30+08:00",
-   "end": "2026-12-20T15:40+08:00",
-   "onSale": "2026-10-29T12:00+08:00",
-   "price": "300–3000",
-   "city": "臺中市",
-   "source": "OPENTIX",
-   "genre": "古典",
-   "niuer": false
-  },
-  {
-   "id": "2102965715002503169",
-   "title": "潘昱同鋼琴獨奏會",
-   "url": "https://www.opentix.life/event/2102965715002503169",
-   "image": "https://s3.resource.opentix.life/upload/program/17902204114934QiTbNI8mq.jpeg",
-   "organizer": "潘昱同",
-   "venue": "國家兩廳院演奏廳",
-   "desc": "地點:國家兩廳院演奏廳,衛武營國家藝術文化中心表演廳,主辦單位:潘昱同,時逢強仕之年，從近年幾場個人獨奏會所關注的領域——2023年《戀曲》關切斯拉夫浪漫派、2024年《敘事曲：英雌回憶錄》以克拉拉·舒曼視角重溫德意志浪漫派、2025年《致偉大藝術家》聚焦蕭斯塔科維契——精選出玻特基耶維奇《悲歌》、《敘事曲》、羅伯特·舒曼《第一號奏鳴曲》、蕭邦《船歌》、蕭斯塔科維契《升F大調前奏與賦格》以及梅特涅《敘事奏鳴曲》。每首曲目均回應過",
-   "start": "2026-12-15T19:30+08:00",
-   "end": "2026-12-23T21:40+08:00",
-   "onSale": "2026-10-01T12:00+08:00",
-   "price": "500–1200",
-   "city": "臺北市",
-   "source": "OPENTIX",
-   "genre": "古典",
-   "niuer": false
-  },
-  {
-   "id": "2092559448512712705",
-   "title": "交響樂的天空XII 琴的魔手",
-   "url": "https://www.opentix.life/event/2092559448512712705",
-   "image": "https://s3.resource.opentix.life/upload/program/1788247923987FVpTkMgGHb.jpeg",
-   "organizer": "高雄市教師管弦樂團",
-   "venue": "衛武營國家藝術文化中心音樂廳",
-   "desc": "地點:衛武營國家藝術文化中心音樂廳,主辦單位:高雄市教師管弦樂團,魔幻與華彩交織，走進浪漫樂派最迷人的音樂世界。從德國浪漫歌劇的神祕森林，到法國歌劇的華麗舞臺；從小提琴令人屏息的炫技，到維也納舞曲輕盈愉悅的節奏，本場音樂會精選十九世紀最具代表性的經典作品，帶領聽眾展開一場跨越國度與劇場的音樂旅程。",
-   "start": "2026-12-15T19:30+08:00",
-   "end": "2026-12-15T21:30+08:00",
-   "onSale": "2026-10-01T10:00+08:00",
-   "price": "300–1000",
-   "city": "高雄市",
-   "source": "OPENTIX",
-   "genre": "古典",
-   "niuer": false
-  },
-  {
-   "id": "bluenote-tai-bei-lan-diao-zhou-er-te-yan-teng-jing-jun-chong-san-zhong-zou-yi-teng-da-fu-1215",
-   "source": "Blue Note Taipei",
-   "title": "台北藍調 週二特演 藤井俊充三重奏 ft. 伊藤大輔 | 1215",
-   "url": "https://www.bluenotetaipei.com/event-details/tai-bei-lan-diao-zhou-er-te-yan-teng-jing-jun-chong-san-zhong-zou-yi-teng-da-fu",
-   "start": "2026-12-15T21:00+08:00",
-   "end": "2026-12-15T23:00+08:00",
-   "venue": "Blue Note Taipei 台北藍調",
-   "city": "臺北市",
-   "organizer": "Blue Note Taipei",
-   "desc": "2026 年已接近尾聲,在這歲末忙碌的時節,竟邀請到了日本爵士樂壇實力與人氣兼具的頂尖男聲 ┉ 伊藤大輔 Daisuke Ito.ᐟ 一切源自爵士演奏家藤井俊充過往曾在東京擔任「Sound States」平台總監時的機緣,當時的他大受震撼 ❝日本竟然有表演風格如此獨樹一幟的爵士歌手 ❞,更搭擋大家非常熟悉的台灣爵士鋼琴家 ┉曾增譯作爲強大後盾,組成爵士人聲𓂃口琴𓂃貝斯𓂃鋼琴的奇特編制,為大家帶來前所未聞的爵士新聲響 ·*",
-   "genre": "爵士",
-   "niuer": false
-  },
   {
    "id": "1998231506403491841",
    "title": "2026屏東演藝廳『消失的密室』管風琴室導覽",
@@ -410,6 +345,23 @@
    "onSale": "2026-11-10T12:00+08:00",
    "price": "3000–5000",
    "city": "臺中市",
+   "source": "OPENTIX",
+   "genre": "古典",
+   "niuer": false
+  },
+  {
+   "id": "2114926880582537216",
+   "title": "立陶宛Vilnius國家合唱團-首度訪台音樂會",
+   "url": "https://www.opentix.life/event/2114926880582537216",
+   "image": "https://s3.resource.opentix.life/upload/program/1794379716242EuoWtNHcql.jpeg",
+   "organizer": "財團法人台北愛樂文教基金會",
+   "venue": "屏東演藝廳音樂廳",
+   "desc": "地點:屏東演藝廳音樂廳,國家音樂廳,主辦單位:財團法人台北愛樂文教基金會,#立陶宛國家級合唱團 #純粹人聲唱響立陶宛的聲音風景 首次來臺立陶宛擁有深厚的合唱傳統，歌唱不僅是音樂藝術，更承載著民族的文化記憶。成立於1970年的立陶宛國家Vilnius合唱團（State Choir Vilnius），是立陶宛最具代表性的專業合唱團之一，並於2010年正式獲授「國家合唱團」地位。自2015年起，由藝術總監暨首席指揮-丹布勞斯卡",
+   "start": "2026-12-19T14:30+08:00",
+   "end": "2026-12-20T15:40+08:00",
+   "onSale": "2026-10-29T12:00+08:00",
+   "price": "300–3000",
+   "city": "屏東縣",
    "source": "OPENTIX",
    "genre": "古典",
    "niuer": false
@@ -1238,6 +1190,23 @@
    "niuer": false
   },
   {
+   "id": "2102965715002503169",
+   "title": "潘昱同鋼琴獨奏會",
+   "url": "https://www.opentix.life/event/2102965715002503169",
+   "image": "https://s3.resource.opentix.life/upload/program/17902204114934QiTbNI8mq.jpeg",
+   "organizer": "潘昱同",
+   "venue": "衛武營國家藝術文化中心表演廳",
+   "desc": "地點:衛武營國家藝術文化中心表演廳,主辦單位:潘昱同,時逢強仕之年，從近年幾場個人獨奏會所關注的領域——2023年《戀曲》關切斯拉夫浪漫派、2024年《敘事曲：英雌回憶錄》以克拉拉·舒曼視角重溫德意志浪漫派、2025年《致偉大藝術家》聚焦蕭斯塔科維契——精選出玻特基耶維奇《悲歌》、《敘事曲》、羅伯特·舒曼《第一號奏鳴曲》、蕭邦《船歌》、蕭斯塔科維契《升F大調前奏與賦格》以及梅特涅《敘事奏鳴曲》。每首曲目均回應過",
+   "start": "2026-12-23T19:30+08:00",
+   "end": "2026-12-23T21:40+08:00",
+   "onSale": "2026-10-01T12:00+08:00",
+   "price": "500–1200",
+   "city": "高雄市",
+   "source": "OPENTIX",
+   "genre": "古典",
+   "niuer": false
+  },
+  {
    "id": "2102280971281862657",
    "title": "星光住進歌聲裡",
    "url": "https://www.opentix.life/event/2102280971281862657",
@@ -1261,7 +1230,7 @@
    "image": "https://s3.resource.opentix.life/upload/program/1790087523521qiq9DV4Z2Q.jpeg",
    "organizer": "臺北爵士大樂隊",
    "venue": "國家音樂廳",
-   "desc": "地點:國家音樂廳,主辦單位:臺北爵士大樂隊,叮叮噹、叮叮噹！🎄當熟悉的旋律響起，就知道一年中最令人期待的聖誕節來了！ 聖誕節不只是交換禮物、品嚐美食，更少不了一場充滿歡笑、音樂與溫暖的節日聚會。自2015年起，臺北爵士大樂隊每年12月以最具美式風格的聖誕主題音樂會，陪伴樂迷迎接歲末佳節。熱鬧奔放的爵士樂、耳熟能詳的聖誕歌曲，以及滿滿的節慶氛圍，讓音樂會成為許多人每年最期待的聖誕傳統。每年最",
+   "desc": "地點:國家音樂廳,主辦單位:臺北爵士大樂隊,【演前導聆】 時間｜2026年12月23日 Wed. 18:45-19:15地點｜國家音樂廳一樓大廳（18:35音樂廳一號門驗票入場）::叮叮噹、叮叮噹！🎄當熟悉的旋律響起，就知道一年中最令人期待的聖誕節來了！ 聖誕節不只是交換禮物、品嚐美食，更少不了一場充滿歡笑、音樂與溫暖的節日聚會。自2015年起，臺北爵士大樂隊每年12月以最具美式風格的聖誕",
    "start": "2026-12-23T19:30+08:00",
    "end": "2026-12-23T21:30+08:00",
    "onSale": "2026-09-23T12:00+08:00",
@@ -2359,6 +2328,20 @@
    "niuer": false
   },
   {
+   "id": "bluenote-tai-bei-lan-diao-nian-du-ju-xian-zhou-san-te-yan-huang-rui-feng-si-zhong-zou-1230",
+   "source": "Blue Note Taipei",
+   "title": "⊱ 台北藍調年度鉅獻 ⊰ 週三特演 黃瑞豐四重奏 Rich Huang Quartet | 1230",
+   "url": "https://www.bluenotetaipei.com/event-details/tai-bei-lan-diao-nian-du-ju-xian-zhou-san-te-yan-huang-rui-feng-si-zhong-zou",
+   "start": "2026-12-30T21:00+08:00",
+   "end": "2026-12-30T23:00+08:00",
+   "venue": "Blue Note Taipei 台北藍調",
+   "city": "臺北市",
+   "organizer": "Blue Note Taipei",
+   "desc": "由台灣鼓王 ┉ 黃瑞豐老師號召.ᐟ.ᐟ 集結各方創作能量與演奏特色,展開一場跨越經典、原創與在地文化的爵士現場, 曲目涵蓋楊曉恩與許聰義的原創作品𓂃爵士標準曲𓂃台語歌曲改編等, 更帶來黃瑞豐專輯中的編曲,碰撞彼此間的音樂火花與即興語彙 lı.lıllı 從經典到當代 ⊹ 從台語旋律到個人色彩, 邀請大家一同走進這場爵士盛宴,近距離感受台灣鼓王的打擊魅力‿⋆ ̊",
+   "genre": "爵士",
+   "niuer": false
+  },
+  {
    "id": "2122609284295954433",
    "title": "新北市交響樂團《金色樂章：維也納之夜》",
    "url": "https://www.opentix.life/event/2122609284295954433",
@@ -3418,7 +3401,7 @@
    "id": "2128371150787457024",
    "title": "時之迴響-弦樂室內樂音樂會",
    "url": "https://www.opentix.life/event/2128371150787457024",
-   "image": "https://s3.resource.opentix.life/default/programInfoDefault.png",
+   "image": "https://s3.resource.opentix.life/upload/program/1797350251432JmbNglkCXu.png",
    "organizer": "紀昊妘",
    "venue": "誠品表演廳",
    "desc": "地點:誠品表演廳,主辦單位:紀昊妘,十年光陰，九位音樂夥伴，一場以弦樂寫下的青春篇章。《Echoes of Time 時之迴響》不僅是一場室內樂音樂會，更是一群相識十年的音樂夥伴，以音樂回望成長、致敬初心的藝術實踐。九位演奏者來自不同學校、年級與專業領域，從國小初次拿起樂器，到如今步入大學，音樂始終是串聯彼此生命的重要語言。即使多數成員並非音樂科班出身，對音樂的熱愛卻從未因不同的人生選擇而止步",
