@@ -1,74 +1,23 @@
 {
- "generated": "2026-12-17T18:43+08:00",
+ "generated": "2026-12-18T00:58+08:00",
  "sources": {
   "OPENTIX": {
    "ok": true,
-   "count": 413,
-   "updated": "2026-12-17T18:43+08:00"
+   "count": 411,
+   "updated": "2026-12-18T00:58+08:00"
   },
   "KKTIX": {
    "ok": true,
    "count": 0,
-   "updated": "2026-12-17T18:43+08:00"
+   "updated": "2026-12-18T00:58+08:00"
   },
   "Blue Note Taipei": {
    "ok": true,
    "count": 18,
-   "updated": "2026-12-17T18:43+08:00"
+   "updated": "2026-12-18T00:58+08:00"
   }
  },
  "events": [
-  {
-   "id": "2113570407894147073",
-   "title": "日暮胭脂——KIM Bomi與高雄室內合唱團",
-   "url": "https://www.opentix.life/event/2113570407894147073",
-   "image": "https://s3.resource.opentix.life/upload/program/1793177978816hxxCWHz97B.png",
-   "organizer": "高雄室內合唱團",
-   "venue": "衛武營國家藝術文化中心音樂廳",
-   "desc": "地點:衛武營國家藝術文化中心音樂廳,主辦單位:高雄室內合唱團,「日暮胭脂」象徵著時間與光影交織的詩意過程：從日光初現的清澈金色，到黃昏時分映照天際的胭脂紅，彷彿本次音樂會客席指揮 KIM Bomi 在女性情感與生命歷程的流轉，也如同音樂在時間中沈澱、散發餘韻的芬芳。本場音樂會即循此意象策畫四幕結構，從光之初生、暮色沈澱、情感盛放，直至夜色留香，讓觀眾於聲音的流動中，體驗時間與記憶的層疊與變化。KIM Bomi 現任韓國",
-   "start": "2026-12-17T19:30+08:00",
-   "end": "2026-12-17T21:30+08:00",
-   "onSale": "2026-10-30T12:00+08:00",
-   "price": "500–1500",
-   "city": "高雄市",
-   "source": "OPENTIX",
-   "genre": "古典",
-   "niuer": false
-  },
-  {
-   "id": "2109500733699264513",
-   "title": "女高音蔡澐宣獨唱會",
-   "url": "https://www.opentix.life/event/2109500733699264513",
-   "image": "https://s3.resource.opentix.life/upload/program/1793258108830yes3W7M753.png",
-   "organizer": "就是愛樂管弦樂團",
-   "venue": "國家兩廳院演奏廳",
-   "desc": "地點:國家兩廳院演奏廳,主辦單位:就是愛樂管弦樂團,音樂是千變萬化的藝術，而藝術歌曲則是靈魂的微醺。從德布西筆下迷幻的水仙與長笛，到薩提與奧涅格眼中那座幽默戲謔的巴黎；接著跟隨歌聲跨越至大西洋，聽見紐約的爵士與狂想。就讓我們在音符與戲劇之間，捕捉那些輕快且美好的雋永。 女高音│蔡澐宣鋼 琴│許毓婷 演出曲目：艾瑞克・薩提( Erik Satie)：《三首藝術歌曲》奈德・羅倫 ( Ned R",
-   "start": "2026-12-17T19:30+08:00",
-   "end": "2026-12-17T21:00+08:00",
-   "onSale": "2026-11-02T12:00+08:00",
-   "price": "500",
-   "city": "臺北市",
-   "source": "OPENTIX",
-   "genre": "爵士",
-   "niuer": false
-  },
-  {
-   "id": "2084162408299769857",
-   "title": "陳必先2026鋼琴獨奏會─紀念曹永坤先生逝世20周年",
-   "url": "https://www.opentix.life/event/2084162408299769857",
-   "image": "https://s3.resource.opentix.life/upload/program/178573782928531hvqSzNE1.jpeg",
-   "organizer": "瑩聲國際有限公司",
-   "venue": "國家音樂廳",
-   "desc": "地點:國家音樂廳,衛武營國家藝術文化中心音樂廳,臺中國家歌劇院中劇院,主辦單位:瑩聲國際有限公司,傾聽一位藝術家歷經歲月淬鍊後 深厚而純粹的生命姿態旅德鋼琴家陳必先將以三首舒伯特、巴爾托克的經典作品，展現她凝鍊數十年音樂生涯，在超脫技巧之外，直視音樂本質──從舒伯特早期鋼琴奏鳴曲中最具朝氣與實驗性的《B大調鋼琴奏鳴曲，D.575》、深入巴爾托克創作重要轉捩點，展現對民間素材的研究成果與前衛實驗精神的《14首小品，作品6》，到流露超越",
-   "start": "2026-12-17T19:30+08:00",
-   "end": "2026-12-20T16:25+08:00",
-   "onSale": "2026-08-17T12:00+08:00",
-   "price": "500–2000",
-   "city": "臺北市",
-   "source": "OPENTIX",
-   "genre": "古典",
-   "niuer": false
-  },
   {
    "id": "bluenote-tai-bei-lan-diao-zhou-si-te-yan-ye-zu-an-san-zhong-zou-10-1217",
    "source": "Blue Note Taipei",
@@ -451,6 +400,23 @@
    "city": "臺北市",
    "source": "OPENTIX",
    "genre": "其他",
+   "niuer": false
+  },
+  {
+   "id": "2084162408299769857",
+   "title": "陳必先2026鋼琴獨奏會─紀念曹永坤先生逝世20周年",
+   "url": "https://www.opentix.life/event/2084162408299769857",
+   "image": "https://s3.resource.opentix.life/upload/program/178573782928531hvqSzNE1.jpeg",
+   "organizer": "瑩聲國際有限公司",
+   "venue": "衛武營國家藝術文化中心音樂廳",
+   "desc": "地點:衛武營國家藝術文化中心音樂廳,臺中國家歌劇院中劇院,主辦單位:瑩聲國際有限公司,傾聽一位藝術家歷經歲月淬鍊後 深厚而純粹的生命姿態旅德鋼琴家陳必先將以三首舒伯特、巴爾托克的經典作品，展現她凝鍊數十年音樂生涯，在超脫技巧之外，直視音樂本質──從舒伯特早期鋼琴奏鳴曲中最具朝氣與實驗性的《B大調鋼琴奏鳴曲，D.575》、深入巴爾托克創作重要轉捩點，展現對民間素材的研究成果與前衛實驗精神的《14首小品，作品6》，到流露超越",
+   "start": "2026-12-19T19:30+08:00",
+   "end": "2026-12-20T16:25+08:00",
+   "onSale": "2026-08-17T12:00+08:00",
+   "price": "500–2000",
+   "city": "高雄市",
+   "source": "OPENTIX",
+   "genre": "古典",
    "niuer": false
   },
   {
@@ -2752,20 +2718,6 @@
    "city": "臺北市",
    "source": "OPENTIX",
    "genre": "古典",
-   "niuer": false
-  },
-  {
-   "id": "bluenote-tai-bei-lan-diao-zhou-san-te-yan-jue-shi-nu-peng-you-9-0106",
-   "source": "Blue Note Taipei",
-   "title": "台北藍調 週三特演 爵士女朋友 | Girlfriend Quartet 0106",
-   "url": "https://www.bluenotetaipei.com/event-details/tai-bei-lan-diao-zhou-san-te-yan-jue-shi-nu-peng-you-9",
-   "start": "2027-01-06T21:00+08:00",
-   "end": "2027-01-06T23:00+08:00",
-   "venue": "Blue Note Taipei 台北藍調",
-   "city": "臺北市",
-   "organizer": "Blue Note Taipei",
-   "desc": "台灣優秀的女性音樂人非常多,「爵士女朋友」重奏團希望讓女性的力量與聲響在爵士音樂圈發光⋆⟢꙳ 本次演出將呈現爵士標準曲與原創編曲,邀請觀眾一起享受爵士樂的自由與奔放 .ᐟ [ 蔡子琪 Jenni Tsai | Flute ] [ 翁家怡 Grace Weng | Piano ] [ 王群婷 Refa Wang | Bass ] [ 林冠良 Doris Lin | Drums ]",
-   "genre": "爵士",
    "niuer": false
   },
   {
@@ -5239,7 +5191,7 @@
    "image": "https://s3.resource.opentix.life/upload/program/1797315014051U8mr3BOKOP.jpeg",
    "organizer": "Chansontpe 香頌室內樂團",
    "venue": "衛武營國家藝術文化中心表演廳",
-   "desc": "地點:衛武營國家藝術文化中心表演廳,國家兩廳院演奏廳,主辦單位:Chansontpe 香頌室內樂團,臺灣2027 首演富 內 爾 獨 奏 會“C’est l’un des plus beaux sons de piano contemporain.”「 這是當代最美的鋼琴音色之一 」＿＿ Alain Lompech伊莉莎白皇后國際大賽首獎富 內 爾 鋼 琴 獨 奏",
+   "desc": "地點:衛武營國家藝術文化中心表演廳,國家兩廳院演奏廳,主辦單位:Chansontpe 香頌室內樂團,臺灣 2027 首演富 內 爾 獨 奏 會“C’est l’un des plus beaux sons de piano contemporain.”「 這是當代最美的鋼琴音色之一 」＿＿ Alain Lompech伊莉莎白皇后國際大賽首獎富 內 爾 鋼 琴 獨 奏",
    "start": "2027-03-15T19:30+08:00",
    "end": "2027-03-16T21:30+08:00",
    "onSale": "2026-12-18T12:00+08:00",
@@ -5664,7 +5616,7 @@
    "image": "https://s3.resource.opentix.life/upload/program/1797411499655sbpohS6kvm.jpeg",
    "organizer": "琴房事物所",
    "venue": "國家兩廳院演奏廳",
-   "desc": "地點:國家兩廳院演奏廳,主辦單位:琴房事物所,許多動人的作品，往往源於另一件作品、一段旋律、一幅畫作，甚至是一個被重新凝視的靈感片段。在引用與轉化之間，創作者既是承繼者，也是開創者；既向原作致敬，也透過自身的語言賦予其新的生命。李斯特將舒伯特藝術歌曲化為絢麗的鋼琴篇章；布梭尼將巴哈的小提琴傑作重塑為鋼琴史詩；葛拉納多斯從哥雅畫作中汲取靈感……展藝術在不同形式之間流轉、延續與重生。旅美青年鋼琴家陳璟岳，回",
+   "desc": "地點:國家兩廳院演奏廳,主辦單位:琴房事物所,許多動人的作品，往往源於另一件作品、一段旋律、一幅畫作，甚至是一個被重新凝視的靈感片段。在引用與轉化之間，創作者既是承繼者，也是開創者；既向原作致敬，也透過自身的語言賦予其新的生命。李斯特將舒伯特藝術歌曲化為絢麗的鋼琴篇章；布梭尼將巴哈的小提琴傑作重塑為鋼琴史詩；葛拉納多斯從哥雅畫作中汲取靈感……展現藝術在不同形式之間流轉、延續與重生。旅美青年鋼琴家陳璟岳，",
    "start": "2027-03-30T19:30+08:00",
    "end": "2027-03-30T21:30+08:00",
    "onSale": "2026-12-16T12:00+08:00",
