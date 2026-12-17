@@ -1,20 +1,20 @@
 {
- "generated": "2026-12-17T04:05+08:00",
+ "generated": "2026-12-17T11:07+08:00",
  "sources": {
   "OPENTIX": {
    "ok": true,
    "count": 408,
-   "updated": "2026-12-17T04:05+08:00"
+   "updated": "2026-12-17T11:07+08:00"
   },
   "KKTIX": {
    "ok": true,
    "count": 0,
-   "updated": "2026-12-17T04:05+08:00"
+   "updated": "2026-12-17T11:07+08:00"
   },
   "Blue Note Taipei": {
    "ok": true,
    "count": 18,
-   "updated": "2026-12-17T04:05+08:00"
+   "updated": "2026-12-17T11:07+08:00"
   }
  },
  "events": [
@@ -32,20 +32,6 @@
    "price": "1600",
    "city": "臺北市",
    "source": "OPENTIX",
-   "genre": "爵士",
-   "niuer": false
-  },
-  {
-   "id": "bluenote-tai-bei-lan-diao-zhou-san-te-yan-20-1216",
-   "source": "Blue Note Taipei",
-   "title": "台北藍調 週三特演 The Reunion Trio | 1216",
-   "url": "https://www.bluenotetaipei.com/event-details/tai-bei-lan-diao-zhou-san-te-yan-20",
-   "start": "2026-12-16T21:00+08:00",
-   "end": "2026-12-16T23:00+08:00",
-   "venue": "Blue Note Taipei 台北藍調",
-   "city": "臺北市",
-   "organizer": "Blue Note Taipei",
-   "desc": "每月的第三個週三 鋼琴名家翁家怡搭檔 貝斯好手許巽舜 鼓手馬仕函 三位音樂夥伴因爲對音樂的熱情又重聚 共同來詮釋彼此所喜愛的爵士標準經典曲目⊹ ꕤ ̊ ᴇᴠᴇʀʏ 3ʀᴅ ᴡᴇᴅɴᴇꜱᴅᴀʏ, ꜰᴀᴍᴏᴜꜱ ᴘɪᴀɴɪꜱᴛ ɢʀᴀᴄᴇ ᴡᴇɴɢ ᴡɪʟʟ ᴘʟᴀʏ ᴍᴇʟʟᴏᴡ ᴊᴀᴢᴢ ꜰɪɴᴇ ᴛᴏɴᴇꜱ, ꜰᴇᴀᴛᴜʀɪɴɢ ʜꜱᴜ ʜꜱᴜɴ ꜱʜᴜɴ ᴏɴ ʙᴀꜱꜱ, ꜱᴛᴇᴠᴇɴ ᴍᴀ ᴏɴ ᴅʀᴜᴍꜱ.",
    "genre": "爵士",
    "niuer": false
   },
@@ -2769,6 +2755,20 @@
    "niuer": false
   },
   {
+   "id": "bluenote-tai-bei-lan-diao-zhou-san-te-yan-jue-shi-nu-peng-you-9-0106",
+   "source": "Blue Note Taipei",
+   "title": "台北藍調 週三特演 爵士女朋友 | Girlfriend Quartet 0106",
+   "url": "https://www.bluenotetaipei.com/event-details/tai-bei-lan-diao-zhou-san-te-yan-jue-shi-nu-peng-you-9",
+   "start": "2027-01-06T21:00+08:00",
+   "end": "2027-01-06T23:00+08:00",
+   "venue": "Blue Note Taipei 台北藍調",
+   "city": "臺北市",
+   "organizer": "Blue Note Taipei",
+   "desc": "台灣優秀的女性音樂人非常多,「爵士女朋友」重奏團希望讓女性的力量與聲響在爵士音樂圈發光⋆⟢꙳ 本次演出將呈現爵士標準曲與原創編曲,邀請觀眾一起享受爵士樂的自由與奔放 .ᐟ [ 蔡子琪 Jenni Tsai | Flute ] [ 翁家怡 Grace Weng | Piano ] [ 王群婷 Refa Wang | Bass ] [ 林冠良 Doris Lin | Drums ]",
+   "genre": "爵士",
+   "niuer": false
+  },
+  {
    "id": "2118198201363218433",
    "title": "政大管樂團115學年上學期期末公演《未竟之光》",
    "url": "https://www.opentix.life/event/2118198201363218433",
@@ -5288,7 +5288,7 @@
    "id": "2130551732023906305",
    "title": "2027春夏樂季《曉》陳美安與ESO",
    "url": "https://www.opentix.life/event/2130551732023906305",
-   "image": "https://s3.resource.opentix.life/upload/program/1797220205265yFY8PJyyow.jpeg",
+   "image": "https://s3.resource.opentix.life/upload/program/1797472502558fiA80mOxwB.jpeg",
    "organizer": "長榮交響樂團",
    "venue": "臺中國家歌劇院大劇院",
    "desc": "地點:臺中國家歌劇院大劇院,國家音樂廳,主辦單位:長榮交響樂團,現在就免費加入ESO會員（點我註冊），並完成OPENTIX綁定會員，獨享會員預購折扣！聖彼得堡、美國、巴黎，下一站，福爾摩沙。 長年活躍國際樂壇的指揮家陳美安首度攜手長榮交響樂團，以葛令卡《魯斯蘭與柳德米拉》序曲揭開序幕；並攜手甫獲2026年印第安納波利斯國際小提琴比賽金獎的裘敏芝(Karisa Chiu)，演出巴伯《小提琴協奏曲》，在悠長歌唱與炫",
