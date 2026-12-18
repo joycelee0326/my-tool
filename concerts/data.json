@@ -1,37 +1,23 @@
 {
- "generated": "2026-12-18T00:58+08:00",
+ "generated": "2026-12-18T10:00+08:00",
  "sources": {
   "OPENTIX": {
    "ok": true,
    "count": 411,
-   "updated": "2026-12-18T00:58+08:00"
+   "updated": "2026-12-18T10:00+08:00"
   },
   "KKTIX": {
    "ok": true,
    "count": 0,
-   "updated": "2026-12-18T00:58+08:00"
+   "updated": "2026-12-18T10:00+08:00"
   },
   "Blue Note Taipei": {
    "ok": true,
    "count": 18,
-   "updated": "2026-12-18T00:58+08:00"
+   "updated": "2026-12-18T10:00+08:00"
   }
  },
  "events": [
-  {
-   "id": "bluenote-tai-bei-lan-diao-zhou-si-te-yan-ye-zu-an-san-zhong-zou-10-1217",
-   "source": "Blue Note Taipei",
-   "title": "台北藍調 週四特演 葉祖安三重奏 Andrew Page Trio | 1217",
-   "url": "https://www.bluenotetaipei.com/event-details/tai-bei-lan-diao-zhou-si-te-yan-ye-zu-an-san-zhong-zou-10",
-   "start": "2026-12-17T21:00+08:00",
-   "end": "2026-12-17T23:00+08:00",
-   "venue": "Blue Note Taipei 台北藍調",
-   "city": "臺北市",
-   "organizer": "Blue Note Taipei",
-   "desc": "葉祖安 ( Andrew Page, USA ) 是曾獲金曲獎提名的音樂家。 與鼓手Chuck Payne和貝斯手朴秀鐘攜手合作,共度璀璨雋永的經典爵士鋼琴夜.ᐟ ᴘɪᴀɴɪꜱᴛ ᴀɴᴅʀᴇᴡ ᴘᴀɢᴇ, ᴡɪᴛʜ ᴅʀᴜᴍᴍᴇʀ ᴄʜᴜᴄᴋ ᴘᴀʏɴᴇ, ᴛᴇᴀᴍꜱ ᴜᴘ ᴡɪᴛʜ ʙᴀꜱꜱɪꜱᴛ ꜱᴜᴊᴏɴɢ ᴘᴀʀᴋ ꜰᴏʀ ᴀ ɴɪɢʜᴛ ᴏꜰ ᴄʟᴀꜱꜱɪᴄ ᴊᴀᴢᴢ ᴘɪᴀɴᴏ ꜱᴛᴀɴᴅᴀʀᴅꜱ. [ 葉祖安 Andrew Page | Piano ] [ 朴秀",
-   "genre": "爵士",
-   "niuer": false
-  },
   {
    "id": "2104863939604979713",
    "title": "蘭燈之星 2026 新逸交響樂團年度公演",
@@ -2718,6 +2704,20 @@
    "city": "臺北市",
    "source": "OPENTIX",
    "genre": "古典",
+   "niuer": false
+  },
+  {
+   "id": "bluenote-tai-bei-lan-diao-zhou-san-te-yan-jue-shi-nu-peng-you-9-0106",
+   "source": "Blue Note Taipei",
+   "title": "台北藍調 週三特演 爵士女朋友 | Girlfriend Quartet 0106",
+   "url": "https://www.bluenotetaipei.com/event-details/tai-bei-lan-diao-zhou-san-te-yan-jue-shi-nu-peng-you-9",
+   "start": "2027-01-06T21:00+08:00",
+   "end": "2027-01-06T23:00+08:00",
+   "venue": "Blue Note Taipei 台北藍調",
+   "city": "臺北市",
+   "organizer": "Blue Note Taipei",
+   "desc": "台灣優秀的女性音樂人非常多,「爵士女朋友」重奏團希望讓女性的力量與聲響在爵士音樂圈發光⋆⟢꙳ 本次演出將呈現爵士標準曲與原創編曲,邀請觀眾一起享受爵士樂的自由與奔放 .ᐟ [ 蔡子琪 Jenni Tsai | Flute ] [ 翁家怡 Grace Weng | Piano ] [ 王群婷 Refa Wang | Bass ] [ 林冠良 Doris Lin | Drums ]",
+   "genre": "爵士",
    "niuer": false
   },
   {
