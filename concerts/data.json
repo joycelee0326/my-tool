@@ -1,20 +1,20 @@
 {
- "generated": "2026-12-18T10:00+08:00",
+ "generated": "2026-12-18T18:15+08:00",
  "sources": {
   "OPENTIX": {
    "ok": true,
-   "count": 411,
-   "updated": "2026-12-18T10:00+08:00"
+   "count": 414,
+   "updated": "2026-12-18T18:15+08:00"
   },
   "KKTIX": {
    "ok": true,
    "count": 0,
-   "updated": "2026-12-18T10:00+08:00"
+   "updated": "2026-12-18T18:15+08:00"
   },
   "Blue Note Taipei": {
    "ok": true,
    "count": 18,
-   "updated": "2026-12-18T10:00+08:00"
+   "updated": "2026-12-18T18:15+08:00"
   }
  },
  "events": [
@@ -2891,6 +2891,20 @@
    "niuer": false
   },
   {
+   "id": "bluenote-tai-bei-lan-diao-zhou-wu-te-yan-bian-xing-chong-jue-shi-le-tuan-2027-01-08-21-30-0108",
+   "source": "Blue Note Taipei",
+   "title": "台北藍調 週五特演 變形蟲爵士樂團 JMB | Every Friday",
+   "url": "https://www.bluenotetaipei.com/event-details/tai-bei-lan-diao-zhou-wu-te-yan-bian-xing-chong-jue-shi-le-tuan-2027-01-08-21-30",
+   "start": "2027-01-08T21:30+08:00",
+   "end": "2027-01-08T23:30+08:00",
+   "venue": "Blue Note Taipei 台北藍調",
+   "city": "臺北市",
+   "organizer": "Blue Note Taipei",
+   "desc": "變形蟲爵士樂團 Jazz Meta Band 成立多年 致力於爵士樂教育推廣的正典樂團 參與多次的國際性音樂節演出 成熟演繹各式風格的經典曲目 Over 2 decades playing together, been invited to perform at major local/international jazz festivals over years, the Jazz Meta Band has reached the level of maturity, i",
+   "genre": "爵士",
+   "niuer": false
+  },
+  {
    "id": "2130591376126324736",
    "title": "當我們一起走過",
    "url": "https://www.opentix.life/event/2130591376126324736",
@@ -3333,6 +3347,23 @@
    "niuer": false
   },
   {
+   "id": "2123268647635849217",
+   "title": "2027年臺大管樂團冬季公演音樂會《星祈日》",
+   "url": "https://www.opentix.life/event/2123268647635849217",
+   "image": "https://s3.resource.opentix.life/upload/program/17974114557540shGdQzQzf.jpeg",
+   "organizer": "國立台灣大學管樂團",
+   "venue": "臺北市中山堂中正廳",
+   "desc": "地點:臺北市中山堂中正廳,主辦單位:國立台灣大學管樂團,臺大管樂團期望藉由音樂會的演出與音樂活動的舉辦，將長久以來對音樂的領悟和熱愛，傳達到全臺灣甚至全世界的各個角落，與各地同樣熱愛音樂的朋友一同分享我們的喜悅與驕傲，並希冀能以豐富多變的音樂饗宴，將音樂帶入社會人心之中。我們在既有的傳統下，堅持對音樂的追求與呈現，並且努力創新、嘗試不同的想法與風格，走出自己的路。本次演出以「旅程」與「祈願」為主軸，以片岡寬晶的《",
+   "start": "2027-01-10T19:30+08:00",
+   "end": "2027-01-10T21:30+08:00",
+   "onSale": "2026-12-18T16:00+08:00",
+   "price": "300–800",
+   "city": "臺北市",
+   "source": "OPENTIX",
+   "genre": "古典",
+   "niuer": false
+  },
+  {
    "id": "2117135115734577153",
    "title": "《人聲壯遊VII琥珀个歌》台北愛樂青年合唱團",
    "url": "https://www.opentix.life/event/2117135115734577153",
@@ -3387,7 +3418,7 @@
    "id": "2119370738373636096",
    "title": "《滿城花事》桃園市國樂團2027臺灣歌劇",
    "url": "https://www.opentix.life/event/2119370738373636096",
-   "image": "https://s3.resource.opentix.life/upload/program/1794883271568nhy5O0SJAP.jpeg",
+   "image": "https://s3.resource.opentix.life/upload/program/1797572123632VCvBUhpiZs.jpeg",
    "organizer": "桃園市政府文化局",
    "venue": "中壢藝術館音樂廳",
    "desc": "地點:中壢藝術館音樂廳,主辦單位:桃園市政府文化局,財團法人桃園市文化基金會,臺灣歌劇隆重鉅獻！指揮家/作曲家鍾耀光攜手導演陳仕弦打造桃園多元族群的跨界歌劇！京劇與閩南劇的兩代情仇，鋪陳兩個劇種的專業底蘊與卓越聲樂家交織共鳴。國樂跨界融合歌劇、京劇唱腔與流行樂，在張力十足的音樂對話中展現桃園多元人文底蘊，更展現國樂與歌劇的無限可能！故事簡介1949年的桃園，戰後的城市正經歷著變遷，來自不同背景的人們，在這片土地上尋找各自的歸屬。出身貨",
@@ -3438,7 +3469,7 @@
    "id": "2130909505752645633",
    "title": "【2027 TSO推廣系列】第16屆明日之星優勝者音樂會",
    "url": "https://www.opentix.life/event/2130909505752645633",
-   "image": "https://s3.resource.opentix.life/upload/program/1796969042077lWiKU66ItK.png",
+   "image": "https://s3.resource.opentix.life/upload/program/17975775157144t38P1xss2.png",
    "organizer": "臺北市立交響樂團",
    "venue": "臺北市中山堂中正廳",
    "desc": "地點:臺北市中山堂中正廳,主辦單位:臺北市立交響樂團,為培育傑出青年人才，TSO辦理「明日之星」甄選。優勝者將與本團演出協奏曲，開拓音樂演奏生涯，邁向國際舞臺。第16屆明日之星甄選樂器為管樂與打擊樂，優勝者為謝昀蓒、林秭妍、李芳名、楊彩翎（演出序），邀請您為他們喝采！【演出者】指揮：林韡函 Wilbur Lin, Conductor 單簧管：謝昀蓒 Yun-Shian, Hsieh, Clarinet 雙簧",
@@ -3735,6 +3766,23 @@
    "onSale": "2026-11-09T12:00+08:00",
    "price": "500–1500",
    "city": "雲林縣",
+   "source": "OPENTIX",
+   "genre": "古典",
+   "niuer": false
+  },
+  {
+   "id": "2130852817686892545",
+   "title": "致音樂 — 台灣舒伯緹爺首創音樂饗宴",
+   "url": "https://www.opentix.life/event/2130852817686892545",
+   "image": "https://s3.resource.opentix.life/upload/program/1797333815697hbDB0cBVU0.png",
+   "organizer": "續曲室內樂團",
+   "venue": "國泰世華藝術中心",
+   "desc": "地點:國泰世華藝術中心,主辦單位:續曲室內樂團,演出人員音樂總監、大提琴｜呂超倫主 持｜余濟倫女高音｜林慈音鋼 琴｜楊千瑩小提琴｜歐之瑀中提琴｜許哲惠低音提琴｜王暘琳續曲大提琴樂團演出曲目Schubert: Ständchen, D.889 arr. For Cello ensemble 舒伯特：小夜曲 (大提琴合奏編曲) Schubert : Pian",
+   "start": "2027-01-23T14:30+08:00",
+   "end": "2027-01-23T16:30+08:00",
+   "onSale": "2026-12-18T12:00+08:00",
+   "price": "1280–5000",
+   "city": "臺北市",
    "source": "OPENTIX",
    "genre": "古典",
    "niuer": false
@@ -4083,7 +4131,7 @@
    "id": "2087113618239275009",
    "title": "國樂尋音－TCO市民國樂團音樂會",
    "url": "https://www.opentix.life/event/2087113618239275009",
-   "image": "https://s3.resource.opentix.life/upload/program/17872125818956U2ufbYaUL.jpeg",
+   "image": "https://s3.resource.opentix.life/upload/program/1797575541461Y9AIGztuSp.jpeg",
    "organizer": "臺北市立國樂團",
    "venue": "臺北市中山堂中正廳",
    "desc": "地點:臺北市中山堂中正廳,主辦單位:臺北市立國樂團,※請留意，本演出因颱風來襲將延期，請詳見下方異動公告「國樂尋音」，以音符跨越時空，從煙雨柔情的大江南橫跨臺北大稻埕的繁華日常。這場秋日盛宴，是TCO市民國樂團用絲竹樂細縫島嶼的文化碎片，並與土地間的深情對談，就讓我們一起品味那股歲月開花的聲音。 ■演出人員指揮：林子由、楊國達二胡：許益誠笛：羅方妤TCO市民國樂團 ■演出曲目蘇文慶：《詠江",
@@ -4687,6 +4735,23 @@
    "onSale": "2026-10-28T12:00+08:00",
    "price": "800–1500",
    "city": "臺中市",
+   "source": "OPENTIX",
+   "genre": "古典",
+   "niuer": false
+  },
+  {
+   "id": "2130945746523111425",
+   "title": "三缺一薩克斯風四重奏音樂會【大聲點！聽不見～】",
+   "url": "https://www.opentix.life/event/2130945746523111425",
+   "image": "https://s3.resource.opentix.life/default/programInfoDefault.png",
+   "organizer": "意傑藝術股份有限公司",
+   "venue": "國家兩廳院演奏廳",
+   "desc": "地點:國家兩廳院演奏廳,主辦單位:意傑藝術股份有限公司,2027 年，是貝多芬逝世 200 週年。兩百年過去了，他的音樂依然震撼人心，甚至還有辦法被四支薩克斯風重新玩出新花樣！為什麼在 2027 年演奏貝多芬？因為經典不該只供奉在神壇上，更值得被重新演奏、重新想像，偶爾還可以被我們惡搞一下——希望貝多芬不要介意。三缺一薩克斯風四重奏帶你穿梭古典與荒謬的邊界！從《悲愴》的旋律大迷航、《春》奏鳴曲的優雅篇章，到第十六",
+   "start": "2027-02-21T14:30+08:00",
+   "end": "2027-02-21T16:00+08:00",
+   "onSale": "2026-12-18T12:00+08:00",
+   "price": "1000–1250",
+   "city": "臺北市",
    "source": "OPENTIX",
    "genre": "古典",
    "niuer": false
@@ -5378,9 +5443,9 @@
    "image": "https://s3.resource.opentix.life/upload/program/1791713351330efIRfxP7ZP.jpeg",
    "organizer": "鵬博藝術股份有限公司",
    "venue": "國家音樂廳",
-   "desc": "地點:國家音樂廳,主辦單位:鵬博藝術股份有限公司,「令人無從抗拒地聆聽他的演奏。」《ClassicsToday》 「自由奔放、極富感染力的音樂詮釋⋯⋯。獨樹一幟的技巧，無可模仿的音樂性。」《Bachtrack》 「宛如魔法般的音色，以及讓鋼琴歌唱的藝術。」《La Terrasse》路易沙達1956年生於北非突尼西亞，十歲起與法國鋼琴學派巨擘齊安皮（Marcel Ciampi，1891-1980，曾與德布西共",
+   "desc": "地點:國家音樂廳,衛武營國家藝術文化中心表演廳,主辦單位:鵬博藝術股份有限公司,「令人無從抗拒地聆聽他的演奏。」《ClassicsToday》 「自由奔放、極富感染力的音樂詮釋⋯⋯。獨樹一幟的技巧，無可模仿的音樂性。」《Bachtrack》 「宛如魔法般的音色，以及讓鋼琴歌唱的藝術。」《La Terrasse》路易沙達1956年生於北非突尼西亞，十歲起與法國鋼琴學派巨擘齊安皮（Marcel Ciampi，1891-1980，曾與德布西共",
    "start": "2027-03-23T19:30+08:00",
-   "end": "2027-03-23T21:30+08:00",
+   "end": "2027-03-25T21:30+08:00",
    "onSale": "2026-10-30T12:00+08:00",
    "price": "500–3000",
    "city": "臺北市",
@@ -6038,7 +6103,7 @@
    "id": "2121172265134096385",
    "title": "2027臺灣戲曲藝術節：臺灣國樂團《摩登島城》",
    "url": "https://www.opentix.life/event/2121172265134096385",
-   "image": "https://s3.resource.opentix.life/upload/program/1794558354211PczBGLrqSl.jpeg",
+   "image": "https://s3.resource.opentix.life/upload/program/1797579869579RNw7UNAmDq.jpeg",
    "organizer": "國立傳統藝術中心(臺灣國樂團)",
    "venue": "臺灣戲曲中心大表演廳",
    "desc": "地點:臺灣戲曲中心大表演廳,主辦單位:國立傳統藝術中心(臺灣國樂團),當國樂遇上阿卡貝拉，會是什麼聲音？你能想像，近百年前的臺灣有多摩登嗎？熱鬧的港口、奔馳的火車、繁華的百貨公司、戲院裡傳出的流行歌聲……1930年代的臺灣，正迎來一個充滿變化與活力的時代。隨著交通、工業、娛樂與流行文化蓬勃發展，嶄新的城市風景逐漸成形，也交織出屬於臺灣獨有的摩登氣息。《摩登島城》以1935年「臺灣博覽會」為歷史起點，將臺灣化作一張充滿聲音的城市",
@@ -6891,7 +6956,7 @@
    "image": "https://s3.resource.opentix.life/upload/program/1794300374199JBkOhDOUMd.jpeg",
    "organizer": "國家表演藝術中心衛武營國家藝術文化中心",
    "venue": "衛武營國家藝術文化中心音樂廳",
-   "desc": "地點:衛武營國家藝術文化中心音樂廳,主辦單位:國家表演藝術中心衛武營國家藝術文化中心,坐上管風琴時光機，從遨遊歐洲音樂、直擊《星際效應》的浩瀚，一路飛回家感受臺灣旋律即興的聲音風暴！最受歡迎的「自由移動體驗場次」，將在曲目間安排換位橋段，體驗不同的觀看視角。用音樂環遊世界，解鎖一幅彩色的聲音地圖！旅程從法國馬尚的〈大齊奏〉出發，感受巴洛克宮廷的華麗風華。接著深入歐陸心臟，聆聽音樂之父巴赫在〈G大調幻想曲〉中打破常規的靈感；隨後轉向雷格的〈聖哉",
+   "desc": "地點:衛武營國家藝術文化中心音樂廳,主辦單位:國家表演藝術中心衛武營國家藝術文化中心,坐上管風琴時光機，從遨遊歐洲音樂、直擊《星際效應》的浩瀚，一路飛回家感受臺灣旋律即興的聲音風暴！最受歡迎的「自由移動體驗場次」，將在曲目間安排換位橋段，體驗不同的觀看視角。用音樂環遊世界，解鎖一幅彩色的聲音地圖！旅程從法國馬尚的〈大齊奏〉出發，感受巴洛克宮廷的華麗風華。接著深入歐陸心臟，聆聽音樂之父巴赫在〈G大調幻想曲〉中打破常規的靈感；隨後轉向雷格的〈祝福",
    "start": "2027-06-23T14:30+08:00",
    "end": "2027-06-23T15:30+08:00",
    "onSale": "2026-11-25T12:00+08:00",
