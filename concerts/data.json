@@ -1,139 +1,23 @@
 {
- "generated": "2026-12-20T17:52+08:00",
+ "generated": "2026-12-20T23:53+08:00",
  "sources": {
   "OPENTIX": {
    "ok": true,
-   "count": 378,
-   "updated": "2026-12-20T17:52+08:00"
+   "count": 373,
+   "updated": "2026-12-20T23:53+08:00"
   },
   "KKTIX": {
    "ok": true,
    "count": 0,
-   "updated": "2026-12-20T17:52+08:00"
+   "updated": "2026-12-20T23:53+08:00"
   },
   "Blue Note Taipei": {
    "ok": true,
    "count": 18,
-   "updated": "2026-12-20T17:52+08:00"
+   "updated": "2026-12-20T23:53+08:00"
   }
  },
  "events": [
-  {
-   "id": "2118597325016563712",
-   "title": "新竹市立青少年管樂團2026冬季音樂會  劇、聚、俱",
-   "url": "https://www.opentix.life/event/2118597325016563712",
-   "image": "https://s3.resource.opentix.life/upload/program/1794817590866OoXrEzMXJM.png",
-   "organizer": "新竹市立青少年管樂團",
-   "venue": "遠東SOGO百貨新竹店 四樓演藝廳 A廳",
-   "desc": "地點:遠東SOGO百貨新竹店 四樓演藝廳 A廳,主辦單位:新竹市立青少年管樂團,本次音樂會精選歐美中日經典的戲劇，如歐美電影、音樂劇，日本動畫和臺灣布袋戲等的知名音樂配樂，以「劇」和「聚」破題，期待收聚優美的各種戲劇樂的演奏，勾起回憶的畫面。動聽的音樂與當時觀劇的回憶，都「俱」在本次音樂會的聆賞經驗中。演出曲目：1. Alan Menken: Beauty And The Beast Medley 《美女與野獸》組曲（真島俊夫編曲）2",
-   "start": "2026-12-20T19:00+08:00",
-   "end": "2026-12-20T21:00+08:00",
-   "onSale": "2026-11-18T12:00+08:00",
-   "price": "400",
-   "city": "新竹市",
-   "source": "OPENTIX",
-   "genre": "古典",
-   "niuer": false
-  },
-  {
-   "id": "2060701239226236928",
-   "title": "力晶2026藝文饗宴 — HIMARI 小提琴獨奏會",
-   "url": "https://www.opentix.life/event/2060701239226236928",
-   "image": "https://s3.resource.opentix.life/upload/program/1780460010776R2c3oU1YVp.jpeg",
-   "organizer": "社團法人臺北市巴哈靈感音樂文化協會",
-   "venue": "國家音樂廳",
-   "desc": "地點:國家音樂廳,主辦單位:社團法人臺北市巴哈靈感音樂文化協會,2樓 25排 33號【輪椅席】 、2樓 27排 39號【輪椅陪同席】「輪椅席 Wheelchair Accessible Seat」，僅限自備輪椅之觀眾購買；非輪椅觀眾，演出現場將不得入場，亦不予退費。如有陪同人員，需於同一筆訂單內加購「輪椅陪同席」，陪同席無法單獨購買。為回應廣大觀眾熱烈支持，本節目於12/14(一) 中午12:00起",
-   "start": "2026-12-20T19:00+08:00",
-   "end": "2026-12-20T21:00+08:00",
-   "onSale": "2026-06-05T12:00+08:00",
-   "price": "800–4000",
-   "city": "臺北市",
-   "source": "OPENTIX",
-   "genre": "古典",
-   "niuer": false
-  },
-  {
-   "id": "2100914658144260096",
-   "title": "夢之樂思 李志衡合唱戲劇作品發表會",
-   "url": "https://www.opentix.life/event/2100914658144260096",
-   "image": "https://s3.resource.opentix.life/upload/program/1789732030205QRG03VMkYX.png",
-   "organizer": "高雄市木棉花合唱團",
-   "venue": "高雄市文化中心至德堂",
-   "desc": "地點:高雄市文化中心至德堂,主辦單位:高雄市木棉花合唱團,一、作曲家～李志衡先生係高雄市木棉花合唱團創辦人，亦是已逝音樂大師黃友棣教授嫡傳弟子，專長指揮、作曲。著有「李志衡歌曲創作集」及「佛歌禪曲」等作品。 二、本場演出音樂均是由李志衡先生作曲，除多首全新創作之合唱作品，特別發表全新合唱劇[我們還在這裡]～文本是由本團現任指揮丁紀維老師構思編寫，以前幾年肆虐全球之災難[新冠疫情]為背景，紀錄人們面對瘟疫蔓延的恐懼、",
-   "start": "2026-12-20T19:30+08:00",
-   "end": "2026-12-20T21:30+08:00",
-   "onSale": "2026-10-07T12:00+08:00",
-   "price": "300–800",
-   "city": "高雄市",
-   "source": "OPENTIX",
-   "genre": "古典",
-   "niuer": false
-  },
-  {
-   "id": "2087478134856527873",
-   "title": "青少好聲音Ⅺ－TCO青少年國樂團音樂會",
-   "url": "https://www.opentix.life/event/2087478134856527873",
-   "image": "https://s3.resource.opentix.life/upload/program/1787215236464YXabKNboFD.jpeg",
-   "organizer": "臺北市立國樂團",
-   "venue": "臺北市中山堂中正廳",
-   "desc": "地點:臺北市中山堂中正廳,主辦單位:臺北市立國樂團,「歌仔一聲入雲清，二胡狂想越關山，青銅鑄鼓繞指纏，楚地悲歌震洪荒。」當柳琴輕冽地奏響了青春戰舞，嗩吶也吹響了臺灣歌仔戲的戲夢人間。此次我們更以4把胡琴，讓您一次擁有弓弦宇宙裡，極致的蒼涼、柔情、奔放，和過盡千帆後，落花不沾身的瀟灑獨白。TCO青少年國樂團在2026的歲末之際，為您演奏屬於少年之心的樂音！ ■演出人員指揮：任燕平柳琴：詹晴伃二胡：蔣智",
-   "start": "2026-12-20T19:30+08:00",
-   "end": "2026-12-20T21:30+08:00",
-   "onSale": "2026-08-24T12:00+08:00",
-   "price": "300–500",
-   "city": "臺北市",
-   "source": "OPENTIX",
-   "genre": "國樂",
-   "niuer": false
-  },
-  {
-   "id": "2125767392604741633",
-   "title": "陣頭劇場《守破離》",
-   "url": "https://www.opentix.life/event/2125767392604741633",
-   "image": "https://s3.resource.opentix.life/upload/program/1796369119389sLf9Qx4bZw.png",
-   "organizer": "九天民俗技藝團",
-   "venue": "嘉義縣表演藝術中心演藝廳",
-   "desc": "地點:嘉義縣表演藝術中心演藝廳,臺中國家歌劇院小劇場,主辦單位:九天民俗技藝團,陣頭劇場《守破離》Leader of the Parade Theater《Keep, Break, Leave》擊破框架 · 讓心自由嚮往自由 ，是向外衝出規範，還是先破除心中那層看不見的框架，讓心真正自由， 讓自己真正感受自由 ？《守破離》要叩問的，正是這件事。《守破離》取意自日本茶道與武道的修行觀。一碗茶、一柄劍，都從反覆練習開始。「守」，是依循既有的",
-   "start": "2026-12-20T19:30+08:00",
-   "end": "2027-01-03T20:30+08:00",
-   "onSale": "2026-11-30T12:00+08:00",
-   "price": "400–1000",
-   "city": "嘉義市",
-   "source": "OPENTIX",
-   "genre": "古典",
-   "niuer": false
-  },
-  {
-   "id": "2118260772912214017",
-   "title": "2026嘉義市國際管樂節-美國德州三一大學交響管樂團",
-   "url": "https://www.opentix.life/event/2118260772912214017",
-   "image": "https://s3.resource.opentix.life/upload/program/1795054664158LKWzc2oLsC.jpeg",
-   "organizer": "嘉義市政府文化局",
-   "venue": "嘉義市政府文化局音樂廳",
-   "desc": "地點:嘉義市政府文化局音樂廳,主辦單位:嘉義市政府文化局, 美國德州三一大學是一所位於德克薩斯州聖安東尼奧市的博雅文理學府。校內約有 2,500 名大學生，來自不同的種族、宗教背景及多元的社經階層。平均班級人數為 20 人，且 97% 的專任教師擁有博士學位。音樂系每學期為約 450 名學生提供樂團合奏、課程及個人指導。演出團體包括：交響管樂團（The Symph",
-   "start": "2026-12-20T19:30+08:00",
-   "end": "2026-12-20T21:30+08:00",
-   "onSale": "2026-12-04T11:00+08:00",
-   "price": "200–500",
-   "city": "嘉義市",
-   "source": "OPENTIX",
-   "genre": "古典",
-   "niuer": false
-  },
-  {
-   "id": "bluenote-tai-bei-lan-diao-di-san-zhou-ri-te-yan-mai-ke-wang-jing-dian-zhong-zou-tuan-6-1220",
-   "source": "Blue Note Taipei",
-   "title": "台北藍調 第三週日特演 麥可王經典重奏團 MWSC | 1220",
-   "url": "https://www.bluenotetaipei.com/event-details/tai-bei-lan-diao-di-san-zhou-ri-te-yan-mai-ke-wang-jing-dian-zhong-zou-tuan-6",
-   "start": "2026-12-20T21:00+08:00",
-   "end": "2026-12-20T23:00+08:00",
-   "venue": "Blue Note Taipei 台北藍調",
-   "city": "臺北市",
-   "organizer": "Blue Note Taipei",
-   "desc": "每月的第三個週日夜晚 長號名家王于維 集結樂壇拔尖好手 帶來精彩的爵士經典曲目 ʟᴇᴅ ʙʏ ᴀᴍᴀᴢɪɴɢ ᴛʀᴏᴍʙᴏɴɪꜱᴛ ᴍɪᴄʜᴀᴇʟ ᴡᴀɴɢ, ᴛʜᴇ ꜱᴛᴇʟʟᴀʀ ɢʀᴏᴜᴘ ᴡɪʟʟ ᴘᴇʀꜰᴏʀᴍ ᴊᴀᴢᴢ ꜱᴛᴀɴᴅᴀʀᴅꜱ ᴏꜰ ᴀʟʟ ᴛɪᴍᴇꜱ. [ 王于維 Michael Wang | Trombone ] [ 陳穎達 Ying-Da Chen | Guitar ] [ 劉育嘉 Yu Jia Liu | Bass ] [ 林俊宏 Jeffre",
-   "genre": "爵士",
-   "niuer": false
-  },
   {
    "id": "2109807557742845953",
    "title": "《共振》－高雄中學與臺南女中兩校聯合展演",
@@ -1754,6 +1638,23 @@
    "niuer": false
   },
   {
+   "id": "2125767392604741633",
+   "title": "陣頭劇場《守破離》",
+   "url": "https://www.opentix.life/event/2125767392604741633",
+   "image": "https://s3.resource.opentix.life/upload/program/1796369119389sLf9Qx4bZw.png",
+   "organizer": "九天民俗技藝團",
+   "venue": "臺中國家歌劇院小劇場",
+   "desc": "地點:臺中國家歌劇院小劇場,主辦單位:九天民俗技藝團,陣頭劇場《守破離》Leader of the Parade Theater《Keep, Break, Leave》擊破框架 · 讓心自由嚮往自由 ，是向外衝出規範，還是先破除心中那層看不見的框架，讓心真正自由， 讓自己真正感受自由 ？《守破離》要叩問的，正是這件事。《守破離》取意自日本茶道與武道的修行觀。一碗茶、一柄劍，都從反覆練習開始。「守」，是依循既有的",
+   "start": "2027-01-02T16:00+08:00",
+   "end": "2027-01-03T20:30+08:00",
+   "onSale": "2026-12-11T12:00+08:00",
+   "price": "400–1000",
+   "city": "臺中市",
+   "source": "OPENTIX",
+   "genre": "古典",
+   "niuer": false
+  },
+  {
    "id": "2114340307123310592",
    "title": "金車2027獨奏之夜 — 陸逸軒鋼琴獨奏會",
    "url": "https://www.opentix.life/event/2114340307123310592",
@@ -2767,6 +2668,20 @@
    "city": "臺北市",
    "source": "OPENTIX",
    "genre": "古典",
+   "niuer": false
+  },
+  {
+   "id": "bluenote-tai-bei-lan-diao-di-er-zhou-ri-te-yan-chen-zi-zhang-san-zhong-zou-ceng-zeng-yi-0110",
+   "source": "Blue Note Taipei",
+   "title": "台北藍調 第二週日特演 陳子彰三重奏 Daniel Chen Trio ft.曾增譯  | 0110",
+   "url": "https://www.bluenotetaipei.com/event-details/tai-bei-lan-diao-di-er-zhou-ri-te-yan-chen-zi-zhang-san-zhong-zou-ceng-zeng-yi",
+   "start": "2027-01-10T21:00+08:00",
+   "end": "2027-01-10T23:00+08:00",
+   "venue": "Blue Note Taipei 台北藍調",
+   "city": "臺北市",
+   "organizer": "Blue Note Taipei",
+   "desc": "由爵士吉他手陳子彰領銜的重奏團 為您帶來經典雋永的爵士曲目 Led by guitarist Daniel Chen, the group will perform mellow jazz standards. [ 陳子彰 Daniel Chen | Guitar ] [ 林后進 Hou Chin Lin | Bass ] [ 謝騏隆 Chi-Lung Hsieh | Drums ] ft. [ 曾增譯 Tseng Tseng-Yi | Piano ]",
+   "genre": "爵士",
    "niuer": false
   },
   {
