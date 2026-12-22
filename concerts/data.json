@@ -1,37 +1,23 @@
 {
- "generated": "2026-12-22T03:58+08:00",
+ "generated": "2026-12-22T11:44+08:00",
  "sources": {
   "OPENTIX": {
    "ok": true,
    "count": 370,
-   "updated": "2026-12-22T03:58+08:00"
+   "updated": "2026-12-22T11:44+08:00"
   },
   "KKTIX": {
    "ok": true,
    "count": 0,
-   "updated": "2026-12-22T03:58+08:00"
+   "updated": "2026-12-22T11:44+08:00"
   },
   "Blue Note Taipei": {
    "ok": true,
    "count": 18,
-   "updated": "2026-12-22T03:58+08:00"
+   "updated": "2026-12-22T11:44+08:00"
   }
  },
  "events": [
-  {
-   "id": "bluenote-tai-bei-lan-diao-zhou-yi-te-yan-lin-wei-sheng-ji-ta-san-zhong-zou-17-1221",
-   "source": "Blue Note Taipei",
-   "title": "台北藍調 週一特演 林煒盛吉他三重奏 | Lin WeiSheng Guitar Trio 1221",
-   "url": "https://www.bluenotetaipei.com/event-details/tai-bei-lan-diao-zhou-yi-te-yan-lin-wei-sheng-ji-ta-san-zhong-zou-17",
-   "start": "2026-12-21T21:00+08:00",
-   "end": "2026-12-21T23:00+08:00",
-   "venue": "Blue Note Taipei 台北藍調",
-   "city": "臺北市",
-   "organizer": "Blue Note Taipei",
-   "desc": "擅長演奏吉他與貝斯的爵士名家林煒盛 搭檔貝斯手紀安及鼓手Teemu 滿載爵士經典的吉他三重奏 精彩可期𓂃Famous bass/guitar player Lin Weisheng will perform popular jazz standards with Julian Wittich on bass, Teemu Mustonen on drums.",
-   "genre": "爵士",
-   "niuer": false
-  },
   {
    "id": "2105120623508770816",
    "title": "2026 台灣絃樂團 絃樂經典《傳承》",
@@ -1125,14 +1111,14 @@
   {
    "id": "bluenote-tai-bei-lan-diao-zhou-yi-te-yan-14-1228",
    "source": "Blue Note Taipei",
-   "title": "台北藍調 週一特演 Hermon Mehari╳Damian Garcia╳Yu Jia Liu╳Hans Lin | 1228",
+   "title": "台北藍調 週一特演 Cheng Leeway╳Damian Garcia╳Yu Jia Liu╳Hans Lin | 1228",
    "url": "https://www.bluenotetaipei.com/event-details/tai-bei-lan-diao-zhou-yi-te-yan-14",
    "start": "2026-12-28T21:00+08:00",
    "end": "2026-12-28T23:00+08:00",
    "venue": "Blue Note Taipei 台北藍調",
    "city": "臺北市",
    "organizer": "Blue Note Taipei",
-   "desc": "Hermon Mehari ┉ 一位屢獲殊榮、現居巴黎的美國爵士小號手,將帶來小號╳鋼琴╳貝斯╳ 鼓組的重奏團𓂃誠摯邀請觀眾把握機會,觀賞重量級嘉賓近距離的演奏,共同沈浸在優美又充滿能量的小號聲響 .ᐟ [ Hermon Mehari | Trumpet ] [ Damian Garcia | Piano ] [ 劉育嘉 Yu Jia Liu | Bass ] [ 林加恩 Hans Lin | Drums ]",
+   "desc": "⊹ 本場原樂手因簽證問題,找代班樂手代替請見諒⊹ 由 Damian Garcia 領軍將帶來小號╳鋼琴╳貝斯╳ 鼓組的重奏團𓂃誠摯邀請觀眾把握機會,觀賞重量級嘉賓近距離的演奏,共同沈浸在優美又充滿能量的小號聲響 .ᐟ 代. [ 鄭立偉 Cheng Leeway | Trumpet ] [ Damian Garcia | Piano ] [ 劉育嘉 Yu Jia Liu | Bass ] [ 林加恩 Hans Lin | Drums ]",
    "genre": "爵士",
    "niuer": false
   },
@@ -2583,6 +2569,20 @@
    "niuer": false
   },
   {
+   "id": "bluenote-tai-bei-lan-diao-zhou-yi-te-yan-15-0111",
+   "source": "Blue Note Taipei",
+   "title": "台北藍調 週一特演 Ryohei Kishimoto Piano Trio | 0111",
+   "url": "https://www.bluenotetaipei.com/event-details/tai-bei-lan-diao-zhou-yi-te-yan-15",
+   "start": "2027-01-11T21:00+08:00",
+   "end": "2027-01-11T23:00+08:00",
+   "venue": "Blue Note Taipei 台北藍調",
+   "city": "臺北市",
+   "organizer": "Blue Note Taipei",
+   "desc": "來自京都的日本頂尖的爵士鋼琴家 ┉ Ryohei Kishimoto 抵台.ᐟ ⊹ 為2025年大阪萬國博覽會常駐現場演奏家 ⊹ 活躍於亞洲各地搖擺舞活動𓂃多次於首爾、濟州、北京、台北等地演出,展現令人喜愛的獨特舞台魅力+⊹  ̊‧ 是位富有活力、具有強烈個人特色的音樂家,本次將與台灣的音樂家合作,帶來獨特的爵士風格演出,絕對精彩可期 .ᐟ [ ʀʏᴏᴇʜɪ ᴋɪꜱʜɪᴍᴏᴛᴏ | ᴘɪᴀɴᴏ ] [ 胡峻銓 ʜᴜ ᴄʜᴜɴ | ʙᴀꜱꜱ ] [ ᴛᴇᴇᴍᴜ ᴍᴜꜱᴛᴏɴᴇɴ",
+   "genre": "爵士",
+   "niuer": false
+  },
+  {
    "id": "2112448938955415553",
    "title": "愛與命定的形塑-古諾《羅密歐與茱麗葉》歌劇選粹",
    "url": "https://www.opentix.life/event/2112448938955415553",
@@ -2674,7 +2674,7 @@
    "image": "https://s3.resource.opentix.life/upload/program/17975775157144t38P1xss2.png",
    "organizer": "臺北市立交響樂團",
    "venue": "臺北市中山堂中正廳",
-   "desc": "地點:臺北市中山堂中正廳,主辦單位:臺北市立交響樂團,為培育傑出青年人才，TSO辦理「明日之星」甄選。優勝者將與本團演出協奏曲，開拓音樂演奏生涯，邁向國際舞臺。第16屆明日之星甄選樂器為管樂與打擊樂，優勝者為謝昀蓒、林秭妍、李芳名、楊彩翎（演出序），邀請您為他們喝采！【演出者】指揮：林韡函 Wilbur Lin, Conductor 單簧管：謝昀蓒 Yun-Shian, Hsieh, Clarinet 雙簧",
+   "desc": "地點:臺北市中山堂中正廳,主辦單位:臺北市立交響樂團,為培育傑出青年人才，TSO辦理「明日之星」甄選。優勝者將與本團演出協奏曲，開拓音樂演奏生涯，邁向國際舞臺。第16屆明日之星甄選樂器為管樂與打擊樂，優勝者為謝昀蓒、林秭妍、李芳名、楊彩翎（演出序），邀請您為他們喝采！【演出者】指揮：林韡函 Wilbur Lin, Conductor 單簧管：謝昀蓒 Yun-Shian Hsieh, Clarinet 雙簧管",
    "start": "2027-01-16T14:30+08:00",
    "end": "2027-01-16T16:30+08:00",
    "onSale": "2026-12-21T14:00+08:00",
@@ -4336,7 +4336,7 @@
    "id": "2122865922053967873",
    "title": "《那些ＯＯ沒說的話》",
    "url": "https://www.opentix.life/event/2122865922053967873",
-   "image": "https://s3.resource.opentix.life/upload/program/1794965370325ti4Z65Pya6.png",
+   "image": "https://s3.resource.opentix.life/upload/program/1797906728914CyjPOT1Nie.jpeg",
    "organizer": "陳威存",
    "venue": "臺中國家歌劇院小劇場",
    "desc": "地點:臺中國家歌劇院小劇場,主辦單位:陳威存,音樂會從莫札特《費加洛的婚禮》的喧囂密謀拉開序幕，點破命運的荒謬；俄國兩位名家柴可夫斯基與普羅高菲夫跨越不同世代，皆透過音符交織出《羅密歐與茱麗葉》那份文學無法燃盡的刻骨愛戀。隨後在葛拉斯、亞歷山大・羅森布拉特以及凱文・歐森的作品中，窺見故事以外的內心獨白。 當故事結束，音樂交織出那些未書寫的片段；而那些音樂，像是情感救贖，帶領我們走進內心深處，去",
@@ -4897,7 +4897,7 @@
    "id": "2127737790930202624",
    "title": "KSAF《山河．長歌》柯容軒&高雄市國樂團",
    "url": "https://www.opentix.life/event/2127737790930202624",
-   "image": "https://s3.resource.opentix.life/upload/program/1796371037700DUBwKZUS01.jpeg",
+   "image": "https://s3.resource.opentix.life/upload/program/1797906182257DBLRyVBYxF.jpeg",
    "organizer": "財團法人高雄市愛樂文化藝術基金會",
    "venue": "衛武營國家藝術文化中心音樂廳",
    "desc": "地點:衛武營國家藝術文化中心音樂廳,主辦單位:財團法人高雄市愛樂文化藝術基金會,當西方大提琴遇見東方國樂，當深沉醇厚的弦音與氣勢磅礡的民族管弦交會，一場跨越文化與音樂疆界的精彩對話，即將展開！ 本場音樂會特別邀請現任舊金山歌劇院（San Francisco Opera）終身職大提琴手柯容軒擔綱獨奏。柯容軒以精湛的演奏技巧與細膩豐富的音樂詮釋活躍於國際樂壇，同時經營擁有七萬訂閱者的YouTube頻道「CelloKoko柯柯來了」",
