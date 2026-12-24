@@ -1,20 +1,20 @@
 {
- "generated": "2026-12-24T11:05+08:00",
+ "generated": "2026-12-24T19:07+08:00",
  "sources": {
   "OPENTIX": {
    "ok": true,
-   "count": 365,
-   "updated": "2026-12-24T11:05+08:00"
+   "count": 370,
+   "updated": "2026-12-24T19:07+08:00"
   },
   "KKTIX": {
    "ok": true,
    "count": 0,
-   "updated": "2026-12-24T11:05+08:00"
+   "updated": "2026-12-24T19:07+08:00"
   },
   "Blue Note Taipei": {
    "ok": true,
    "count": 18,
-   "updated": "2026-12-24T11:05+08:00"
+   "updated": "2026-12-24T19:07+08:00"
   }
  },
  "events": [
@@ -2416,6 +2416,20 @@
    "niuer": false
   },
   {
+   "id": "bluenote-tai-bei-lan-diao-di-er-zhou-si-te-yan-xu-cong-yi-si-zhong-zou-2-0114",
+   "source": "Blue Note Taipei",
+   "title": "台北藍調 第二週四特演 許聰義四重奏 Guras Batu Quartet | Every 2nd Thurs 0114",
+   "url": "https://www.bluenotetaipei.com/event-details/tai-bei-lan-diao-di-er-zhou-si-te-yan-xu-cong-yi-si-zhong-zou-2",
+   "start": "2027-01-14T21:00+08:00",
+   "end": "2027-01-14T23:00+08:00",
+   "venue": "Blue Note Taipei 台北藍調",
+   "city": "臺北市",
+   "organizer": "Blue Note Taipei",
+   "desc": "每月的第二個週四夜晚 演出經歷豐富的鋼琴名家許聰義 搭檔薩克斯風名家劉騰文 貝斯手劉育嘉 鼓手林加恩為您帶來精彩的爵士經典曲目 Amazing pianist Guras Batu will perform popular jazz standards, featuring Kevin Liu on saxophone, Yu Jia Liu on bass and Hans Lin",
+   "genre": "爵士",
+   "niuer": false
+  },
+  {
    "id": "2119370738373636096",
    "title": "《滿城花事》桃園市國樂團2027臺灣歌劇",
    "url": "https://www.opentix.life/event/2119370738373636096",
@@ -2470,7 +2484,7 @@
    "id": "2130909505752645633",
    "title": "【2027 TSO推廣系列】第16屆明日之星優勝者音樂會",
    "url": "https://www.opentix.life/event/2130909505752645633",
-   "image": "https://s3.resource.opentix.life/upload/program/17975775157144t38P1xss2.png",
+   "image": "https://s3.resource.opentix.life/upload/program/1798083329646NNMBA7VKyi.jpeg",
    "organizer": "臺北市立交響樂團",
    "venue": "臺北市中山堂中正廳",
    "desc": "地點:臺北市中山堂中正廳,主辦單位:臺北市立交響樂團,為培育傑出青年人才，TSO辦理「明日之星」甄選。優勝者將與本團演出協奏曲，開拓音樂演奏生涯，邁向國際舞臺。第16屆明日之星甄選樂器為管樂與打擊樂，優勝者為謝昀蓒、林秭妍、李芳名、楊彩翎（演出序），邀請您為他們喝采！【演出者】指揮：林韡函 Wilbur Lin, Conductor 單簧管：謝昀蓒 Yun-Shian Hsieh, Clarinet 雙簧管",
@@ -3520,6 +3534,23 @@
    "niuer": false
   },
   {
+   "id": "2133768060501721088",
+   "title": "走進宮崎駿音樂世界",
+   "url": "https://www.opentix.life/event/2133768060501721088",
+   "image": "https://s3.resource.opentix.life/upload/program/1797564786579sgGGEGHYDR.png",
+   "organizer": "銅響室內樂團",
+   "venue": "南投縣政府文化局演藝廳",
+   "desc": "地點:南投縣政府文化局演藝廳,主辦單位:銅響室內樂團,一段熟悉的旋律，是否曾帶你回到某個充滿想像的童年時光？從天空中飛翔的夢想、森林裡神祕的相遇，到奇幻世界中的冒險旅程，宮崎駿的動畫作品陪伴著許多人成長，而其中動人且富有感染力的音樂，更成為無數人心中難以取代的回憶。本場音樂會由「銅響室內樂團 Resonance Brass Ensemble」帶領觀眾走進宮崎駿的音樂世界，以銅管五重奏的形式重新詮釋多首經典動畫配",
+   "start": "2027-02-14T14:30+08:00",
+   "end": "2027-02-14T16:00+08:00",
+   "onSale": "2026-12-24T12:00+08:00",
+   "price": "200",
+   "city": "南投縣",
+   "source": "OPENTIX",
+   "genre": "古典",
+   "niuer": false
+  },
+  {
    "id": "2118238909658841089",
    "title": "2027中華國樂團新年音樂會",
    "url": "https://www.opentix.life/event/2118238909658841089",
@@ -3809,6 +3840,23 @@
    "niuer": false
   },
   {
+   "id": "2112816460867366913",
+   "title": "八手交響 ．四十指間",
+   "url": "https://www.opentix.life/event/2112816460867366913",
+   "image": "https://s3.resource.opentix.life/upload/program/1795531676144GDufeXzAkA.jpeg",
+   "organizer": "D.S.室內樂坊",
+   "venue": "桃園市政府文化局演藝廳",
+   "desc": "地點:桃園市政府文化局演藝廳,臺中國家歌劇院小劇場,國家兩廳院演奏廳,主辦單位:D.S.室內樂坊,兩架鋼琴、四位鋼琴家、四十根手指，可以發出多大的聲音？雙鋼琴八手聯彈，是兩架平台鋼琴各由兩位演奏者同時彈奏的合奏形式。八隻手鋪滿兩座鍵盤，低音厚實、高音明亮，旋律在兩架鋼琴之間來回傳遞，彷彿一整個管弦樂團就在舞台上。四位演奏者必須共享同一個呼吸，任何一點節奏的偏差都無所遁形——這正是八手聯彈最迷人、也最驚險的地方。鋼琴家梁竹君、鍾暁雯、劉于菁與劉伃芯自202",
+   "start": "2027-02-21T14:30+08:00",
+   "end": "2027-03-01T21:30+08:00",
+   "onSale": "2026-12-24T13:50+08:00",
+   "price": "250–1000",
+   "city": "桃園市",
+   "source": "OPENTIX",
+   "genre": "古典",
+   "niuer": false
+  },
+  {
    "id": "2130945746523111425",
    "title": "三缺一薩克斯風四重奏音樂會【大聲點！聽不見～】",
    "url": "https://www.opentix.life/event/2130945746523111425",
@@ -3854,6 +3902,23 @@
    "end": "2027-02-21T22:00+08:00",
    "onSale": "2026-12-09T12:00+08:00",
    "price": "300–1000",
+   "city": "臺北市",
+   "source": "OPENTIX",
+   "genre": "古典",
+   "niuer": false
+  },
+  {
+   "id": "2129209631979446272",
+   "title": "MEn菲律賓男聲重唱團2027台灣音樂會",
+   "url": "https://www.opentix.life/event/2129209631979446272",
+   "image": "https://s3.resource.opentix.life/default/programInfoDefault.png",
+   "organizer": "斐亞文化藝術股份有限公司",
+   "venue": "國家兩廳院演奏廳",
+   "desc": "地點:國家兩廳院演奏廳,衛武營國家藝術文化中心表演廳,主辦單位:斐亞文化藝術股份有限公司,青韵合唱團 共同主辦,菲律賓男聲重唱團繼2025年11月下旬來台巡演，在合唱界造成不小的『菲男旋風』後，第二次的台灣巡演仍將以和聲美感、聲音技術及藝術性，展現千變萬化的美妙男聲！除將持續演出他們拿手的菲律賓民謠以及英文歌謠改編，也將演出文藝復興時期的牧歌及經文歌，以及非常後現代的合唱曲，讓男聲重唱的各種面貌，再一次精湛展現。即使是同一首歌謠，也會在不同的情境下做不同的編排演出，使",
+   "start": "2027-02-21T19:30+08:00",
+   "end": "2027-02-23T21:10+08:00",
+   "onSale": "2026-12-24T12:00+08:00",
+   "price": "800–1000",
    "city": "臺北市",
    "source": "OPENTIX",
    "genre": "古典",
@@ -3990,23 +4055,6 @@
    "end": "2027-04-11T16:50+08:00",
    "onSale": "2026-11-13T12:00+08:00",
    "price": "500–2600",
-   "city": "臺中市",
-   "source": "OPENTIX",
-   "genre": "古典",
-   "niuer": false
-  },
-  {
-   "id": "2112816460867366913",
-   "title": "八手交響 ．四十指間",
-   "url": "https://www.opentix.life/event/2112816460867366913",
-   "image": "https://s3.resource.opentix.life/upload/program/1795531676144GDufeXzAkA.jpeg",
-   "organizer": "D.S.室內樂坊",
-   "venue": "臺中國家歌劇院小劇場",
-   "desc": "地點:臺中國家歌劇院小劇場,國家兩廳院演奏廳,主辦單位:D.S.室內樂坊,兩架鋼琴、四位鋼琴家、四十根手指，可以發出多大的聲音？雙鋼琴八手聯彈，是兩架平台鋼琴各由兩位演奏者同時彈奏的合奏形式。八隻手鋪滿兩座鍵盤，低音厚實、高音明亮，旋律在兩架鋼琴之間來回傳遞，彷彿一整個管弦樂團就在舞台上。四位演奏者必須共享同一個呼吸，任何一點節奏的偏差都無所遁形——這正是八手聯彈最迷人、也最驚險的地方。鋼琴家梁竹君、鍾暁雯、劉于菁與劉伃芯自202",
-   "start": "2027-02-26T19:30+08:00",
-   "end": "2027-03-01T21:30+08:00",
-   "onSale": "2026-12-01T12:00+08:00",
-   "price": "500–1000",
    "city": "臺中市",
    "source": "OPENTIX",
    "genre": "古典",
@@ -4285,6 +4333,23 @@
    "niuer": false
   },
   {
+   "id": "2110205973949997056",
+   "title": "2027黃韶緹鋼琴獨奏會",
+   "url": "https://www.opentix.life/event/2110205973949997056",
+   "image": "https://s3.resource.opentix.life/upload/program/1795654759631u8OLCnQ7kn.png",
+   "organizer": "黃韶緹",
+   "venue": "臺中國家歌劇院小劇場",
+   "desc": "地點:臺中國家歌劇院小劇場,主辦單位:黃韶緹,【節目介紹】本場音樂會選擇五部跨越巴洛克、古典、浪漫與二十世紀的作品，呈現鋼琴音樂在不同時代中截然不同的性格與聲響，也讓聽眾隨著作品的推進，走過不同時代的音樂風景。從巴赫《平均律鋼琴曲集》第二冊升F小調前奏曲與賦格開始，以細緻的聲部交織與嚴謹的結構，建立清晰而深邃的音樂秩序；接續的貝多芬《告別》奏鳴曲，以「告別、睽離與重逢」為三個樂章的標題，在不同情緒與性格",
+   "start": "2027-03-13T14:30+08:00",
+   "end": "2027-03-13T16:05+08:00",
+   "onSale": "2026-12-24T12:00+08:00",
+   "price": "300",
+   "city": "臺中市",
+   "source": "OPENTIX",
+   "genre": "古典",
+   "niuer": false
+  },
+  {
    "id": "2115351178943098881",
    "title": "在光中前行 花蓮黎明50週年感恩音樂會",
    "url": "https://www.opentix.life/event/2115351178943098881",
@@ -4552,6 +4617,23 @@
    "onSale": "2026-12-22T12:00+08:00",
    "price": "300–1500",
    "city": "高雄市",
+   "source": "OPENTIX",
+   "genre": "古典",
+   "niuer": false
+  },
+  {
+   "id": "2135269286479544321",
+   "title": "2027「聽見屏東的聲音Ⅲ」音樂會",
+   "url": "https://www.opentix.life/event/2135269286479544321",
+   "image": "https://s3.resource.opentix.life/default/programInfoDefault.png",
+   "organizer": "屏東室內合唱團",
+   "venue": "屏東演藝廳音樂廳",
+   "desc": "地點:屏東演藝廳音樂廳,主辦單位:屏東室內合唱團,跨越世代的土地共鳴，唱出屬於南國的動人風景！在熱情的南台灣，有一群人正用最純粹的人聲，編織屬於這片土地的故事。由「屏東室內合唱團」發起的年度品牌音樂會《聽見屏東的聲音》邁入第四年！繼前年攜手孩子們唱出純真的《繽紛童年・未來之聲》後，今年《聽見屏東的聲音Ⅲ》將重磅回歸成人合唱的深厚魅力。這不只是一場音樂會，更是一座串聯屏東在地音樂能量的橋樑。本次特別邀集多支風",
+   "start": "2027-03-21T15:00+08:00",
+   "end": "2027-03-21T16:40+08:00",
+   "onSale": "2026-12-24T12:00+08:00",
+   "price": "300–500",
+   "city": "屏東縣",
    "source": "OPENTIX",
    "genre": "古典",
    "niuer": false
@@ -4909,6 +4991,23 @@
    "onSale": "2026-12-21T12:00+08:00",
    "price": "800–1000",
    "city": "臺中市",
+   "source": "OPENTIX",
+   "genre": "古典",
+   "niuer": false
+  },
+  {
+   "id": "2129859830836416512",
+   "title": "向費雪迪斯考致敬｜詩的彼方，歌的所在",
+   "url": "https://www.opentix.life/event/2129859830836416512",
+   "image": "https://s3.resource.opentix.life/upload/program/1796632857339eqc94noKDP.jpeg",
+   "organizer": "藝之美有限公司",
+   "venue": "國家音樂廳",
+   "desc": "地點:國家音樂廳,主辦單位:藝之美有限公司,當詩越過紙頁，便在歌裡找到它的所在；一位歌者，也以一生，讓詩與音樂彼此照亮。2027年4月7日，德國男中音班傑明．阿佩爾（Benjamin Appl）來到國家音樂廳，攜手鋼琴家與朗讀者傑米．紐沃爾(Jamie Newall)，以歌曲、書信、日記與私人記憶，循著二十世紀傳奇男中音迪特里希．費雪迪斯考（Dietrich Fischer-Dieskau）的人生軌跡",
+   "start": "2027-04-07T19:30+08:00",
+   "end": "2027-04-07T21:30+08:00",
+   "onSale": "2026-12-24T14:00+08:00",
+   "price": "1200–4800",
+   "city": "臺北市",
    "source": "OPENTIX",
    "genre": "古典",
    "niuer": false
