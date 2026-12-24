@@ -1,20 +1,20 @@
 {
- "generated": "2026-12-24T01:39+08:00",
+ "generated": "2026-12-24T11:05+08:00",
  "sources": {
   "OPENTIX": {
    "ok": true,
    "count": 365,
-   "updated": "2026-12-24T01:39+08:00"
+   "updated": "2026-12-24T11:05+08:00"
   },
   "KKTIX": {
    "ok": true,
    "count": 0,
-   "updated": "2026-12-24T01:39+08:00"
+   "updated": "2026-12-24T11:05+08:00"
   },
   "Blue Note Taipei": {
    "ok": true,
    "count": 18,
-   "updated": "2026-12-24T01:39+08:00"
+   "updated": "2026-12-24T11:05+08:00"
   }
  },
  "events": [
@@ -2416,20 +2416,6 @@
    "niuer": false
   },
   {
-   "id": "bluenote-tai-bei-lan-diao-di-er-zhou-si-te-yan-xu-cong-yi-si-zhong-zou-2-0114",
-   "source": "Blue Note Taipei",
-   "title": "台北藍調 第二週四特演 許聰義四重奏 Guras Batu Quartet | Every 2nd Thurs 0114",
-   "url": "https://www.bluenotetaipei.com/event-details/tai-bei-lan-diao-di-er-zhou-si-te-yan-xu-cong-yi-si-zhong-zou-2",
-   "start": "2027-01-14T21:00+08:00",
-   "end": "2027-01-14T23:00+08:00",
-   "venue": "Blue Note Taipei 台北藍調",
-   "city": "臺北市",
-   "organizer": "Blue Note Taipei",
-   "desc": "每月的第二個週四夜晚 演出經歷豐富的鋼琴名家許聰義 搭檔薩克斯風名家劉騰文 貝斯手劉育嘉 鼓手林加恩為您帶來精彩的爵士經典曲目 Amazing pianist Guras Batu will perform popular jazz standards, featuring Kevin Liu on saxophone, Yu Jia Liu on bass and Hans Lin",
-   "genre": "爵士",
-   "niuer": false
-  },
-  {
    "id": "2119370738373636096",
    "title": "《滿城花事》桃園市國樂團2027臺灣歌劇",
    "url": "https://www.opentix.life/event/2119370738373636096",
@@ -2636,7 +2622,7 @@
    "id": "2133115911394484224",
    "title": "聲聲不息，樂活青春—2027師友聯合音樂會",
    "url": "https://www.opentix.life/event/2133115911394484224",
-   "image": "https://s3.resource.opentix.life/default/programInfoDefault.png",
+   "image": "https://s3.resource.opentix.life/upload/program/17980490878144pIOrJgekJ.jpeg",
    "organizer": "師友合唱團",
    "venue": "台北生技園區多功能廳",
    "desc": "地點:台北生技園區多功能廳,主辦單位:師友合唱團,師友合唱團多年來致力於精緻人聲藝術與臺灣本土合唱文化的推廣，期盼透過歌聲凝聚不同世代對音樂的熱愛，讓合唱藝術持續傳承與發展。除了師友樂活女聲合唱團與師友樂活混聲合唱團長年耕耘、穩健成長，今年更加入師友青年合唱團共同參與，讓不同世代的歌聲在舞台上交織，展現合唱音樂豐富多元的生命力。本次音樂會以「聲聲不息，樂活青春」為主題，「聲聲」象徵歌聲的世代接力，也代表合唱",
@@ -2812,7 +2798,7 @@
    "desc": "地點:國泰世華藝術中心,主辦單位:續曲室內樂團,演出人員音樂總監、大提琴｜呂超倫主 持｜余濟倫女高音｜林慈音鋼 琴｜楊千瑩小提琴｜歐之瑀中提琴｜許哲惠低音提琴｜王暘琳續曲大提琴樂團演出曲目Schubert: Ständchen, D.889 arr. For Cello ensemble 舒伯特：小夜曲 (大提琴合奏編曲) Schubert : Pian",
    "start": "2027-01-23T14:30+08:00",
    "end": "2027-01-23T16:30+08:00",
-   "onSale": "2026-12-18T12:00+08:00",
+   "onSale": "2026-12-18T11:50+08:00",
    "price": "1280–5000",
    "city": "臺北市",
    "source": "OPENTIX",
