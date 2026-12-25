@@ -1,40 +1,23 @@
 {
- "generated": "2026-12-25T19:17+08:00",
+ "generated": "2026-12-26T01:25+08:00",
  "sources": {
   "OPENTIX": {
    "ok": true,
-   "count": 367,
-   "updated": "2026-12-25T19:17+08:00"
+   "count": 362,
+   "updated": "2026-12-26T01:25+08:00"
   },
   "KKTIX": {
    "ok": true,
    "count": 0,
-   "updated": "2026-12-25T19:17+08:00"
+   "updated": "2026-12-26T01:25+08:00"
   },
   "Blue Note Taipei": {
    "ok": true,
    "count": 18,
-   "updated": "2026-12-25T19:17+08:00"
+   "updated": "2026-12-26T01:25+08:00"
   }
  },
  "events": [
-  {
-   "id": "2110650558829117441",
-   "title": "《冬夜的光之洞窟》燭光音樂會",
-   "url": "https://www.opentix.life/event/2110650558829117441",
-   "image": "https://s3.resource.opentix.life/upload/program/1792054059958ET51ebrrVF.png",
-   "organizer": "台灣梧桐弦樂團",
-   "venue": "臺中國家歌劇院五樓凸凸廳",
-   "desc": "地點:臺中國家歌劇院五樓凸凸廳,主辦單位:台灣梧桐弦樂團,聖誕的冬夜，總讓人想起相聚的溫暖。在凸廳裡，數千盞燭光沿著曲面空間緩緩亮起，如同冬夜裡溫暖的爐火，將觀眾與樂手輕輕圍繞。這一晚，我們圍著光坐下。沒有傳統舞台與觀眾席的距離，樂手在燭光中央演奏，觀眾則坐在柔軟的坐墊或沙發上，像家人與朋友在聖誕夜圍爐相聚，一起分享音樂，也分享彼此陪伴的時光。從古典音樂描繪的冬日風景，到宮崎駿、Disney、電影配樂、聖誕歌曲與熟",
-   "start": "2026-12-25T14:30+08:00",
-   "end": "2026-12-25T19:50+08:00",
-   "onSale": "2026-12-12T12:00+08:00",
-   "price": "1200–1800",
-   "city": "臺中市",
-   "source": "OPENTIX",
-   "genre": "古典",
-   "niuer": false
-  },
   {
    "id": "2082346375042473985",
    "title": "巔峰重逢 柴一與貝九",
@@ -48,23 +31,6 @@
    "onSale": "2026-08-26T12:00+08:00",
    "price": "600–5000",
    "city": "高雄市",
-   "source": "OPENTIX",
-   "genre": "古典",
-   "niuer": false
-  },
-  {
-   "id": "2115984324553142273",
-   "title": "PiaCon: TwoFold — SLSMusic × BoyViolin Duo Recital",
-   "url": "https://www.opentix.life/event/2115984324553142273",
-   "image": "https://s3.resource.opentix.life/upload/program/1794032329179nFEjqBbFt9.jpeg",
-   "organizer": "鍵魂音樂有限公司",
-   "venue": "功學社音樂廳",
-   "desc": "地點:功學社音樂廳,主辦單位:鍵魂音樂有限公司,PiaCon: TwoFoldSLSMusic & BoyViolin Duo Recital當「離譜樂團」小提琴團長對上「不靠譜」的鋼琴玩家，究竟會擦出什麼樣的火花呢？睽違多年的默契拍檔首度同台專場──SLSMusic & BoyViolin 黃金組合即將在音樂廳為大家帶來一場精采絕倫的二重奏！➤ Official Event Site 活",
-   "start": "2026-12-25T19:00+08:00",
-   "end": "2026-12-25T21:30+08:00",
-   "onSale": "2026-11-11T12:00+08:00",
-   "price": "800–2400",
-   "city": "新北市",
    "source": "OPENTIX",
    "genre": "古典",
    "niuer": false
@@ -87,57 +53,6 @@
    "niuer": false
   },
   {
-   "id": "2110268402502615041",
-   "title": "國北教大131週年校慶音樂會",
-   "url": "https://www.opentix.life/event/2110268402502615041",
-   "image": "https://s3.resource.opentix.life/upload/program/1793686170677gEQDrfEmsk.jpeg",
-   "organizer": "國立臺北教育大學",
-   "venue": "國家音樂廳",
-   "desc": "地點:國家音樂廳,主辦單位:國立臺北教育大學,本系每年申請在國家級演出場所舉辦校慶音樂會，希望展現本校音樂教育的成果，並透過本次音樂會，與愛好者及支持者分享音樂的喜悅。本次音樂會的節目由鋼琴家NIKOLAI SARATOVSKY，帶來布拉姆斯的第二號鋼琴協奏曲；另外由指揮家王雅蕙帶領國立臺北教育大學音樂系交響樂團演出精彩作品。除表演者需有相當的實力水準外，更表現出合作的精神與默契。",
-   "start": "2026-12-25T19:30+08:00",
-   "end": "2026-12-25T22:00+08:00",
-   "onSale": "2026-10-15T12:00+08:00",
-   "price": "300–2000",
-   "city": "臺北市",
-   "source": "OPENTIX",
-   "genre": "古典",
-   "niuer": false
-  },
-  {
-   "id": "2109876462307307521",
-   "title": "《韓德爾-彌賽亞選粹》永不止息的樂章",
-   "url": "https://www.opentix.life/event/2109876462307307521",
-   "image": "https://s3.resource.opentix.life/upload/program/17921231591309rjIGIZZaB.jpeg",
-   "organizer": "夥伴音樂",
-   "venue": "苗北藝文中心演藝廳",
-   "desc": "地點:苗北藝文中心演藝廳,主辦單位:夥伴音樂,2026 聖誕巨獻韓德爾《彌賽亞》選粹當百人的歌聲同時響起的那一刻，你不是在「聽」音樂，而是成為音樂的一部分。有些音樂，適合戴著耳機細細品味；有些音樂，卻一定要走進音樂廳，親自感受它迎面而來的震撼。韓德爾《彌賽亞》，就是這樣的一部作品。當第一道弦樂響起，當獨唱家的聲音穿越寂靜，當近百位歌者一同呼吸、開口，層層堆疊的人聲與管弦樂交織成巨大的聲響，你就會明白，為",
-   "start": "2026-12-25T19:30+08:00",
-   "end": "2026-12-25T21:50+08:00",
-   "onSale": "2026-10-16T12:00+08:00",
-   "price": "500–1800",
-   "city": "苗栗縣",
-   "source": "OPENTIX",
-   "genre": "古典",
-   "niuer": false
-  },
-  {
-   "id": "2100157616404054017",
-   "title": "《台語歌劇—行出性命的光》台灣首位女醫師蔡阿信的生命之歌",
-   "url": "https://www.opentix.life/event/2100157616404054017",
-   "image": "https://s3.resource.opentix.life/upload/program/1789640815476imUpqre9yd.jpeg",
-   "organizer": "新古典室內樂團",
-   "venue": "衛武營國家藝術文化中心歌劇院",
-   "desc": "地點:衛武營國家藝術文化中心歌劇院,主辦單位:新古典室內樂團,NCCE新古典室內樂團多年來致力於以音樂為出發，「有界無域」的創作理念，積極將臺灣豐厚的在地人文元素，以當代表演藝術的創新語彙，持續創作具有獨特劇場美學之跨域原創作品，獲得國際大獎及藝術節之肯定，近年包括：⭐入選2025 WSD 世界劇場設計展⭐榮獲2025倫敦設計大賽金奬⭐榮獲2025美國 MUSE Design Awards最高榮譽鉑金獎⭐受邀2026英",
-   "start": "2026-12-25T19:30+08:00",
-   "end": "2026-12-25T21:20+08:00",
-   "onSale": "2026-09-18T12:00+08:00",
-   "price": "500–3000",
-   "city": "高雄市",
-   "source": "OPENTIX",
-   "genre": "古典",
-   "niuer": false
-  },
-  {
    "id": "2090271128120614912",
    "title": "《弦舞歐洲》富爾敦室內樂團 2026 臺灣巡迴音樂會",
    "url": "https://www.opentix.life/event/2090271128120614912",
@@ -150,23 +65,6 @@
    "onSale": "2026-09-08T12:00+08:00",
    "price": "500–1000",
    "city": "高雄市",
-   "source": "OPENTIX",
-   "genre": "古典",
-   "niuer": false
-  },
-  {
-   "id": "2030929112406941697",
-   "title": "【2026 TSO 室內沙龍】中聲紀事",
-   "url": "https://www.opentix.life/event/2030929112406941697",
-   "image": "https://s3.resource.opentix.life/upload/program/1796355437141mmvB746qoN.jpeg",
-   "organizer": "臺北市立交響樂團",
-   "venue": "國家兩廳院演奏廳",
-   "desc": "地點:國家兩廳院演奏廳,主辦單位:臺北市立交響樂團,中提琴常被譽為弦樂家族中，最具內涵與故事感的聲音。本場音樂會打破傳統，將舞臺完全交給臺北市立交響樂團（TSO）的中提琴家們。音樂會將以極具層次的編制展開——從親密對話的中提琴二重奏，充滿火花的純中提琴三、四重奏，到編制飽滿、氣勢磅礡的六人與八人大型重奏，充分挖掘中提琴在不同組合下的無限可能。 演出曲目縱貫古典名作與近代改編、原創作品，展現中提琴從內斂溫潤到激",
-   "start": "2026-12-25T19:30+08:00",
-   "end": "2026-12-25T21:30+08:00",
-   "onSale": "2026-03-12T14:00+08:00",
-   "price": "200–500",
-   "city": "臺北市",
    "source": "OPENTIX",
    "genre": "古典",
    "niuer": false
@@ -6504,6 +6402,22 @@
    "onSale": null,
    "source": "OPENTIX",
    "genre": "爵士",
+   "niuer": false,
+   "city": ""
+  },
+  {
+   "id": "2126296190108729345",
+   "title": "《冬日樂語 Ｗhispers of Winter》師生雅集音樂會",
+   "url": "https://www.opentix.life/event/2126296190108729345",
+   "image": "https://s3.resource.opentix.life/upload/program/1761096827888Kikgh9fenf.jpeg",
+   "organizer": "拾樂藝術",
+   "venue": "",
+   "desc": "待補",
+   "start": null,
+   "end": null,
+   "onSale": null,
+   "source": "OPENTIX",
+   "genre": "其他",
    "niuer": false,
    "city": ""
   }
