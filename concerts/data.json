@@ -1,37 +1,23 @@
 {
- "generated": "2026-12-25T01:28+08:00",
+ "generated": "2026-12-25T10:56+08:00",
  "sources": {
   "OPENTIX": {
    "ok": true,
    "count": 365,
-   "updated": "2026-12-25T01:28+08:00"
+   "updated": "2026-12-25T10:56+08:00"
   },
   "KKTIX": {
    "ok": true,
    "count": 0,
-   "updated": "2026-12-25T01:28+08:00"
+   "updated": "2026-12-25T10:56+08:00"
   },
   "Blue Note Taipei": {
    "ok": true,
    "count": 18,
-   "updated": "2026-12-25T01:28+08:00"
+   "updated": "2026-12-25T10:56+08:00"
   }
  },
  "events": [
-  {
-   "id": "bluenote-tai-bei-lan-diao-sheng-dan-te-yan-pao-pao-gong-zhu-si-zhong-zou-1224",
-   "source": "Blue Note Taipei",
-   "title": "台北藍調 聖誕特演 泡泡公主四重奏 | Princess Rose Quartet 1224",
-   "url": "https://www.bluenotetaipei.com/event-details/tai-bei-lan-diao-sheng-dan-te-yan-pao-pao-gong-zhu-si-zhong-zou",
-   "start": "2026-12-24T21:00+08:00",
-   "end": "2026-12-24T23:00+08:00",
-   "venue": "Blue Note Taipei 台北藍調",
-   "city": "臺北市",
-   "organizer": "Blue Note Taipei",
-   "desc": "-JOIN US FOR A NIGHT OF JAZZ- ⊱ 藍調聖誕特選 ⊰ 由鋼琴手毛敏瑄領軍𓂃邀集樂壇好友演繹經典聖誕爵士歌曲 ୨୧ Blue Note Christmas Special, led by pianist Michelle Mao and friends, playing timeless Christmas jazz favorites.",
-   "genre": "爵士",
-   "niuer": false
-  },
   {
    "id": "2121093656151228417",
    "title": "《六迴・間奏 The 6th Intermezzi》",
@@ -2341,6 +2327,20 @@
    "city": "臺北市",
    "organizer": "Blue Note Taipei",
    "desc": "每月的第二個週四夜晚 演出經歷豐富的鋼琴名家許聰義 搭檔薩克斯風名家劉騰文 貝斯手劉育嘉 鼓手林加恩為您帶來精彩的爵士經典曲目 Amazing pianist Guras Batu will perform popular jazz standards, featuring Kevin Liu on saxophone, Yu Jia Liu on bass and Hans Lin",
+   "genre": "爵士",
+   "niuer": false
+  },
+  {
+   "id": "bluenote-tai-bei-lan-diao-zhou-wu-te-yan-bian-xing-chong-jue-shi-le-tuan-2027-01-15-21-30-0115",
+   "source": "Blue Note Taipei",
+   "title": "台北藍調 週五特演 變形蟲爵士樂團 JMB | Every Friday",
+   "url": "https://www.bluenotetaipei.com/event-details/tai-bei-lan-diao-zhou-wu-te-yan-bian-xing-chong-jue-shi-le-tuan-2027-01-15-21-30",
+   "start": "2027-01-15T21:30+08:00",
+   "end": "2027-01-15T23:30+08:00",
+   "venue": "Blue Note Taipei 台北藍調",
+   "city": "臺北市",
+   "organizer": "Blue Note Taipei",
+   "desc": "變形蟲爵士樂團 Jazz Meta Band 成立多年 致力於爵士樂教育推廣的正典樂團 參與多次的國際性音樂節演出 成熟演繹各式風格的經典曲目 Over 2 decades playing together, been invited to perform at major local/international jazz festivals over years, the Jazz Meta Band has reached the level of maturity, i",
    "genre": "爵士",
    "niuer": false
   },
