@@ -1,20 +1,20 @@
 {
- "generated": "2026-12-26T10:50+08:00",
+ "generated": "2026-12-26T18:46+08:00",
  "sources": {
   "OPENTIX": {
    "ok": true,
-   "count": 362,
-   "updated": "2026-12-26T10:50+08:00"
+   "count": 356,
+   "updated": "2026-12-26T18:46+08:00"
   },
   "KKTIX": {
    "ok": true,
    "count": 0,
-   "updated": "2026-12-26T10:50+08:00"
+   "updated": "2026-12-26T18:46+08:00"
   },
   "Blue Note Taipei": {
    "ok": true,
    "count": 18,
-   "updated": "2026-12-26T10:50+08:00"
+   "updated": "2026-12-26T18:46+08:00"
   }
  },
  "events": [
@@ -50,108 +50,6 @@
    "city": "新北市",
    "source": "OPENTIX",
    "genre": "流行",
-   "niuer": false
-  },
-  {
-   "id": "2104830405003649025",
-   "title": "何婕榕小提琴獨奏會Sincere",
-   "url": "https://www.opentix.life/event/2104830405003649025",
-   "image": "https://s3.resource.opentix.life/upload/program/1793069589713yLYAkX0zNF.jpeg",
-   "organizer": "木斯克音樂有限公司",
-   "venue": "國家兩廳院演奏廳",
-   "desc": "地點:國家兩廳院演奏廳,主辦單位:木斯克音樂有限公司,演出人員小提琴/ 何婕榕 Stephanie Ho 鋼 琴/ 卡拉・羅曼・瓦斯奎茲 Carla Román Vázquez 台灣小提琴家何婕榕（Stephanie Chieh-Jung Ho），現年18歲，目前以全額獎學金就讀於美國洛杉磯 Colburn Conservatory of Music，師事 Martin Beaver 教",
-   "start": "2026-12-26T14:30+08:00",
-   "end": "2026-12-26T16:30+08:00",
-   "onSale": "2026-10-26T12:00+08:00",
-   "price": "600–800",
-   "city": "臺北市",
-   "source": "OPENTIX",
-   "genre": "古典",
-   "niuer": false
-  },
-  {
-   "id": "2099754790173212673",
-   "title": "心樂合唱團2026年度音樂會—《蛻變》",
-   "url": "https://www.opentix.life/event/2099754790173212673",
-   "image": "https://s3.resource.opentix.life/upload/program/1789886304631sVyiwc4JeB.png",
-   "organizer": "心樂合唱團",
-   "venue": "新北市藝文中心演藝廳",
-   "desc": "地點:新北市藝文中心演藝廳,主辦單位:心樂合唱團,心樂合唱團 2026 年度音樂會《蛻變》 《蛻變》是心樂合唱團成立五週年的紀念音樂會。「蛻變」這個名字，源自全體團員這五年來的真實心聲。五年的相聚與歌唱，我們見證的不僅是彼此歌唱能力的增長，更是每個人在團體與生活中，對人際、情感與生命有了嶄新的體悟與沉澱。回歸創立合唱團的初衷，我們始終相信歌唱能改變生活；這場演出不僅是一份凝聚團員五年汗水、默契與",
-   "start": "2026-12-26T14:30+08:00",
-   "end": "2026-12-26T16:30+08:00",
-   "onSale": "2026-10-06T12:00+08:00",
-   "price": "400–800",
-   "city": "新北市",
-   "source": "OPENTIX",
-   "genre": "古典",
-   "niuer": false
-  },
-  {
-   "id": "2099410607302135808",
-   "title": "2026大觀國際表演藝術節－國樂跨界劇場【馬嵬坡上】",
-   "url": "https://www.opentix.life/event/2099410607302135808",
-   "image": "https://s3.resource.opentix.life/upload/program/1793853611312MTAeGSlzgD.png",
-   "organizer": "國立臺灣藝術大學",
-   "venue": "臺藝表演廳",
-   "desc": "地點:臺藝表演廳,主辦單位:國立臺灣藝術大學,未見玉環，誓不投胎——有些人死了，故事才真正開始。一千二百多年過去，唐玄宗依然不肯投胎；他在等的，是楊貴妃的一句「原諒」。而馬嵬坡上的亡魂，似乎一個也沒有真正放下。安祿山死後仍急著洗刷罪名；陳玄禮堅持自己問心無愧；楊國忠陰魂不散，依舊喋喋不休。每逢鬼月，這群改變大唐命運的人，便再次齊聚馬嵬坡。一場千年前未完的恩怨，一齣死後仍要繼續演下去的戲——誰欠了誰？誰又",
-   "start": "2026-12-26T14:30+08:00",
-   "end": "2026-12-26T16:30+08:00",
-   "onSale": "2026-10-03T10:00+08:00",
-   "price": "400–1000",
-   "city": "新北市",
-   "source": "OPENTIX",
-   "genre": "國樂",
-   "niuer": false
-  },
-  {
-   "id": "2087465758874710017",
-   "title": "史蒂芬・賀夫 爵士 +黃俊文  /《狂歡節》",
-   "url": "https://www.opentix.life/event/2087465758874710017",
-   "image": "https://s3.resource.opentix.life/upload/program/1789959397358bTgHlCJIL8.png",
-   "organizer": "新港文教基金會",
-   "venue": "嘉義縣表演藝術中心演藝廳",
-   "desc": "地點:嘉義縣表演藝術中心演藝廳,主辦單位:新港文教基金會,「史蒂芬・賀夫是當代最卓越非凡、琴藝細膩精湛的鋼琴家之一 」",
-   "start": "2026-12-26T14:30+08:00",
-   "end": "2026-12-26T16:00+08:00",
-   "onSale": "2026-09-24T12:00+08:00",
-   "price": "500–2500",
-   "city": "嘉義市",
-   "source": "OPENTIX",
-   "genre": "爵士",
-   "niuer": false
-  },
-  {
-   "id": "2102682494419701761",
-   "title": "KCWO Brass-銅管的魅力",
-   "url": "https://www.opentix.life/event/2102682494419701761",
-   "image": "https://s3.resource.opentix.life/upload/program/17901532095720MAaHczuwm.jpeg",
-   "organizer": "高雄市管樂團",
-   "venue": "衛武營國家藝術文化中心表演廳",
-   "desc": "地點:衛武營國家藝術文化中心表演廳,主辦單位:高雄市管樂團,在喧鬧之外，聽見銅管的極致細膩過去，你習慣在大型的編制中，感受樂團的磅礡聲浪這一次，我們首度將舞台主導權交給銅管重奏 上半場，由多位銅管演奏家在連呼吸聲都能清晰聽見的衛武營表演廳中，以眼神的交流與呼吸的搭配，演繹日本金管原創曲的精密細緻。 下半場，擴大銅管重奏編制並加入打擊樂，將細膩的重奏對話，層層堆疊為如同交響樂般的立體聲響。 這場【K",
-   "start": "2026-12-26T15:00+08:00",
-   "end": "2026-12-26T17:20+08:00",
-   "onSale": "2026-10-01T12:00+08:00",
-   "price": "600–1500",
-   "city": "高雄市",
-   "source": "OPENTIX",
-   "genre": "古典",
-   "niuer": false
-  },
-  {
-   "id": "2102345121869377537",
-   "title": "2026【我們的音樂探險】",
-   "url": "https://www.opentix.life/event/2102345121869377537",
-   "image": "https://s3.resource.opentix.life/upload/program/1790073060473LBqkIiZVgS.jpeg",
-   "organizer": "國家表演藝術中心衛武營國家藝術文化中心",
-   "venue": "衛武營國家藝術文化中心戲劇院",
-   "desc": "地點:衛武營國家藝術文化中心戲劇院,主辦單位:國家表演藝術中心衛武營國家藝術文化中心,給孩子的第一場近距離音樂探險想帶孩子接觸音樂，卻又擔心他坐不住、怕打擾別人嗎？這是專為 0–3 歲寶寶打造的沉浸式音樂體驗！以「情緒與律動」為主題，在這裡，沒有高高的舞台和一排排的座位。寶寶可以自在感受音樂的現場魅力，讓樂音不只是「聽」，更能看見、感受並自由回應。在環繞流動的旋律裡，無論是害羞地黏在家人懷裡、隨著旋律輕晃，或是興奮地回應聲響，都是寶寶探索世界",
-   "start": "2026-12-26T15:00+08:00",
-   "end": "2026-12-27T16:00+08:00",
-   "onSale": "2026-10-13T12:00+08:00",
-   "price": "800",
-   "city": "高雄市",
-   "source": "OPENTIX",
-   "genre": "其他",
    "niuer": false
   },
   {
@@ -285,6 +183,23 @@
    "organizer": "Blue Note Taipei",
    "desc": "每個週六夜晚.ᐟ Kaoru Uno Quartet 烏野薰四重奏 由演奏/教學資歷豐富的鋼琴名家烏野薰老師領銜 搭檔樂壇摯友重奏組 跳脫音符的酷派爵士 意外體貼 繞樑入魂 Staying in Taiwan for decades, famous Japanese pianist Kaoru Uno is committed to promoting and sharing the passion for jazz with music lovers all around ",
    "genre": "爵士",
+   "niuer": false
+  },
+  {
+   "id": "2102345121869377537",
+   "title": "2026【我們的音樂探險】",
+   "url": "https://www.opentix.life/event/2102345121869377537",
+   "image": "https://s3.resource.opentix.life/upload/program/1790073060473LBqkIiZVgS.jpeg",
+   "organizer": "國家表演藝術中心衛武營國家藝術文化中心",
+   "venue": "衛武營國家藝術文化中心戲劇院",
+   "desc": "地點:衛武營國家藝術文化中心戲劇院,主辦單位:國家表演藝術中心衛武營國家藝術文化中心,給孩子的第一場近距離音樂探險想帶孩子接觸音樂，卻又擔心他坐不住、怕打擾別人嗎？這是專為 0–3 歲寶寶打造的沉浸式音樂體驗！以「情緒與律動」為主題，在這裡，沒有高高的舞台和一排排的座位。寶寶可以自在感受音樂的現場魅力，讓樂音不只是「聽」，更能看見、感受並自由回應。在環繞流動的旋律裡，無論是害羞地黏在家人懷裡、隨著旋律輕晃，或是興奮地回應聲響，都是寶寶探索世界",
+   "start": "2026-12-27T10:30+08:00",
+   "end": "2026-12-27T16:00+08:00",
+   "onSale": "2026-10-13T12:00+08:00",
+   "price": "800",
+   "city": "高雄市",
+   "source": "OPENTIX",
+   "genre": "其他",
    "niuer": false
   },
   {
@@ -945,7 +860,7 @@
    "image": "https://s3.resource.opentix.life/upload/program/1793947937691Ak41wqtSIh.png",
    "organizer": "禾禾文化空間/禾禾文藝有限公司",
    "venue": "禾禾文化空間",
-   "desc": "地點:禾禾文化空間,主辦單位:禾禾文化空間/禾禾文藝有限公司,浪漫禾聲05半夜場｜跨線The Midnight Crossover 禾禾文化空間 × 半線室內樂跨年音樂會 2026 ──────╱────── 2027⏱ 今年跨年，來聽半線半夜場。跨年夜，很少有機會用室內樂，與五位音樂家在同一個空間中共振。熟悉的 Queen、The Beatles 與台灣歌曲，由弦樂與鋼琴重新演繹，演奏者交換眼神、傳遞彼此旋",
+   "desc": "地點:禾禾文化空間,主辦單位:禾禾文化空間/禾禾文藝有限公司,浪漫禾聲05半夜場｜跨線The Midnight Crossover 禾禾文化空間 × 半線室內樂跨年音樂會 2026 ──────╱────── 2027▍演出時間2026 年 12 月 31 日（四）21:30 開放入場22:00 正式開演00:10 預計散場（2027 年 1 月 1 日）演出全長約 120 分鐘，含中場休息 15 分鐘。▍演出地點禾禾",
    "start": "2026-12-31T22:00+08:00",
    "end": "2027-01-01T00:00+08:00",
    "onSale": "2026-11-11T12:00+08:00",
@@ -2181,6 +2096,20 @@
    "niuer": false
   },
   {
+   "id": "bluenote-tai-bei-lan-diao-zhou-wu-te-yan-bian-xing-chong-jue-shi-le-tuan-2027-01-15-21-30-0115",
+   "source": "Blue Note Taipei",
+   "title": "台北藍調 週五特演 變形蟲爵士樂團 JMB | Every Friday",
+   "url": "https://www.bluenotetaipei.com/event-details/tai-bei-lan-diao-zhou-wu-te-yan-bian-xing-chong-jue-shi-le-tuan-2027-01-15-21-30",
+   "start": "2027-01-15T21:30+08:00",
+   "end": "2027-01-15T23:30+08:00",
+   "venue": "Blue Note Taipei 台北藍調",
+   "city": "臺北市",
+   "organizer": "Blue Note Taipei",
+   "desc": "變形蟲爵士樂團 Jazz Meta Band 成立多年 致力於爵士樂教育推廣的正典樂團 參與多次的國際性音樂節演出 成熟演繹各式風格的經典曲目 Over 2 decades playing together, been invited to perform at major local/international jazz festivals over years, the Jazz Meta Band has reached the level of maturity, i",
+   "genre": "爵士",
+   "niuer": false
+  },
+  {
    "id": "2119370738373636096",
    "title": "《滿城花事》桃園市國樂團2027臺灣歌劇",
    "url": "https://www.opentix.life/event/2119370738373636096",
@@ -2313,6 +2242,20 @@
    "city": "新北市",
    "source": "OPENTIX",
    "genre": "古典",
+   "niuer": false
+  },
+  {
+   "id": "bluenote-tai-bei-lan-diao-zhou-liu-te-yan-wu-ye-xun-si-zhong-zou-2027-01-16-21-30-0116",
+   "source": "Blue Note Taipei",
+   "title": "台北藍調 週六特演 烏野薰四重奏 KUQ | Every Saturday",
+   "url": "https://www.bluenotetaipei.com/event-details/tai-bei-lan-diao-zhou-liu-te-yan-wu-ye-xun-si-zhong-zou-2027-01-16-21-30",
+   "start": "2027-01-16T21:30+08:00",
+   "end": "2027-01-16T23:30+08:00",
+   "venue": "Blue Note Taipei 台北藍調",
+   "city": "臺北市",
+   "organizer": "Blue Note Taipei",
+   "desc": "每個週六夜晚.ᐟ Kaoru Uno Quartet 烏野薰四重奏 由演奏/教學資歷豐富的鋼琴名家烏野薰老師領銜 搭檔樂壇摯友重奏組 跳脫音符的酷派爵士 意外體貼 繞樑入魂 Staying in Taiwan for decades, famous Japanese pianist Kaoru Uno is committed to promoting and sharing the passion for jazz with music lovers all around ",
+   "genre": "爵士",
    "niuer": false
   },
   {
@@ -3696,7 +3639,7 @@
    "id": "2129209631979446272",
    "title": "MEn菲律賓男聲重唱團2027台灣音樂會",
    "url": "https://www.opentix.life/event/2129209631979446272",
-   "image": "https://s3.resource.opentix.life/upload/program/1798169521070CQl2T7M235.jpeg",
+   "image": "https://s3.resource.opentix.life/upload/program/1798254457333tNAeJbUHAv.png",
    "organizer": "斐亞文化藝術股份有限公司",
    "venue": "國家兩廳院演奏廳",
    "desc": "地點:國家兩廳院演奏廳,衛武營國家藝術文化中心表演廳,主辦單位:斐亞文化藝術股份有限公司,青韵合唱團 共同主辦,菲律賓男聲重唱團繼2025年11月下旬來台巡演，在合唱界造成不小的『菲男旋風』後，第二次的台灣巡演仍將以和聲美感、聲音技術及藝術性，展現千變萬化的美妙男聲！除將持續演出他們拿手的菲律賓民謠以及英文歌謠改編，也將演出文藝復興時期的牧歌及經文歌，以及非常後現代的合唱曲，讓男聲重唱的各種面貌，再一次精湛展現。即使是同一首歌謠，也會在不同的情境下做不同的編排演出，使",
@@ -6374,22 +6317,6 @@
    "onSale": null,
    "source": "OPENTIX",
    "genre": "爵士",
-   "niuer": false,
-   "city": ""
-  },
-  {
-   "id": "2126296190108729345",
-   "title": "《冬日樂語 Ｗhispers of Winter》師生雅集音樂會",
-   "url": "https://www.opentix.life/event/2126296190108729345",
-   "image": "https://s3.resource.opentix.life/upload/program/1761096827888Kikgh9fenf.jpeg",
-   "organizer": "拾樂藝術",
-   "venue": "",
-   "desc": "待補",
-   "start": null,
-   "end": null,
-   "onSale": null,
-   "source": "OPENTIX",
-   "genre": "其他",
    "niuer": false,
    "city": ""
   }
