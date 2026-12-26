@@ -1,20 +1,20 @@
 {
- "generated": "2026-12-26T18:46+08:00",
+ "generated": "2026-12-27T00:41+08:00",
  "sources": {
   "OPENTIX": {
    "ok": true,
-   "count": 356,
-   "updated": "2026-12-26T18:46+08:00"
+   "count": 350,
+   "updated": "2026-12-27T00:41+08:00"
   },
   "KKTIX": {
    "ok": true,
    "count": 0,
-   "updated": "2026-12-26T18:46+08:00"
+   "updated": "2026-12-27T00:41+08:00"
   },
   "Blue Note Taipei": {
    "ok": true,
    "count": 18,
-   "updated": "2026-12-26T18:46+08:00"
+   "updated": "2026-12-27T00:41+08:00"
   }
  },
  "events": [
@@ -31,40 +31,6 @@
    "onSale": "2026-08-26T12:00+08:00",
    "price": "600–5000",
    "city": "高雄市",
-   "source": "OPENTIX",
-   "genre": "古典",
-   "niuer": false
-  },
-  {
-   "id": "2119686746614915073",
-   "title": "達康.come演唱會《馬鹿と野郎》",
-   "url": "https://www.opentix.life/event/2119686746614915073",
-   "image": "https://s3.resource.opentix.life/upload/program/1794373902880QqR8MdcZCt.jpeg",
-   "organizer": "笑太夫漫才集團",
-   "venue": "Zepp New Taipei",
-   "desc": "地點:Zepp New Taipei,主辦單位:笑太夫漫才集團,兩個笨蛋、一張專輯、一場認真又要好笑的演唱會 🎙️ 從公演舞台到錄音室，再從錄音室到演唱會舞台 From MANZAI to MUSIC ⎯ ✦漫才大叔的音樂之路在眾人的陪伴下一路前行 12/25、12/26 相約 Zepp New Taipei 熱血開唱！※ 為維護觀賞品質，演出中除特定宣告開放拍照段落外，全程禁止拍照、錄影及錄音※",
-   "start": "2026-12-25T19:30+08:00",
-   "end": "2026-12-26T21:30+08:00",
-   "onSale": "2026-11-13T12:00+08:00",
-   "price": "1200–2500",
-   "city": "新北市",
-   "source": "OPENTIX",
-   "genre": "流行",
-   "niuer": false
-  },
-  {
-   "id": "2113923457436368897",
-   "title": "廖培鈞2026鋼琴獨奏會—巴黎的夜宴",
-   "url": "https://www.opentix.life/event/2113923457436368897",
-   "image": "https://s3.resource.opentix.life/upload/program/1792833438052tQKrZgAEeU.png",
-   "organizer": "廖培鈞",
-   "venue": "國家兩廳院演奏廳",
-   "desc": "地點:國家兩廳院演奏廳,主辦單位:廖培鈞,鋼琴家廖培鈞以「美好年代」（Belle Époque）的巴黎沙龍文化為靈感，將音樂視野延伸至19世紀浪漫樂派與20世紀中葉，曲目以沙龍的優雅、夜晚的詩意、細膩的抒情與幽默趣味為線索：從蕭邦的夜曲與圓舞曲、艾爾加的溫柔旋律，到德布西與拉威爾的光影色彩、浦朗克的機智與深情，描繪一場兼具優雅、詩意與活力的巴黎音樂夜宴。 【演出曲目】艾爾加：〈愛的禮讚〉E",
-   "start": "2026-12-26T19:30+08:00",
-   "end": "2026-12-26T21:00+08:00",
-   "onSale": "2026-11-01T12:00+08:00",
-   "price": "500–1500",
-   "city": "臺北市",
    "source": "OPENTIX",
    "genre": "古典",
    "niuer": false
@@ -99,74 +65,6 @@
    "onSale": "2026-10-07T12:00+08:00",
    "price": "300–800",
    "city": "臺中市",
-   "source": "OPENTIX",
-   "genre": "古典",
-   "niuer": false
-  },
-  {
-   "id": "2086740233625812992",
-   "title": "2026基隆演藝~【舊是現在】基隆市愛樂合唱團音樂會",
-   "url": "https://www.opentix.life/event/2086740233625812992",
-   "image": "https://s3.resource.opentix.life/upload/program/1788197207997wlWbemv0lZ.jpeg",
-   "organizer": "基隆市愛樂合唱團",
-   "venue": "基隆表演藝術中心演藝廳",
-   "desc": "地點:基隆表演藝術中心演藝廳,主辦單位:基隆市愛樂合唱團,基隆愛樂合唱團2026年【舊是現在】音樂會，將以「民歌與生命的自然循環」為核心，貫穿整場演出的歌曲—校園民歌。對多數團員而言，民歌是青春的起點，那些純粹的旋律在心中種下熱愛藝術與土地的種子。如今，團員們正處於人生的壯年與熟齡階段，生命的經歷已從個人的夢想追求，淬鍊成對社會的責任與關懷 。本場音樂會旨在透過混聲四部合唱重新詮釋經典民歌，象徵「舊」旋律在「現在」",
-   "start": "2026-12-26T19:30+08:00",
-   "end": "2026-12-26T21:30+08:00",
-   "onSale": "2026-09-01T12:00+08:00",
-   "price": "300–1000",
-   "city": "基隆市",
-   "source": "OPENTIX",
-   "genre": "古典",
-   "niuer": false
-  },
-  {
-   "id": "2077603220684337153",
-   "title": "【TCO】音緣－吳大江作品音樂會",
-   "url": "https://www.opentix.life/event/2077603220684337153",
-   "image": "https://s3.resource.opentix.life/upload/program/1787215272505xqrSO9etRP.jpeg",
-   "organizer": "臺北市立國樂團",
-   "venue": "臺北市中山堂中正廳",
-   "desc": "地點:臺北市中山堂中正廳,主辦單位:臺北市立國樂團,他用旋律記錄時代，也用音樂連結人心。提倡當代國樂應邁向「交響化」的重要推手吳大江，其作品兼具民族音樂底蘊與鮮明時代特色，在國樂發展史上留下深刻印記。本場音樂會精選其多首經典代表作品，充滿地方風情的原創樂章，以及改編自古典與華人經典傳說的史詩篇章，將透過音樂家們的細膩演繹，帶領觀眾重新走進大師的世界，向其傳奇生涯致敬。 ■演出人員指揮：瞿春泉主持：鄭",
-   "start": "2026-12-26T19:30+08:00",
-   "end": "2026-12-26T21:30+08:00",
-   "onSale": "2026-08-07T12:00+08:00",
-   "price": "300–1000",
-   "city": "臺北市",
-   "source": "OPENTIX",
-   "genre": "國樂",
-   "niuer": false
-  },
-  {
-   "id": "2125502578204278785",
-   "title": "世紀新聲I",
-   "url": "https://www.opentix.life/event/2125502578204278785",
-   "image": "https://s3.resource.opentix.life/upload/program/17962908098833cEVo7azJb.jpeg",
-   "organizer": "財團法人世紀音樂基金會",
-   "venue": "誠品表演廳",
-   "desc": "地點:誠品表演廳,主辦單位:財團法人世紀音樂基金會,獨奏｜ (依演出序)魏嶸 朱祐頡 羅祥恩 林潔儀 潘宣維 陳銘澤 林亭余 陳悠燦 侯采言 李昀芸 詹欣嬡 丁浩軒 彭於利指揮｜唐震 廖武俊 王品婷台北世紀青少年菁英管絃樂團 演出曲目｜阿爾比諾尼：D小調雙簧管協奏曲，作品9之2，第一樂章T. Albinoni: Oboe Concerto in D minor, Op. 9 No. 2, mvt.",
-   "start": "2026-12-26T19:30+08:00",
-   "end": "2026-12-26T21:30+08:00",
-   "onSale": "2026-12-03T12:30+08:00",
-   "price": "800",
-   "city": "臺北市",
-   "source": "OPENTIX",
-   "genre": "古典",
-   "niuer": false
-  },
-  {
-   "id": "2127690670944055296",
-   "title": "《星夜旅人》方舟藝術2026樂季音樂會",
-   "url": "https://www.opentix.life/event/2127690670944055296",
-   "image": "https://s3.resource.opentix.life/upload/program/17963761166184GyhGNEhga.png",
-   "organizer": "方舟藝術交響樂團",
-   "venue": "米倉劇場",
-   "desc": "地點:米倉劇場,主辦單位:方舟藝術交響樂團,《星夜旅人》方舟藝術交響樂團2026樂季音樂會 【節目內容介紹】《星夜旅人》（Wanderer unter den Sternen）為方舟藝術交響樂團全新製作，以德國浪漫主義文學與哲學思想為靈感，從諾瓦利斯與歌德的詩篇中汲取夜色、遠行與理想的意象，並以康德《實踐理性批判》所蘊含的自由意志與道德思辨為詮釋方向，展開一場關於藝術、生命、理想與自我追尋的",
-   "start": "2026-12-26T19:30+08:00",
-   "end": "2026-12-26T21:00+08:00",
-   "onSale": "2026-12-02T12:00+08:00",
-   "price": "300",
-   "city": "桃園市",
    "source": "OPENTIX",
    "genre": "古典",
    "niuer": false
@@ -2096,20 +1994,6 @@
    "niuer": false
   },
   {
-   "id": "bluenote-tai-bei-lan-diao-zhou-wu-te-yan-bian-xing-chong-jue-shi-le-tuan-2027-01-15-21-30-0115",
-   "source": "Blue Note Taipei",
-   "title": "台北藍調 週五特演 變形蟲爵士樂團 JMB | Every Friday",
-   "url": "https://www.bluenotetaipei.com/event-details/tai-bei-lan-diao-zhou-wu-te-yan-bian-xing-chong-jue-shi-le-tuan-2027-01-15-21-30",
-   "start": "2027-01-15T21:30+08:00",
-   "end": "2027-01-15T23:30+08:00",
-   "venue": "Blue Note Taipei 台北藍調",
-   "city": "臺北市",
-   "organizer": "Blue Note Taipei",
-   "desc": "變形蟲爵士樂團 Jazz Meta Band 成立多年 致力於爵士樂教育推廣的正典樂團 參與多次的國際性音樂節演出 成熟演繹各式風格的經典曲目 Over 2 decades playing together, been invited to perform at major local/international jazz festivals over years, the Jazz Meta Band has reached the level of maturity, i",
-   "genre": "爵士",
-   "niuer": false
-  },
-  {
    "id": "2119370738373636096",
    "title": "《滿城花事》桃園市國樂團2027臺灣歌劇",
    "url": "https://www.opentix.life/event/2119370738373636096",
@@ -2242,20 +2126,6 @@
    "city": "新北市",
    "source": "OPENTIX",
    "genre": "古典",
-   "niuer": false
-  },
-  {
-   "id": "bluenote-tai-bei-lan-diao-zhou-liu-te-yan-wu-ye-xun-si-zhong-zou-2027-01-16-21-30-0116",
-   "source": "Blue Note Taipei",
-   "title": "台北藍調 週六特演 烏野薰四重奏 KUQ | Every Saturday",
-   "url": "https://www.bluenotetaipei.com/event-details/tai-bei-lan-diao-zhou-liu-te-yan-wu-ye-xun-si-zhong-zou-2027-01-16-21-30",
-   "start": "2027-01-16T21:30+08:00",
-   "end": "2027-01-16T23:30+08:00",
-   "venue": "Blue Note Taipei 台北藍調",
-   "city": "臺北市",
-   "organizer": "Blue Note Taipei",
-   "desc": "每個週六夜晚.ᐟ Kaoru Uno Quartet 烏野薰四重奏 由演奏/教學資歷豐富的鋼琴名家烏野薰老師領銜 搭檔樂壇摯友重奏組 跳脫音符的酷派爵士 意外體貼 繞樑入魂 Staying in Taiwan for decades, famous Japanese pianist Kaoru Uno is committed to promoting and sharing the passion for jazz with music lovers all around ",
-   "genre": "爵士",
    "niuer": false
   },
   {
