@@ -1,20 +1,20 @@
 {
- "generated": "2026-12-27T00:41+08:00",
+ "generated": "2026-12-27T10:22+08:00",
  "sources": {
   "OPENTIX": {
    "ok": true,
    "count": 350,
-   "updated": "2026-12-27T00:41+08:00"
+   "updated": "2026-12-27T10:22+08:00"
   },
   "KKTIX": {
    "ok": true,
    "count": 0,
-   "updated": "2026-12-27T00:41+08:00"
+   "updated": "2026-12-27T10:22+08:00"
   },
   "Blue Note Taipei": {
    "ok": true,
    "count": 18,
-   "updated": "2026-12-27T00:41+08:00"
+   "updated": "2026-12-27T10:22+08:00"
   }
  },
  "events": [
@@ -36,23 +36,6 @@
    "niuer": false
   },
   {
-   "id": "2110669182120378369",
-   "title": "¡Danzando! 『現在，跳舞中！』",
-   "url": "https://www.opentix.life/event/2110669182120378369",
-   "image": "https://s3.resource.opentix.life/upload/program/17920575868950Brbp5uNUY.jpeg",
-   "organizer": "勝利交響管樂團",
-   "venue": "功學社音樂廳",
-   "desc": "地點:功學社音樂廳,主辦單位:勝利交響管樂團,【勝利交響管樂團 2026冬季鉅獻】來看看勝利交響管樂團 2026冬季要帶來甚麼！https://www.youtube.com/shorts/RrF7-vV19l8【現在，跳舞中！】早在有音樂廳、有樂譜和書寫歷史之前，人類就已經在跳舞了 — 也許是為了祈求神聖的庇佑、慶祝生活的歡愉，或是從彼此身上找到共鳴與認同。舞蹈誕生於我們源起的奧祕之中，它是身體轉化成",
-   "start": "2026-12-26T19:30+08:00",
-   "end": "2026-12-26T22:00+08:00",
-   "onSale": "2026-10-20T12:00+08:00",
-   "price": "300–500",
-   "city": "新北市",
-   "source": "OPENTIX",
-   "genre": "古典",
-   "niuer": false
-  },
-  {
    "id": "2105120900576104449",
    "title": "2026聖采琪聯合弦樂團巡迴音樂會",
    "url": "https://www.opentix.life/event/2105120900576104449",
@@ -67,20 +50,6 @@
    "city": "臺中市",
    "source": "OPENTIX",
    "genre": "古典",
-   "niuer": false
-  },
-  {
-   "id": "bluenote-tai-bei-lan-diao-zhou-liu-te-yan-wu-ye-xun-si-zhong-zou-2026-12-26-21-30-1226",
-   "source": "Blue Note Taipei",
-   "title": "台北藍調 週六特演 烏野薰四重奏 KUQ | Every Saturday",
-   "url": "https://www.bluenotetaipei.com/event-details/tai-bei-lan-diao-zhou-liu-te-yan-wu-ye-xun-si-zhong-zou-2026-12-26-21-30",
-   "start": "2026-12-26T21:30+08:00",
-   "end": "2026-12-26T23:30+08:00",
-   "venue": "Blue Note Taipei 台北藍調",
-   "city": "臺北市",
-   "organizer": "Blue Note Taipei",
-   "desc": "每個週六夜晚.ᐟ Kaoru Uno Quartet 烏野薰四重奏 由演奏/教學資歷豐富的鋼琴名家烏野薰老師領銜 搭檔樂壇摯友重奏組 跳脫音符的酷派爵士 意外體貼 繞樑入魂 Staying in Taiwan for decades, famous Japanese pianist Kaoru Uno is committed to promoting and sharing the passion for jazz with music lovers all around ",
-   "genre": "爵士",
    "niuer": false
   },
   {
@@ -1994,6 +1963,20 @@
    "niuer": false
   },
   {
+   "id": "bluenote-tai-bei-lan-diao-zhou-wu-te-yan-bian-xing-chong-jue-shi-le-tuan-2027-01-15-21-30-0115",
+   "source": "Blue Note Taipei",
+   "title": "台北藍調 週五特演 變形蟲爵士樂團 JMB | Every Friday",
+   "url": "https://www.bluenotetaipei.com/event-details/tai-bei-lan-diao-zhou-wu-te-yan-bian-xing-chong-jue-shi-le-tuan-2027-01-15-21-30",
+   "start": "2027-01-15T21:30+08:00",
+   "end": "2027-01-15T23:30+08:00",
+   "venue": "Blue Note Taipei 台北藍調",
+   "city": "臺北市",
+   "organizer": "Blue Note Taipei",
+   "desc": "變形蟲爵士樂團 Jazz Meta Band 成立多年 致力於爵士樂教育推廣的正典樂團 參與多次的國際性音樂節演出 成熟演繹各式風格的經典曲目 Over 2 decades playing together, been invited to perform at major local/international jazz festivals over years, the Jazz Meta Band has reached the level of maturity, i",
+   "genre": "爵士",
+   "niuer": false
+  },
+  {
    "id": "2119370738373636096",
    "title": "《滿城花事》桃園市國樂團2027臺灣歌劇",
    "url": "https://www.opentix.life/event/2119370738373636096",
@@ -2129,6 +2112,20 @@
    "niuer": false
   },
   {
+   "id": "bluenote-tai-bei-lan-diao-zhou-liu-te-yan-wu-ye-xun-si-zhong-zou-2027-01-16-21-30-0116",
+   "source": "Blue Note Taipei",
+   "title": "台北藍調 週六特演 烏野薰四重奏 KUQ | Every Saturday",
+   "url": "https://www.bluenotetaipei.com/event-details/tai-bei-lan-diao-zhou-liu-te-yan-wu-ye-xun-si-zhong-zou-2027-01-16-21-30",
+   "start": "2027-01-16T21:30+08:00",
+   "end": "2027-01-16T23:30+08:00",
+   "venue": "Blue Note Taipei 台北藍調",
+   "city": "臺北市",
+   "organizer": "Blue Note Taipei",
+   "desc": "每個週六夜晚.ᐟ Kaoru Uno Quartet 烏野薰四重奏 由演奏/教學資歷豐富的鋼琴名家烏野薰老師領銜 搭檔樂壇摯友重奏組 跳脫音符的酷派爵士 意外體貼 繞樑入魂 Staying in Taiwan for decades, famous Japanese pianist Kaoru Uno is committed to promoting and sharing the passion for jazz with music lovers all around ",
+   "genre": "爵士",
+   "niuer": false
+  },
+  {
    "id": "2120412865517821953",
    "title": "廖昶智2027短笛獨奏會《Piccolo Connections》",
    "url": "https://www.opentix.life/event/2120412865517821953",
@@ -2228,6 +2225,20 @@
    "city": "高雄市",
    "source": "OPENTIX",
    "genre": "古典",
+   "niuer": false
+  },
+  {
+   "id": "bluenote-tai-bei-lan-diao-zhou-yi-te-yan-lin-wei-sheng-ji-ta-san-zhong-zou-19-0118",
+   "source": "Blue Note Taipei",
+   "title": "台北藍調 週一特演 林煒盛吉他三重奏 | Lin WeiSheng Guitar Trio 0118",
+   "url": "https://www.bluenotetaipei.com/event-details/tai-bei-lan-diao-zhou-yi-te-yan-lin-wei-sheng-ji-ta-san-zhong-zou-19",
+   "start": "2027-01-18T21:00+08:00",
+   "end": "2027-01-18T23:00+08:00",
+   "venue": "Blue Note Taipei 台北藍調",
+   "city": "臺北市",
+   "organizer": "Blue Note Taipei",
+   "desc": "擅長演奏吉他與貝斯的爵士名家林煒盛 搭檔貝斯手林后進及鼓手林俊宏滿載爵士經典的吉他三重奏 精彩可期𓂃Famous bass/guitar player Lin Weisheng will perform popular jazz standards with Hou Chin Lin on bass, Jeffrey Lin on drums.",
+   "genre": "爵士",
    "niuer": false
   },
   {
@@ -6173,6 +6184,22 @@
    "source": "OPENTIX",
    "genre": "古典",
    "niuer": false
+  },
+  {
+   "id": "2110669182120378369",
+   "title": "¡Danzando! 『現在，跳舞中！』",
+   "url": "https://www.opentix.life/event/2110669182120378369",
+   "image": "https://s3.resource.opentix.life/upload/program/17920575868950Brbp5uNUY.jpeg",
+   "organizer": "勝利交響管樂團",
+   "venue": "",
+   "desc": "【勝利交響管樂團 2026冬季鉅獻】來看看勝利交響管樂團 2026冬季要帶來甚麼！https://www.youtube.com/shorts/RrF7-vV19l8【現在，跳舞中！】早在有音樂廳、有樂譜和書寫歷史之前，人類就已經在跳舞了 — 也許是為了祈求神聖的庇佑、慶祝生活的歡愉，或是從彼此身上找到共鳴與認同。舞蹈誕生於我們源起的奧祕之中，它是身體轉化成",
+   "start": null,
+   "end": null,
+   "onSale": null,
+   "source": "OPENTIX",
+   "genre": "古典",
+   "niuer": false,
+   "city": ""
   },
   {
    "id": "2080669466082271233",
