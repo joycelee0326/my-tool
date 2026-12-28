@@ -1,20 +1,20 @@
 {
- "generated": "2026-12-28T20:44+08:00",
+ "generated": "2026-12-29T05:14+08:00",
  "sources": {
   "OPENTIX": {
    "ok": true,
-   "count": 336,
-   "updated": "2026-12-28T20:44+08:00"
+   "count": 334,
+   "updated": "2026-12-29T05:14+08:00"
   },
   "KKTIX": {
    "ok": true,
    "count": 0,
-   "updated": "2026-12-28T20:44+08:00"
+   "updated": "2026-12-29T05:14+08:00"
   },
   "Blue Note Taipei": {
    "ok": true,
    "count": 18,
-   "updated": "2026-12-28T20:44+08:00"
+   "updated": "2026-12-29T05:14+08:00"
   }
  },
  "events": [
@@ -50,20 +50,6 @@
    "city": "臺中市",
    "source": "OPENTIX",
    "genre": "古典",
-   "niuer": false
-  },
-  {
-   "id": "bluenote-tai-bei-lan-diao-zhou-yi-te-yan-14-1228",
-   "source": "Blue Note Taipei",
-   "title": "台北藍調 週一特演 Cheng Leeway╳Damian Garcia╳Yu Jia Liu╳Hans Lin | 1228",
-   "url": "https://www.bluenotetaipei.com/event-details/tai-bei-lan-diao-zhou-yi-te-yan-14",
-   "start": "2026-12-28T21:00+08:00",
-   "end": "2026-12-28T23:00+08:00",
-   "venue": "Blue Note Taipei 台北藍調",
-   "city": "臺北市",
-   "organizer": "Blue Note Taipei",
-   "desc": "⊹ 本場原樂手因簽證問題,找代班樂手代替請見諒⊹ 由 Damian Garcia 領軍將帶來小號╳鋼琴╳貝斯╳ 鼓組的重奏團𓂃誠摯邀請觀眾把握機會,觀賞重量級嘉賓近距離的演奏,共同沈浸在優美又充滿能量的小號聲響 .ᐟ 代. [ 鄭立偉 Cheng Leeway | Trumpet ] [ Damian Garcia | Piano ] [ 劉育嘉 Yu Jia Liu | Bass ] [ 林加恩 Hans Lin | Drums ]",
-   "genre": "爵士",
    "niuer": false
   },
   {
@@ -2170,6 +2156,20 @@
    "price": "1000",
    "city": "臺北市",
    "source": "OPENTIX",
+   "genre": "爵士",
+   "niuer": false
+  },
+  {
+   "id": "bluenote-tai-bei-lan-diao-zhou-liu-te-yan-wu-ye-xun-si-zhong-zou-2027-01-23-21-30-0123",
+   "source": "Blue Note Taipei",
+   "title": "台北藍調 週六特演 烏野薰四重奏 KUQ | Every Saturday",
+   "url": "https://www.bluenotetaipei.com/event-details/tai-bei-lan-diao-zhou-liu-te-yan-wu-ye-xun-si-zhong-zou-2027-01-23-21-30",
+   "start": "2027-01-23T21:30+08:00",
+   "end": "2027-01-23T23:30+08:00",
+   "venue": "Blue Note Taipei 台北藍調",
+   "city": "臺北市",
+   "organizer": "Blue Note Taipei",
+   "desc": "每個週六夜晚.ᐟ Kaoru Uno Quartet 烏野薰四重奏 由演奏/教學資歷豐富的鋼琴名家烏野薰老師領銜 搭檔樂壇摯友重奏組 跳脫音符的酷派爵士 意外體貼 繞樑入魂 Staying in Taiwan for decades, famous Japanese pianist Kaoru Uno is committed to promoting and sharing the passion for jazz with music lovers all around ",
    "genre": "爵士",
    "niuer": false
   },
@@ -5930,22 +5930,6 @@
    "city": ""
   },
   {
-   "id": "2108030035545325569",
-   "title": "2026許志瑜鋼琴獨奏會",
-   "url": "https://www.opentix.life/event/2108030035545325569",
-   "image": "https://s3.resource.opentix.life/upload/program/1791430088168ibgMDq3L3O.jpeg",
-   "organizer": "許志瑜",
-   "venue": "",
-   "desc": "在這場音樂會，可以聽見作曲家對於音樂無盡的熱情與和真誠，展現出琴音的豐富聲響，音樂與愛的力量生生不息。作曲家將鍵盤藝術發揮到極致，與人生所見聞、深思廣浩的情感體悟，以及不同藝術領域相互結合昇華，高度發展鋼琴豐富的情感傳遞與表現幅度，讓琴音帶來無限的可能。",
-   "start": null,
-   "end": null,
-   "onSale": null,
-   "source": "OPENTIX",
-   "genre": "古典",
-   "niuer": false,
-   "city": ""
-  },
-  {
    "id": "2080669466082271233",
    "title": "南美洲列車：來到台灣的節奏",
    "url": "https://www.opentix.life/event/2080669466082271233",
@@ -5958,22 +5942,6 @@
    "onSale": null,
    "source": "OPENTIX",
    "genre": "爵士",
-   "niuer": false,
-   "city": ""
-  },
-  {
-   "id": "2078394381216837633",
-   "title": "WJSO新年音樂會",
-   "url": "https://www.opentix.life/event/2078394381216837633",
-   "image": "https://s3.resource.opentix.life/upload/program/1787021859631npyVPMrmCc.png",
-   "organizer": "台北愛樂廣播股份有限公司",
-   "venue": "",
-   "desc": "台北愛樂廣播樂團,WJSO新年音樂會於12／21(一) 中午12:00起將部分輪椅及輪椅陪同席轉為一般席販售。 歡迎各位觀眾朋友參考選購。轉一般席位之銷售當日中午11:30-11:59期間將暫停銷售。*請務必注意， 12／21(一) 中午12:00才可以購買。輪椅席轉為一般席將提供活動黑椅，非常態紅色椅。謝謝。2026/12/20公告約翰史特勞斯管弦樂團《正宗維也納新年音樂會",
-   "start": null,
-   "end": null,
-   "onSale": null,
-   "source": "OPENTIX",
-   "genre": "古典",
    "niuer": false,
    "city": ""
   }
