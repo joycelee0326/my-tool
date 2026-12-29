@@ -1,20 +1,20 @@
 {
- "generated": "2026-12-29T12:36+08:00",
+ "generated": "2026-12-29T19:57+08:00",
  "sources": {
   "OPENTIX": {
    "ok": true,
-   "count": 337,
-   "updated": "2026-12-29T12:36+08:00"
+   "count": 336,
+   "updated": "2026-12-29T19:57+08:00"
   },
   "KKTIX": {
    "ok": true,
    "count": 0,
-   "updated": "2026-12-29T12:36+08:00"
+   "updated": "2026-12-29T19:57+08:00"
   },
   "Blue Note Taipei": {
    "ok": true,
    "count": 18,
-   "updated": "2026-12-29T12:36+08:00"
+   "updated": "2026-12-29T19:57+08:00"
   }
  },
  "events": [
@@ -50,23 +50,6 @@
    "city": "臺中市",
    "source": "OPENTIX",
    "genre": "古典",
-   "niuer": false
-  },
-  {
-   "id": "2127967757282078721",
-   "title": "木石共鳴 演奏會",
-   "url": "https://www.opentix.life/event/2127967757282078721",
-   "image": "https://s3.resource.opentix.life/upload/program/179618193766880lIsjWGds.jpeg",
-   "organizer": "木石美學 / 石川",
-   "venue": "NOKE忠泰樂生活 3樓大階梯",
-   "desc": "地點:NOKE忠泰樂生活 3樓大階梯,主辦單位:木石美學 / 石川,木石國際文化有限公司,木石共鳴｜演奏會WoodStone Resonance鋼琴在樂團中展開，也為歌聲留下一席。藝術總監石川Albert Shi 以鋼琴帶領木石樂團，四把小提琴、低音提琴與爵士鼓共同呈現獨特的「微古典」風格，演奏西洋經典名曲。從鋼琴旋律展開，到弦樂與爵士節奏交織，觀眾可以自在聆聽、輕聲哼鳴，隨著熟悉的旋律自然加入歌聲。讓經典音樂與人們的相聚，成為日常生活的一部分。",
-   "start": "2026-12-29T14:30+08:00",
-   "end": "2026-12-29T16:30+08:00",
-   "onSale": "2026-12-03T09:00+08:00",
-   "price": "1600",
-   "city": "臺北市",
-   "source": "OPENTIX",
-   "genre": "爵士",
    "niuer": false
   },
   {
@@ -1931,7 +1914,7 @@
    "image": "https://s3.resource.opentix.life/upload/program/17934521839365ovDLvKEE3.jpeg",
    "organizer": "愛麗絲藝術工作坊",
    "venue": "國家兩廳院演奏廳",
-   "desc": "地點:國家兩廳院演奏廳,主辦單位:愛麗絲藝術工作坊,義大利歌劇，以其深刻的人性刻畫與極富張力的音樂語彙，長久以來在歌劇舞台上綻放不朽光芒。《義聲璀璨》系列自首演以來，即以精選經典曲目與高度戲劇張力的編排，帶領觀眾走入義大利歌劇最動人的聲音核心。本次《義聲璀璨Ⅱ》延續系列精神，曲目橫跨浪漫時期至寫實歌劇（Verismo）黃金年代，集結威爾第、普契尼、馬斯卡尼、喬爾達諾等作曲家之代表性選段。從權力與命運交織的戲劇",
+   "desc": "地點:國家兩廳院演奏廳,主辦單位:愛麗絲藝術工作坊,義大利歌劇，以其深刻的人性刻畫與極富張力的音樂語彙，長久以來在歌劇舞台上綻放不朽光芒。《義聲璀璨》系列自首演以來，即以精選經典曲目與高度戲劇張力的編排，帶領觀眾走入義大利歌劇最動人的聲音核心。本次《義聲璀璨Ⅱ》延續系列精神，曲目橫跨浪漫時期至寫實歌劇（Verismo）黃金年代， 集結萊翁卡瓦洛、威爾第、喬爾達諾、普契尼等作曲家之代表性選段。 &nb",
    "start": "2027-01-22T19:30+08:00",
    "end": "2027-01-22T21:00+08:00",
    "onSale": "2026-11-02T12:00+08:00",
@@ -2156,6 +2139,20 @@
    "price": "1000",
    "city": "臺北市",
    "source": "OPENTIX",
+   "genre": "爵士",
+   "niuer": false
+  },
+  {
+   "id": "bluenote-tai-bei-lan-diao-zhou-liu-te-yan-wu-ye-xun-si-zhong-zou-2027-01-23-21-30-0123",
+   "source": "Blue Note Taipei",
+   "title": "台北藍調 週六特演 烏野薰四重奏 KUQ | Every Saturday",
+   "url": "https://www.bluenotetaipei.com/event-details/tai-bei-lan-diao-zhou-liu-te-yan-wu-ye-xun-si-zhong-zou-2027-01-23-21-30",
+   "start": "2027-01-23T21:30+08:00",
+   "end": "2027-01-23T23:30+08:00",
+   "venue": "Blue Note Taipei 台北藍調",
+   "city": "臺北市",
+   "organizer": "Blue Note Taipei",
+   "desc": "每個週六夜晚.ᐟ Kaoru Uno Quartet 烏野薰四重奏 由演奏/教學資歷豐富的鋼琴名家烏野薰老師領銜 搭檔樂壇摯友重奏組 跳脫音符的酷派爵士 意外體貼 繞樑入魂 Staying in Taiwan for decades, famous Japanese pianist Kaoru Uno is committed to promoting and sharing the passion for jazz with music lovers all around ",
    "genre": "爵士",
    "niuer": false
   },
@@ -2758,7 +2755,7 @@
    "id": "2133825014944432129",
    "title": "欣響室內管樂團『環遊世界音樂派對』",
    "url": "https://www.opentix.life/event/2133825014944432129",
-   "image": "https://s3.resource.opentix.life/upload/program/1792143467871mLbGDgH6sW.jpeg",
+   "image": "https://s3.resource.opentix.life/upload/program/1798532367124VBdv7nFg3F.jpeg",
    "organizer": "欣響室內管樂團",
    "venue": "衛武營國家藝術文化中心音樂廳",
    "desc": "地點:衛武營國家藝術文化中心音樂廳,主辦單位:欣響室內管樂團,欣響室內管樂團《環遊世界音樂派對》 乘著音樂的翅膀翱翔天際，帶您啟程展開一場驚喜連連的環遊世界之旅。漫遊於異國風采之間，細細品味管樂合奏的獨特魅力與動人美感。 Soar through the skies on the wings of music and embark on an as",
@@ -3183,7 +3180,7 @@
    "id": "2130945746523111425",
    "title": "三缺一薩克斯風四重奏音樂會【大聲點！聽不見～】",
    "url": "https://www.opentix.life/event/2130945746523111425",
-   "image": "https://s3.resource.opentix.life/default/programInfoDefault.png",
+   "image": "https://s3.resource.opentix.life/upload/program/1798530053555TrbHZc9Cp5.png",
    "organizer": "意傑藝術股份有限公司",
    "venue": "國家兩廳院演奏廳",
    "desc": "地點:國家兩廳院演奏廳,主辦單位:意傑藝術股份有限公司,2027 年，是貝多芬逝世 200 週年。兩百年過去了，他的音樂依然震撼人心，甚至還有辦法被四支薩克斯風重新玩出新花樣！為什麼在 2027 年演奏貝多芬？因為經典不該只供奉在神壇上，更值得被重新演奏、重新想像，偶爾還可以被我們惡搞一下——希望貝多芬不要介意。三缺一薩克斯風四重奏帶你穿梭古典與荒謬的邊界！從《悲愴》的旋律大迷航、《春》奏鳴曲的優雅篇章，到第十六",
