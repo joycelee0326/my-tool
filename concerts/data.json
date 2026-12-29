@@ -1,20 +1,20 @@
 {
- "generated": "2026-12-29T19:57+08:00",
+ "generated": "2026-12-30T02:21+08:00",
  "sources": {
   "OPENTIX": {
    "ok": true,
-   "count": 336,
-   "updated": "2026-12-29T19:57+08:00"
+   "count": 330,
+   "updated": "2026-12-30T02:21+08:00"
   },
   "KKTIX": {
    "ok": true,
    "count": 0,
-   "updated": "2026-12-29T19:57+08:00"
+   "updated": "2026-12-30T02:21+08:00"
   },
   "Blue Note Taipei": {
    "ok": true,
    "count": 18,
-   "updated": "2026-12-29T19:57+08:00"
+   "updated": "2026-12-30T02:21+08:00"
   }
  },
  "events": [
@@ -31,108 +31,6 @@
    "onSale": "2026-08-26T12:00+08:00",
    "price": "600–5000",
    "city": "高雄市",
-   "source": "OPENTIX",
-   "genre": "古典",
-   "niuer": false
-  },
-  {
-   "id": "2105120900576104449",
-   "title": "2026聖采琪聯合弦樂團巡迴音樂會",
-   "url": "https://www.opentix.life/event/2105120900576104449",
-   "image": "https://s3.resource.opentix.life/upload/program/17945583915571eZyduQBIG.jpeg",
-   "organizer": "聖采琪聯合弦樂團",
-   "venue": "臺中國家歌劇院小劇場",
-   "desc": "地點:臺中國家歌劇院小劇場,國家兩廳院演奏廳,主辦單位:聖采琪聯合弦樂團,2026年歲末耶誕與新年佳節，聖采琪聯合弦樂團精選多元豐富弦樂小品，如《卡門組曲》華麗開場，小夜曲、耶誕組曲以及弦樂團經典名曲傳遞祝福。「音樂連結心靈，用愛點亮世界」【演 出 者】Conductor｜ Kim Jin Orchestra ｜ St. Cecilia String Orchestra Ce",
-   "start": "2026-12-26T19:30+08:00",
-   "end": "2026-12-29T21:00+08:00",
-   "onSale": "2026-10-07T12:00+08:00",
-   "price": "300–800",
-   "city": "臺中市",
-   "source": "OPENTIX",
-   "genre": "古典",
-   "niuer": false
-  },
-  {
-   "id": "2125781856103006209",
-   "title": "烈焰與幻影 – 黃佳瑩鋼琴獨奏會",
-   "url": "https://www.opentix.life/event/2125781856103006209",
-   "image": "https://s3.resource.opentix.life/upload/program/17956607331853CkdnUENw8.jpeg",
-   "organizer": "黃佳瑩",
-   "venue": "臺中國家歌劇院小劇場",
-   "desc": "地點:臺中國家歌劇院小劇場,主辦單位:黃佳瑩,《烈焰與幻影》以不同時期的鋼琴作品為經緯，描繪音樂在力量、情感與色彩之間的流轉。史克里亞賓《左手前奏曲與夜曲》，作品9，以左手獨奏呈現豐富的旋律與和聲層次，在細膩的音響變化中，流露深沉而詩意的浪漫情懷。貝多芬《F小調第二十三號鋼琴奏鳴曲》，作品57，別名《熱情》（Appassionata），以強烈的戲劇張力、鮮明的節奏與奔放的情感，展現作曲家對鋼琴表現力的探",
-   "start": "2026-12-29T19:00+08:00",
-   "end": "2026-12-29T20:30+08:00",
-   "onSale": "2026-12-02T12:00+08:00",
-   "price": "400",
-   "city": "臺中市",
-   "source": "OPENTIX",
-   "genre": "古典",
-   "niuer": false
-  },
-  {
-   "id": "2122521925360144385",
-   "title": "紀頌恩木琴獨奏會《遇見荷蘭》",
-   "url": "https://www.opentix.life/event/2122521925360144385",
-   "image": "https://s3.resource.opentix.life/upload/program/1795139488038Qsy9F2U8bB.png",
-   "organizer": "紀頌恩",
-   "venue": "功學社音樂廳",
-   "desc": "地點:功學社音樂廳,主辦單位:紀頌恩,遇見荷蘭｜Amsterdam Spiritual紀頌恩木琴獨奏會旅居荷蘭的台灣木琴藝術家紀頌恩，現就讀於阿姆斯特丹音樂院碩士班，並於2026年 TROMP Next Gen Mallet Competition獲得第二名。本次獨奏會《遇見荷蘭｜Amsterdam Spiritual》，將帶來多首來自不同時代與文化的作品，分享他對木琴演奏與音樂詮釋的想法。在荷",
-   "start": "2026-12-29T19:30+08:00",
-   "end": "2026-12-29T21:20+08:00",
-   "onSale": "2026-11-23T13:00+08:00",
-   "price": "200–1200",
-   "city": "新北市",
-   "source": "OPENTIX",
-   "genre": "古典",
-   "niuer": false
-  },
-  {
-   "id": "2112038520336478209",
-   "title": "《四季》2026台北青管系列音樂會",
-   "url": "https://www.opentix.life/event/2112038520336478209",
-   "image": "https://s3.resource.opentix.life/upload/program/1794551213659xnl0OZBUvp.png",
-   "organizer": "台北青年管樂團",
-   "venue": "國家音樂廳",
-   "desc": "地點:國家音樂廳,主辦單位:台北青年管樂團,●節目介紹「四季有聲，歲末有約。」歲末年終之際，台北青年管樂團攜手國際享譽盛名的莫斯科薩克斯風四重奏（Moscow Saxophone Quartet），於國家音樂廳共同譜寫季節流轉的璀璨篇章。本場音樂會以「四季」為核心概念，上半場由台北青年管樂團在常任指揮侯宇彪帶領下，細膩演繹描繪季節景致的經典管樂原創作品，下半場則迎來跨國合作的重頭戲——特邀俄羅斯頂尖團",
-   "start": "2026-12-29T19:30+08:00",
-   "end": "2026-12-29T21:30+08:00",
-   "onSale": "2026-10-28T12:00+08:00",
-   "price": "500–2600",
-   "city": "臺北市",
-   "source": "OPENTIX",
-   "genre": "古典",
-   "niuer": false
-  },
-  {
-   "id": "2101997879263174657",
-   "title": "《被遺忘的浪漫：新世界》2026 蔡宗言小提琴演奏會",
-   "url": "https://www.opentix.life/event/2101997879263174657",
-   "image": "https://s3.resource.opentix.life/upload/program/1792079790957PdFg1l0pS2.jpeg",
-   "organizer": "蔡宗言",
-   "venue": "衛武營國家藝術文化中心表演廳",
-   "desc": "地點:衛武營國家藝術文化中心表演廳,主辦單位:蔡宗言,《被遺忘的浪漫：新世界》為系列音樂會第三部曲，持續深化「發掘冷門」、「擁抱當代」兩種精神。本場音樂會聚焦在「從歐洲遷徙到美國」的作曲家們，無論是被迫流亡、或是自由移民，橫越大西洋的長途遷徙使他們徘徊於新舊兩個世界之間：一方面承受失根與遺忘、另一方面也獲得重新創造的自由。小提琴 Violin｜蔡宗言 TSAI Tsung-Yen鋼 琴 Piano｜黃楚涵 HU",
-   "start": "2026-12-29T19:30+08:00",
-   "end": "2026-12-29T21:30+08:00",
-   "onSale": "2026-10-01T12:00+08:00",
-   "price": "600–1000",
-   "city": "高雄市",
-   "source": "OPENTIX",
-   "genre": "古典",
-   "niuer": false
-  },
-  {
-   "id": "2013099814073860097",
-   "title": "狂美《宮崎駿動畫配樂II》交響音樂會-2026暖心巡演",
-   "url": "https://www.opentix.life/event/2013099814073860097",
-   "image": "https://s3.resource.opentix.life/upload/program/1774692014957oqMZGJFxV8.jpeg",
-   "organizer": "獨秀文化有限公司",
-   "venue": "臺北表演藝術中心 大劇院",
-   "desc": "地點:臺北表演藝術中心 大劇院,主辦單位:獨秀文化有限公司,狂美交響管樂團,狂美《宮崎駿動畫配樂II》音樂會-2026暖心巡演大編制樂團現場演奏動人樂章，超過10萬人指定進館欣賞狂美歷年最受歡迎之作，2026巡演大勢回歸🌼 是的，在狂美《宮崎駿動畫配樂》於「臺北國家音樂廳」完售封箱後，2025終於端出巔峰動人的續作，2026年暖心巡演再次啟航。猶記當時，每一部宮崎駿動畫所傳遞的生命色彩和體悟。透由每一次的回放，總令人再三",
-   "start": "2026-12-29T19:30+08:00",
-   "end": "2026-12-29T21:50+08:00",
-   "onSale": "2026-02-24T12:00+08:00",
-   "price": "500–2200",
-   "city": "臺北市",
    "source": "OPENTIX",
    "genre": "古典",
    "niuer": false
