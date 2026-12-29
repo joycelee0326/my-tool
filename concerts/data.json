@@ -1,20 +1,20 @@
 {
- "generated": "2026-12-29T05:14+08:00",
+ "generated": "2026-12-29T12:36+08:00",
  "sources": {
   "OPENTIX": {
    "ok": true,
-   "count": 334,
-   "updated": "2026-12-29T05:14+08:00"
+   "count": 337,
+   "updated": "2026-12-29T12:36+08:00"
   },
   "KKTIX": {
    "ok": true,
    "count": 0,
-   "updated": "2026-12-29T05:14+08:00"
+   "updated": "2026-12-29T12:36+08:00"
   },
   "Blue Note Taipei": {
    "ok": true,
    "count": 18,
-   "updated": "2026-12-29T05:14+08:00"
+   "updated": "2026-12-29T12:36+08:00"
   }
  },
  "events": [
@@ -2160,20 +2160,6 @@
    "niuer": false
   },
   {
-   "id": "bluenote-tai-bei-lan-diao-zhou-liu-te-yan-wu-ye-xun-si-zhong-zou-2027-01-23-21-30-0123",
-   "source": "Blue Note Taipei",
-   "title": "台北藍調 週六特演 烏野薰四重奏 KUQ | Every Saturday",
-   "url": "https://www.bluenotetaipei.com/event-details/tai-bei-lan-diao-zhou-liu-te-yan-wu-ye-xun-si-zhong-zou-2027-01-23-21-30",
-   "start": "2027-01-23T21:30+08:00",
-   "end": "2027-01-23T23:30+08:00",
-   "venue": "Blue Note Taipei 台北藍調",
-   "city": "臺北市",
-   "organizer": "Blue Note Taipei",
-   "desc": "每個週六夜晚.ᐟ Kaoru Uno Quartet 烏野薰四重奏 由演奏/教學資歷豐富的鋼琴名家烏野薰老師領銜 搭檔樂壇摯友重奏組 跳脫音符的酷派爵士 意外體貼 繞樑入魂 Staying in Taiwan for decades, famous Japanese pianist Kaoru Uno is committed to promoting and sharing the passion for jazz with music lovers all around ",
-   "genre": "爵士",
-   "niuer": false
-  },
-  {
    "id": "2117510514034548737",
    "title": "一場單純的音樂會",
    "url": "https://www.opentix.life/event/2117510514034548737",
@@ -2769,6 +2755,23 @@
    "niuer": false
   },
   {
+   "id": "2133825014944432129",
+   "title": "欣響室內管樂團『環遊世界音樂派對』",
+   "url": "https://www.opentix.life/event/2133825014944432129",
+   "image": "https://s3.resource.opentix.life/upload/program/1792143467871mLbGDgH6sW.jpeg",
+   "organizer": "欣響室內管樂團",
+   "venue": "衛武營國家藝術文化中心音樂廳",
+   "desc": "地點:衛武營國家藝術文化中心音樂廳,主辦單位:欣響室內管樂團,欣響室內管樂團《環遊世界音樂派對》 乘著音樂的翅膀翱翔天際，帶您啟程展開一場驚喜連連的環遊世界之旅。漫遊於異國風采之間，細細品味管樂合奏的獨特魅力與動人美感。 Soar through the skies on the wings of music and embark on an as",
+   "start": "2027-02-13T19:30+08:00",
+   "end": "2027-02-13T22:00+08:00",
+   "onSale": "2026-12-21T12:00+08:00",
+   "price": "400–1500",
+   "city": "高雄市",
+   "source": "OPENTIX",
+   "genre": "古典",
+   "niuer": false
+  },
+  {
    "id": "2110924648752168960",
    "title": "2027鑼鼓齊鳴慶豐收音樂會",
    "url": "https://www.opentix.life/event/2110924648752168960",
@@ -2851,6 +2854,23 @@
    "city": "南投縣",
    "source": "OPENTIX",
    "genre": "古典",
+   "niuer": false
+  },
+  {
+   "id": "2135997482984423425",
+   "title": "台東回響樂團《青春悲喜曲》解說式音樂會",
+   "url": "https://www.opentix.life/event/2135997482984423425",
+   "image": "https://s3.resource.opentix.life/upload/program/1798096325566bYOTjYOM6f.jpeg",
+   "organizer": "台東回響樂團",
+   "venue": "Le Ark 藝術展演中心",
+   "desc": "地點:Le Ark 藝術展演中心,禾禾文化空間,主辦單位:台東回響樂團,音符交織成旋律，歲月沉澱成記憶，這片土地上，有許多歌曲藏著共鳴。總有一首歌是同世代人的共同回憶，前奏一下就惹人一陣鼻酸、主歌一唱就笑著回到當年。音樂就像是時光的容器，裝著那些我們說不出口的思念、留不住的青春，還有在這片土地上流轉的悲歡離合。 延續2026《台灣青春夢》系列的音樂脈絡，台東回響樂團推出全新節目《青春悲喜曲》解說式音樂會！精心挑選 12",
+   "start": "2027-02-14T14:30+08:00",
+   "end": "2027-03-21T16:30+08:00",
+   "onSale": "2026-12-25T12:00+08:00",
+   "price": "500–800",
+   "city": "臺東縣",
+   "source": "OPENTIX",
+   "genre": "流行",
    "niuer": false
   },
   {
@@ -3398,6 +3418,23 @@
    "niuer": false
   },
   {
+   "id": "2134677909742301185",
+   "title": "夢與醒之間—江恬儀2027鋼琴獨奏會",
+   "url": "https://www.opentix.life/event/2134677909742301185",
+   "image": "https://s3.resource.opentix.life/upload/program/1797823162698HjiHrDJ6AB.jpeg",
+   "organizer": "斐亞文化藝術股份有限公司",
+   "venue": "臺中國家歌劇院中劇院",
+   "desc": "地點:臺中國家歌劇院中劇院,國家兩廳院演奏廳,主辦單位:斐亞文化藝術股份有限公司,共同主辦：新匯流藝術講堂,有些聲音，誕生於夢中；有些情感，只有在清醒時才真正被聽見。貝多芬在《幻想風奏鳴曲》中模糊了形式與時間的界線，讓音樂游移於思緒與感受之間。玻羅定的《小組曲》如夜色中的片段夢境，溫柔、內省而短暫；徹爾尼的華麗幻想，喚醒沉睡的感官；最終，在舒曼第一號鋼琴奏鳴曲裡，夢不再逃離現實，而是化為一段強烈、誠實且無法忽視的內心告白。 這是一場行走在夢與醒之間的鋼琴",
+   "start": "2027-02-27T14:30+08:00",
+   "end": "2027-03-08T21:10+08:00",
+   "onSale": "2026-12-29T12:00+08:00",
+   "price": "500–800",
+   "city": "臺中市",
+   "source": "OPENTIX",
+   "genre": "古典",
+   "niuer": false
+  },
+  {
    "id": "2107728173323550721",
    "title": "《雙城樂章》虹韻新春音樂會",
    "url": "https://www.opentix.life/event/2107728173323550721",
@@ -3815,7 +3852,7 @@
    "desc": "地點:衛武營國家藝術文化中心音樂廳,主辦單位:國家表演藝術中心衛武營國家藝術文化中心,※ 敬請留意三樓C2排1-34、C3排1-35、C4排1-31 ，本區為嚴重視線遮蔽，敬請斟酌購票。※ 本節目不開放遲到或中途離席之觀眾入場，敬請準時入座。※ 應演出者要求，前台等候區不提供電視畫面傳送及播音。※ 主辦單位與表演者保留節目異動之權利。齊瑪曼是當今聲望最高，演出品質最卓越的鋼琴大師。他的曲目寬廣，從巴洛克一路演奏到當代創作，對於各種作曲風格與技",
    "start": "2027-03-16T19:30+08:00",
    "end": "2027-03-17T21:30+08:00",
-   "onSale": "2026-11-24T12:00+08:00",
+   "onSale": "2026-11-17T15:40+08:00",
    "price": "800–4200",
    "city": "高雄市",
    "source": "OPENTIX",
@@ -4115,7 +4152,7 @@
    "id": "2117196416535519232",
    "title": "史詩與交響—TCO學院國樂團音樂會",
    "url": "https://www.opentix.life/event/2117196416535519232",
-   "image": "https://s3.resource.opentix.life/upload/program/1793613899824cCSFCqEToC.jpeg",
+   "image": "https://s3.resource.opentix.life/upload/program/1798511857569kfkIheg8tV.jpeg",
    "organizer": "臺北市立國樂團",
    "venue": "臺北市中山堂中正廳",
    "desc": "地點:臺北市中山堂中正廳,主辦單位:臺北市立國樂團,從巍峨太行到塞北草原，從秦地古韻到山西亂彈，本場音樂會以史詩為引，領您走進壯闊而深刻的東方交響世界。張維紜與卓司雅兩位臺灣新生代國樂獨奏家，將以精湛技巧與細膩情感，展現傳統樂器的嶄新風貌；壓軸《嘎達梅林交響詩》更以磅礡氣勢描繪英雄傳奇，為音樂會劃下震撼句點。邀您與TCO學院國樂團以及指揮江振豪，共同感受國樂兼具史詩格局與交響張力的舞臺魅力。 ■演出",
@@ -4438,7 +4475,7 @@
    "id": "2117521477710884865",
    "title": "島嶼迴響—李英 & TCO",
    "url": "https://www.opentix.life/event/2117521477710884865",
-   "image": "https://s3.resource.opentix.life/upload/program/1793690940036okor5vUlUt.jpeg",
+   "image": "https://s3.resource.opentix.life/upload/program/17985118901641kOiPOa3At.jpeg",
    "organizer": "臺北市立國樂團",
    "venue": "臺北市中山堂中正廳",
    "desc": "地點:臺北市中山堂中正廳,主辦單位:臺北市立國樂團,每一座島嶼，都有屬於自己的聲音；每一個時代，都有值得被記住的新作品。「島嶼迴響」匯聚兩首世界首演及多首當代經典作品，以廣闊海洋、人文情感與土地記憶，交織成一幅幅聲音風景。從創作的第一個音符到經典作品的再次綻放，我們聽見音樂家在舞臺上盡展絕技，獨領風騷，更見證臺灣當代國樂持續創新、持續發聲的重要時刻。每一幅聲景都蘊含不同的人生故事，卻在此相遇；就在彼此的傾聽之",
@@ -4744,7 +4781,7 @@
    "id": "2117811457124032513",
    "title": "【TCO】弦上風采—二胡名家之夜",
    "url": "https://www.opentix.life/event/2117811457124032513",
-   "image": "https://s3.resource.opentix.life/upload/program/1793690940036okor5vUlUt.jpeg",
+   "image": "https://s3.resource.opentix.life/upload/program/1798511919531OrtRaVJpSE.jpeg",
    "organizer": "臺北市立國樂團",
    "venue": "臺北市中山堂中正廳",
    "desc": "地點:臺北市中山堂中正廳,主辦單位:臺北市立國樂團,他們，是一個世代的代表；而他們，同時將開啟下一個世代。享譽華人樂壇的4位二胡名家齊聚臺北，攜手「2027臺北市民族器樂大賽—二胡」優勝新秀同臺獻藝。舞臺上，不只是經典作品的詮釋，更是一場跨越世代的藝術對話；琴弦之間，除了超凡技巧的展現，更是風格、精神與美學的薪火相傳。一場音樂會，串起大師風範與新秀鋒芒；一次相遇，見證二胡藝術走向未來。 ■演出人員指",
@@ -4914,7 +4951,7 @@
    "id": "2117812721958088704",
    "title": "人生七章—張宇安 & TCO",
    "url": "https://www.opentix.life/event/2117812721958088704",
-   "image": "https://s3.resource.opentix.life/upload/program/1793690940036okor5vUlUt.jpeg",
+   "image": "https://s3.resource.opentix.life/upload/program/1798511948326jnUeAejwWo.jpeg",
    "organizer": "臺北市立國樂團",
    "venue": "臺北市中山堂中正廳",
    "desc": "地點:臺北市中山堂中正廳,主辦單位:臺北市立國樂團,每一位獨奏者，都曾是樂團中的一員；每一位站上舞臺中央的人，都走過無數次合奏的位置。今晚，熟悉的身影成為主角，兩部世界首演為他們量身而寫，也為這個時代留下新的聲音。當器樂獨奏、人聲與樂團交會，每一段旋律都是成長的印記，每一次演出都是藝術生命的累積。《人生七章》不只是作品名稱，更是一場關於夢想、淬鍊與同行的音樂旅程。 ■演出人員指揮：張宇安柳琴：吳偲婕",
@@ -5869,7 +5906,7 @@
    "image": "https://s3.resource.opentix.life/upload/program/17973025667025HPiuIK3nU.jpeg",
    "organizer": "臺北市立交響樂團",
    "venue": "國家音樂廳",
-   "desc": "地點:國家音樂廳,主辦單位:臺北市立交響樂團,【演出者】指揮：伊利亞胡．殷巴爾 Eliahu Inbal, Conductor 女高音：瑪麗．愛莉克摩恩 Mari Eriksmoen, Soprano 次女高音：艾蜜莉．丹潔羅 Emily D'Angelo, Mezzo-soprano 台北愛樂合唱團 Taipei Philharmonic Chorus 臺北市立交響樂團 Taipei Symph",
+   "desc": "地點:國家音樂廳,主辦單位:臺北市立交響樂團,【演出者】指揮：伊利亞胡．殷巴爾 Eliahu Inbal, Conductor 女高音：瑪麗．愛莉克摩恩 Mari Eriksmoen, Soprano 次女高音：艾蜜莉．丹潔羅 Emily D’Angelo, Mezzo-soprano 台北愛樂合唱團 Taipei Philharmonic Chorus 臺北市立交響樂團 Taipei Symph",
    "start": "2027-11-28T19:30+08:00",
    "end": "2027-11-28T21:10+08:00",
    "onSale": "2026-12-04T14:00+08:00",
