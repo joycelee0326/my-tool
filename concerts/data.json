@@ -1,20 +1,20 @@
 {
- "generated": "2026-12-31T02:09+08:00",
+ "generated": "2026-12-31T11:31+08:00",
  "sources": {
   "OPENTIX": {
    "ok": true,
-   "count": 327,
-   "updated": "2026-12-31T02:09+08:00"
+   "count": 328,
+   "updated": "2026-12-31T11:31+08:00"
   },
   "KKTIX": {
    "ok": true,
    "count": 0,
-   "updated": "2026-12-31T02:09+08:00"
+   "updated": "2026-12-31T11:31+08:00"
   },
   "Blue Note Taipei": {
    "ok": true,
    "count": 18,
-   "updated": "2026-12-31T02:09+08:00"
+   "updated": "2026-12-31T11:31+08:00"
   }
  },
  "events": [
@@ -33,20 +33,6 @@
    "city": "高雄市",
    "source": "OPENTIX",
    "genre": "古典",
-   "niuer": false
-  },
-  {
-   "id": "bluenote-tai-bei-lan-diao-nian-du-ju-xian-zhou-san-te-yan-huang-rui-feng-si-zhong-zou-1230",
-   "source": "Blue Note Taipei",
-   "title": "⊱ 台北藍調年度鉅獻 ⊰ 週三特演 黃瑞豐四重奏 Rich Huang Quartet | 1230",
-   "url": "https://www.bluenotetaipei.com/event-details/tai-bei-lan-diao-nian-du-ju-xian-zhou-san-te-yan-huang-rui-feng-si-zhong-zou",
-   "start": "2026-12-30T21:00+08:00",
-   "end": "2026-12-30T23:00+08:00",
-   "venue": "Blue Note Taipei 台北藍調",
-   "city": "臺北市",
-   "organizer": "Blue Note Taipei",
-   "desc": "由台灣鼓王 ┉ 黃瑞豐老師號召.ᐟ.ᐟ 集結各方創作能量與演奏特色,展開一場跨越經典、原創與在地文化的爵士現場, 曲目涵蓋楊曉恩與許聰義的原創作品𓂃爵士標準曲𓂃台語歌曲改編等, 更帶來黃瑞豐專輯中的編曲,碰撞彼此間的音樂火花與即興語彙 lı.lıllı 從經典到當代 ⊹ 從台語旋律到個人色彩, 邀請大家一同走進這場爵士盛宴,近距離感受台灣鼓王的打擊魅力‿⋆ ̊",
-   "genre": "爵士",
    "niuer": false
   },
   {
@@ -1377,6 +1363,20 @@
    "niuer": false
   },
   {
+   "id": "bluenote-tai-bei-lan-diao-zhou-san-te-yan-21-0113",
+   "source": "Blue Note Taipei",
+   "title": "台北藍調 週三特演 Will Lyle Guitar Trio | 0113",
+   "url": "https://www.bluenotetaipei.com/event-details/tai-bei-lan-diao-zhou-san-te-yan-21",
+   "start": "2027-01-13T21:00+08:00",
+   "end": "2027-01-13T23:00+08:00",
+   "venue": "Blue Note Taipei 台北藍調",
+   "city": "臺北市",
+   "organizer": "Blue Note Taipei",
+   "desc": "Will Lyle 是一位來自美國加州橘郡,現居紐約與曼谷的貝斯手 ⊹ 吉他手 ⊹ 作曲家+⊹ 此次將搭配貝斯手紀安、鼓手Teemu Mustonen𓂃一同在舞台上演繹他們熱愛的爵士歌曲 ⟢꙳ 精彩可期,爵士樂迷千萬不要錯過 .ᐟ",
+   "genre": "爵士",
+   "niuer": false
+  },
+  {
    "id": "bluenote-tai-bei-lan-diao-di-er-zhou-si-te-yan-xu-cong-yi-si-zhong-zou-2-0114",
    "source": "Blue Note Taipei",
    "title": "台北藍調 第二週四特演 許聰義四重奏 Guras Batu Quartet | Every 2nd Thurs 0114",
@@ -2290,6 +2290,23 @@
    "city": "屏東縣",
    "source": "OPENTIX",
    "genre": "國樂",
+   "niuer": false
+  },
+  {
+   "id": "2137473773869268993",
+   "title": "《自選輯III》台南二中校友管樂團2027冬季公演",
+   "url": "https://www.opentix.life/event/2137473773869268993",
+   "image": "https://s3.resource.opentix.life/upload/program/1798448180325GeXHH2mfKG.png",
+   "organizer": "蔡昀臻(二中)",
+   "venue": "臺南永康區社教中心演藝廳",
+   "desc": "地點:臺南永康區社教中心演藝廳,主辦單位:蔡昀臻(二中),本次《自選輯III》將臺南二中管樂團歷年競賽中的經典自選曲重新凝聚，這不僅是一場音樂的成果展現，更是一次屬於台南二中管樂團校友們的溫馨重聚。我們將曾經在舞台上燃燒的熱情、反覆淬鍊的默契與回憶，化作細膩而奔放的音符。邀請所有新老朋友一同回到演奏廳，在熟悉的旋律中重溫當初的悸動，見證我們用音樂串起的故事與不變的凝聚力。演出曲目：（主辦單位保留更動權利）●Ross",
+   "start": "2027-01-30T19:30+08:00",
+   "end": "2027-01-30T21:00+08:00",
+   "onSale": "2026-12-30T12:00+08:00",
+   "price": "250–500",
+   "city": "臺南市",
+   "source": "OPENTIX",
+   "genre": "古典",
    "niuer": false
   },
   {
@@ -3843,7 +3860,7 @@
    "id": "2135269286479544321",
    "title": "2027「聽見屏東的聲音Ⅲ」音樂會",
    "url": "https://www.opentix.life/event/2135269286479544321",
-   "image": "https://s3.resource.opentix.life/default/programInfoDefault.png",
+   "image": "https://s3.resource.opentix.life/upload/program/1798683779285IlyQvfKQN2.jpeg",
    "organizer": "屏東室內合唱團",
    "venue": "屏東演藝廳音樂廳",
    "desc": "地點:屏東演藝廳音樂廳,主辦單位:屏東室內合唱團,跨越世代的土地共鳴，唱出屬於南國的動人風景！在熱情的南台灣，有一群人正用最純粹的人聲，編織屬於這片土地的故事。由「屏東室內合唱團」發起的年度品牌音樂會《聽見屏東的聲音》邁入第四年！繼前年攜手孩子們唱出純真的《繽紛童年・未來之聲》後，今年《聽見屏東的聲音Ⅲ》將重磅回歸成人合唱的深厚魅力。這不只是一場音樂會，更是一座串聯屏東在地音樂能量的橋樑。本次特別邀集多支風",
