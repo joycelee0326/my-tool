@@ -1,20 +1,20 @@
 {
- "generated": "2026-12-31T19:52+08:00",
+ "generated": "2027-01-01T02:18+08:00",
  "sources": {
   "OPENTIX": {
    "ok": true,
-   "count": 336,
-   "updated": "2026-12-31T19:52+08:00"
+   "count": 331,
+   "updated": "2027-01-01T02:18+08:00"
   },
   "KKTIX": {
    "ok": true,
    "count": 0,
-   "updated": "2026-12-31T19:52+08:00"
+   "updated": "2027-01-01T02:18+08:00"
   },
   "Blue Note Taipei": {
    "ok": true,
    "count": 18,
-   "updated": "2026-12-31T19:52+08:00"
+   "updated": "2027-01-01T02:18+08:00"
   }
  },
  "events": [
@@ -36,74 +36,6 @@
    "niuer": false
   },
   {
-   "id": "2122609284295954433",
-   "title": "新北市交響樂團《金色樂章：維也納之夜》",
-   "url": "https://www.opentix.life/event/2122609284295954433",
-   "image": "https://s3.resource.opentix.life/upload/program/1796263389185wek4azyjIz.png",
-   "organizer": "新北市交響樂團",
-   "venue": "國家兩廳院演奏廳",
-   "desc": "地點:國家兩廳院演奏廳,主辦單位:新北市交響樂團,今年跨年想來點不一樣的儀式感嗎？12月31日晚上，音樂總監廖嘉弘將與新北市交響樂團將把維也納的經典氛圍帶到國家兩廳院演奏廳，為大家帶來《金色樂章：維也納之夜》。 上半場以莫札特明快亮麗的《林茲》交響曲揭開序幕；下半場則精選「圓舞曲之王」小約翰·史特勞斯的五首舞曲——從俏皮輕快的《閒聊》與《狩獵》波卡舞曲，到華麗浪漫的《維也納糖果》與《南國玫瑰》圓舞",
-   "start": "2026-12-31T14:30+08:00",
-   "end": "2026-12-31T21:30+08:00",
-   "onSale": "2026-11-30T12:00+08:00",
-   "price": "400–2000",
-   "city": "臺北市",
-   "source": "OPENTIX",
-   "genre": "古典",
-   "niuer": false
-  },
-  {
-   "id": "2100846261949403137",
-   "title": "2026 NTT歲末音樂會《那麼派—動靜皆宜樂舞派對》",
-   "url": "https://www.opentix.life/event/2100846261949403137",
-   "image": "https://s3.resource.opentix.life/upload/program/1790070480286v3O9Qmlbol.jpeg",
-   "organizer": "國家表演藝術中心臺中國家歌劇院",
-   "venue": "臺中國家歌劇院大劇院",
-   "desc": "地點:臺中國家歌劇院大劇院,主辦單位:國家表演藝術中心臺中國家歌劇院,2026 NTT歲末音樂會《那麼派—動靜皆宜樂舞派對》電子節目單歌劇院史上最派的歲末—原民古調╳電子舞曲╳舞蹈對決今年歌劇院的歲末，很不一樣。是一場演出，更是一場歡迎回家的部落派對！閉上眼，從壯闊的山林與海洋出發，循著自土地滋長的原住民古調，流向象徵城市脈動的電子舞曲；從爆發力十足的街舞，躍入五感拋擲的當代舞。 這一次，我們要讓大家度過很「派」的跨",
-   "start": "2026-12-31T19:30+08:00",
-   "end": "2026-12-31T21:45+08:00",
-   "onSale": "2026-10-14T12:00+08:00",
-   "price": "700–2500",
-   "city": "臺中市",
-   "source": "OPENTIX",
-   "genre": "古典",
-   "niuer": false
-  },
-  {
-   "id": "2074101653195931649",
-   "title": "富邦世紀音樂盛宴：NSO歲末饗宴《璀璨維也納》",
-   "url": "https://www.opentix.life/event/2074101653195931649",
-   "image": "https://s3.resource.opentix.life/upload/program/1794905322901buKDRN50hM.png",
-   "organizer": "國家表演藝術中心國家交響樂團",
-   "venue": "國家音樂廳",
-   "desc": "地點:國家音樂廳,主辦單位:國家表演藝術中心國家交響樂團,「維也納愛樂管絃樂團」創始人尼可萊最為人熟知的，就是根據莎士比亞原著改編的歌劇《溫莎的快樂婦人們》，他把莎翁筆下插科打諢的人物性格，勾勒得栩栩如生。海頓唯一的《交響協奏曲》，由小提琴、大提琴、雙簧管、低音管領銜獨奏，音樂悠揚靈動，趣味俯拾皆是。 小約翰．史特勞斯的圓舞曲，將維也納打造成十九世紀的舞曲帝國，就連來自德國的理查．史特勞斯也深受影響，他以十八世紀",
-   "start": "2026-12-31T19:30+08:00",
-   "end": "2026-12-31T21:30+08:00",
-   "onSale": "2026-10-01T12:00+08:00",
-   "price": "500–5200",
-   "city": "臺北市",
-   "source": "OPENTIX",
-   "genre": "古典",
-   "niuer": false
-  },
-  {
-   "id": "2072980781115437057",
-   "title": "2026 陳品任低音提琴獨奏會",
-   "url": "https://www.opentix.life/event/2072980781115437057",
-   "image": "https://s3.resource.opentix.life/upload/program/1783406380967YNn1haJn8D.jpeg",
-   "organizer": "陳品任",
-   "venue": "衛武營國家藝術文化中心表演廳",
-   "desc": "地點:衛武營國家藝術文化中心表演廳,主辦單位:陳品任,【演出者簡介】低音提琴｜陳品任Double Bass｜Pin-Ren Chen出生於臺南，現就讀國立臺南藝術大學音樂學系12歲開始學習低音提琴，畢業於鳳西國中音樂班。主修低音提琴，師事郭馥玫教授，啟蒙於蘇邑鋗老師，曾師事趙紋孜老師，並接受伊林‧戴‧迪墨夫斯基(Ilin-Dime Dimovski)大師、劉雅薇老師的指導。副修鋼琴，師事林瑩茜教授，啟蒙於杜秋慈",
-   "start": "2026-12-31T19:30+08:00",
-   "end": "2026-12-31T21:30+08:00",
-   "onSale": "2026-07-07T12:00+08:00",
-   "price": "300",
-   "city": "高雄市",
-   "source": "OPENTIX",
-   "genre": "古典",
-   "niuer": false
-  },
-  {
    "id": "bluenote-tai-bei-lan-diao-kua-nian-ju-xian-wu-ye-xun-si-zhong-zou-2-1231",
    "source": "Blue Note Taipei",
    "title": "台北藍調 跨年鉅獻 烏野薫四重奏 New Year's Eve with KUQ | 1231",
@@ -115,23 +47,6 @@
    "organizer": "Blue Note Taipei",
    "desc": "\\ HAPPY NEW YEAR / ⊱跨年推薦⊰ 在台灣聽爵士樂絕對少不了的鋼琴名家 ┉ 烏野薰 Kaoru Uno ⟢꙳ 延續多年傳統𓂃搭檔拔尖組合𓂃盛邀觀眾在藍調摯情跨年.ᐟ [ 烏野薰 Kaoru Uno | Piano ] [ 李承育 Lee ChengYu | Sax ] [ 吳莉雯 Michelle Wu | Bass ] [ 吳純瑩 Brandy Wu | Drums ]",
    "genre": "爵士",
-   "niuer": false
-  },
-  {
-   "id": "2118599006344454145",
-   "title": "《半夜場｜跨線 禾禾×半線2027跨年音樂會》",
-   "url": "https://www.opentix.life/event/2118599006344454145",
-   "image": "https://s3.resource.opentix.life/upload/program/1793947937691Ak41wqtSIh.png",
-   "organizer": "禾禾文化空間/禾禾文藝有限公司",
-   "venue": "禾禾文化空間",
-   "desc": "地點:禾禾文化空間,主辦單位:禾禾文化空間/禾禾文藝有限公司,浪漫禾聲05半夜場｜跨線The Midnight Crossover 禾禾文化空間 × 半線室內樂跨年音樂會 2026 ──────╱────── 2027▍演出時間2026 年 12 月 31 日（四）21:30 開放入場22:00 正式開演00:10 預計散場（2027 年 1 月 1 日）演出全長約 120 分鐘，含中場休息 15 分鐘。▍演出地點禾禾",
-   "start": "2026-12-31T22:00+08:00",
-   "end": "2027-01-01T00:00+08:00",
-   "onSale": "2026-11-11T12:00+08:00",
-   "price": "1200",
-   "city": "臺北市",
-   "source": "OPENTIX",
-   "genre": "古典",
    "niuer": false
   },
   {
@@ -1704,6 +1619,20 @@
    "niuer": false
   },
   {
+   "id": "bluenote-tai-bei-lan-diao-zhou-si-te-yan-pao-pao-gong-zhu-san-zhong-zou-e-8-0121",
+   "source": "Blue Note Taipei",
+   "title": "台北藍調 週四特演 泡泡公主三重奏 | Princess Rosé Quartet 0121",
+   "url": "https://www.bluenotetaipei.com/event-details/tai-bei-lan-diao-zhou-si-te-yan-pao-pao-gong-zhu-san-zhong-zou-e-8",
+   "start": "2027-01-21T21:00+08:00",
+   "end": "2027-01-21T23:00+08:00",
+   "venue": "Blue Note Taipei 台北藍調",
+   "city": "臺北市",
+   "organizer": "Blue Note Taipei",
+   "desc": "ꕤ 本月第四週四夜晚 泡泡公主特邀薩克斯風手 Myles Prower Davis 共同演繹經典雋永的爵士歌曲 ꕤ [ 毛敏瑄 Michelle Mao | Vocal, Piano ] [ Myles Prower Davis | Sax ] [ 黃翊軒 Stanley Huang | Guitar ] [ 陳信亨 Larry Chen | Bass ]",
+   "genre": "爵士",
+   "niuer": false
+  },
+  {
    "id": "2117517393538945025",
    "title": "台大合唱團 2027 冬季音樂會《水之敘嶼》",
    "url": "https://www.opentix.life/event/2117517393538945025",
@@ -1952,20 +1881,6 @@
    "price": "1000",
    "city": "臺北市",
    "source": "OPENTIX",
-   "genre": "爵士",
-   "niuer": false
-  },
-  {
-   "id": "bluenote-tai-bei-lan-diao-zhou-liu-te-yan-wu-ye-xun-si-zhong-zou-2027-01-23-21-30-0123",
-   "source": "Blue Note Taipei",
-   "title": "台北藍調 週六特演 烏野薰四重奏 KUQ | Every Saturday",
-   "url": "https://www.bluenotetaipei.com/event-details/tai-bei-lan-diao-zhou-liu-te-yan-wu-ye-xun-si-zhong-zou-2027-01-23-21-30",
-   "start": "2027-01-23T21:30+08:00",
-   "end": "2027-01-23T23:30+08:00",
-   "venue": "Blue Note Taipei 台北藍調",
-   "city": "臺北市",
-   "organizer": "Blue Note Taipei",
-   "desc": "每個週六夜晚.ᐟ Kaoru Uno Quartet 烏野薰四重奏 由演奏/教學資歷豐富的鋼琴名家烏野薰老師領銜 搭檔樂壇摯友重奏組 跳脫音符的酷派爵士 意外體貼 繞樑入魂 Staying in Taiwan for decades, famous Japanese pianist Kaoru Uno is committed to promoting and sharing the passion for jazz with music lovers all around ",
    "genre": "爵士",
    "niuer": false
   },
