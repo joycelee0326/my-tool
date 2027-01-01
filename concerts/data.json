@@ -1,20 +1,20 @@
 {
- "generated": "2027-01-01T11:39+08:00",
+ "generated": "2027-01-01T20:04+08:00",
  "sources": {
   "OPENTIX": {
    "ok": true,
-   "count": 331,
-   "updated": "2027-01-01T11:39+08:00"
+   "count": 336,
+   "updated": "2027-01-01T20:04+08:00"
   },
   "KKTIX": {
    "ok": true,
    "count": 0,
-   "updated": "2027-01-01T11:39+08:00"
+   "updated": "2027-01-01T20:04+08:00"
   },
   "Blue Note Taipei": {
    "ok": true,
    "count": 18,
-   "updated": "2027-01-01T11:39+08:00"
+   "updated": "2027-01-01T20:04+08:00"
   }
  },
  "events": [
@@ -31,40 +31,6 @@
    "onSale": "2026-08-26T12:00+08:00",
    "price": "600–5000",
    "city": "高雄市",
-   "source": "OPENTIX",
-   "genre": "古典",
-   "niuer": false
-  },
-  {
-   "id": "2085334193336229889",
-   "title": "《戀戀40─陳明章現場作品四十年》新年音樂會",
-   "url": "https://www.opentix.life/event/2085334193336229889",
-   "image": "https://s3.resource.opentix.life/upload/program/1787108379456HfoHII8Tnv.jpeg",
-   "organizer": "國家表演藝術中心衛武營國家藝術文化中心",
-   "venue": "衛武營國家藝術文化中心音樂廳",
-   "desc": "地點:衛武營國家藝術文化中心音樂廳,主辦單位:國家表演藝術中心衛武營國家藝術文化中心,《戀戀40》是一場屬於臺灣，也屬於世界的音樂會。 二十多歲時，陳明章聽到陳達的月琴彈唱後，開始思索「從土地出發」的創作。他轉身向內，放下西方既有思維，回到月琴與傳統戲曲之中，開創陳明章二音和弦理論，是屬於臺灣的定弦與和聲觀念。 自《戀戀風塵》榮獲法國南特影展最佳配樂獎起，《戲夢人生》、《幻之光》等作品皆獲國際肯定，陳明章以月琴與調弦吉他，",
-   "start": "2027-01-01T14:30+08:00",
-   "end": "2027-01-01T16:30+08:00",
-   "onSale": "2026-09-10T12:00+08:00",
-   "price": "600–2800",
-   "city": "高雄市",
-   "source": "OPENTIX",
-   "genre": "古典",
-   "niuer": false
-  },
-  {
-   "id": "2090705365525647360",
-   "title": "巴迪好拾光—巴迪2027年度公演I",
-   "url": "https://www.opentix.life/event/2090705365525647360",
-   "image": "https://s3.resource.opentix.life/upload/program/1796888106438GHqTk1VSxf.jpeg",
-   "organizer": "巴迪單簧管重奏團 Buddy Clarinet Ensemble",
-   "venue": "台北生技園區多功能廳",
-   "desc": "地點:台北生技園區多功能廳,主辦單位:巴迪單簧管重奏團 Buddy Clarinet Ensemble,指揮／吳志桓獨奏／楊喬惠、李璧任主持人／楊元碩 【演出曲目】Paul Harvey: Young Person’s Guide to the Clarinet Choir哈維：青少年單簧管重奏團入門 Ernesto Cavallini (1807-1874): Carnevale di Venezia卡伐利尼／黃卜慶改編：威尼斯狂歡節變奏",
-   "start": "2027-01-01T14:30+08:00",
-   "end": "2027-01-01T16:30+08:00",
-   "onSale": "2026-11-01T12:00+08:00",
-   "price": "300–1500",
-   "city": "臺北市",
    "source": "OPENTIX",
    "genre": "古典",
    "niuer": false
@@ -902,7 +868,7 @@
    "id": "2089635907721334784",
    "title": "法蘭西之聲",
    "url": "https://www.opentix.life/event/2089635907721334784",
-   "image": "https://s3.resource.opentix.life/upload/program/1794850050156yHavXE5lhT.png",
+   "image": "https://s3.resource.opentix.life/upload/program/1798795765424lDJz35gyiv.png",
    "organizer": "金頌銅管樂團",
    "venue": "功學社音樂廳",
    "desc": "地點:功學社音樂廳,主辦單位:金頌銅管樂團,金頌銅管樂團(Golden Hymn Brass Band) 2007 年成立於台灣台北，樂團成員基於追求銅管器樂演奏的熱血，組成台灣首支常態活動、演出的英式銅管樂團(British Style Brass Band，後簡稱銅管樂團)。樂團編制以銅管和打擊為主，演出特色富有音樂表現張力與情緒渲染力，樂團目標為推廣銅管樂團文化及銅管樂團原創作品的演出。2013",
@@ -3619,6 +3585,23 @@
    "niuer": false
   },
   {
+   "id": "2133381019804499968",
+   "title": "德生～德聲 王翊丞小提琴獨奏音樂會",
+   "url": "https://www.opentix.life/event/2133381019804499968",
+   "image": "https://s3.resource.opentix.life/upload/program/1797570828596dcUK5Pkd4J.png",
+   "organizer": "燈角樂團",
+   "venue": "國家兩廳院演奏廳",
+   "desc": "地點:國家兩廳院演奏廳,主辦單位:燈角樂團,「德生～德聲 王翊丞小提琴獨奏音樂會」以青年音樂家王翊丞的音樂旅程為主題，呈現他自台灣出發、赴德國深造的跨文化養成。音樂會題名「德生．德聲」，象徵在德國學習歷程中的累積與成長，以及透過琴聲傳遞的真摯情感與藝術追求，展現新世代音樂家兼具技藝與內涵的舞台風采。曲目安排橫跨古典與浪漫時期，勾勒小提琴藝術不同面向的美感。莫札特《第二十一號小提琴奏鳴曲》以精練純粹的音",
+   "start": "2027-03-14T14:00+08:00",
+   "end": "2027-03-14T15:40+08:00",
+   "onSale": "2027-01-01T12:00+08:00",
+   "price": "300",
+   "city": "臺北市",
+   "source": "OPENTIX",
+   "genre": "古典",
+   "niuer": false
+  },
+  {
    "id": "2130125295848574977",
    "title": "【貝多芬200系列—誠品室內樂節】《音樂家的無聊人生—貝多芬與他的維也納「哥兒們」》",
    "url": "https://www.opentix.life/event/2130125295848574977",
@@ -3630,6 +3613,40 @@
    "end": "2027-03-14T16:00+08:00",
    "onSale": "2026-12-15T12:00+08:00",
    "price": "800–1200",
+   "city": "臺北市",
+   "source": "OPENTIX",
+   "genre": "古典",
+   "niuer": false
+  },
+  {
+   "id": "2125414629194268673",
+   "title": "2027臺中銅心銅管樂團音樂會-宇宙的音樂",
+   "url": "https://www.opentix.life/event/2125414629194268673",
+   "image": "https://s3.resource.opentix.life/upload/program/1797812892356SsMFCtTITm.png",
+   "organizer": "銅心銅管樂團",
+   "venue": "臺中國家歌劇院小劇場",
+   "desc": "地點:臺中國家歌劇院小劇場,主辦單位:銅心銅管樂團,銅心銅管樂團銅心銅管樂團於2018年9月成立，為臺中第一個完整編制的英式銅管樂團，由張孟傑老師擔任指揮，陳彥融老師擔任團長，以專業及熱情投注在音樂演奏中。銅心團員們來自各行各業不同領域身份，對於自我精進以及演出品質的要求有著共同的目標，彼此相互砥礪成長並穩健地共同往音樂理想邁進。期待有朝一日臺灣能有更多的銅管樂團與相關展演活動，讓更多人感受到銅管音樂的美好。",
+   "start": "2027-03-14T14:30+08:00",
+   "end": "2027-03-14T16:00+08:00",
+   "onSale": "2027-01-01T12:00+08:00",
+   "price": "300",
+   "city": "臺中市",
+   "source": "OPENTIX",
+   "genre": "古典",
+   "niuer": false
+  },
+  {
+   "id": "2134901950235648001",
+   "title": "李慧怡法國號獨奏會",
+   "url": "https://www.opentix.life/event/2134901950235648001",
+   "image": "https://s3.resource.opentix.life/upload/program/1797952941303Z4EDGa4gMV.png",
+   "organizer": "李慧怡",
+   "venue": "國家兩廳院演奏廳",
+   "desc": "地點:國家兩廳院演奏廳,主辦單位:李慧怡, 本場音樂會由法國號演奏家李慧怡教授策劃，為其返國後首場個人獨奏會，並邀請汪奕聞教授擔任鋼琴合作。兩人於2022年在韓國大田市首席系列音樂會中首次合作演出，建立了深厚的默契。此次再度攜手於臺灣演出，期盼透過精心挑選的法國號作品，呈現演奏家對於法國號音色層次與音樂表現的獨到詮釋，同時藉由不同時期",
+   "start": "2027-03-14T19:30+08:00",
+   "end": "2027-03-14T21:30+08:00",
+   "onSale": "2027-01-01T12:00+08:00",
+   "price": "600–1000",
    "city": "臺北市",
    "source": "OPENTIX",
    "genre": "古典",
@@ -3755,6 +3772,23 @@
    "niuer": false
   },
   {
+   "id": "2132747318143328256",
+   "title": "德意志青年交響樂團 - 2027亞洲巡演音樂會",
+   "url": "https://www.opentix.life/event/2132747318143328256",
+   "image": "https://s3.resource.opentix.life/upload/program/1798745543730sRoXClD5OI.jpeg",
+   "organizer": "國家表演藝術中心國家交響樂團",
+   "venue": "衛武營國家藝術文化中心音樂廳",
+   "desc": "地點:衛武營國家藝術文化中心音樂廳,新竹縣政府文化局演藝廳,國家音樂廳,主辦單位:國家表演藝術中心國家交響樂團,2025年，德意志青年交響樂團（JDPh）與國家青年交響樂團（NSYO）締結合作夥伴關係。本場音樂會由現任NSO音樂總監、亦為JDPh傑出校友的準．馬寇爾執棒，攜手國際小提琴巨星艾拉貝拉．史坦巴赫，與譽為「德國A級樂團搖籃」的德意志青年交響樂團共同呈獻。此交流計畫下，雙方每年互派五位音樂家參與對方巡演；2027年春季，JDPh更將應邀踏上亞洲巡演之旅。演出曲",
+   "start": "2027-03-18T19:30+08:00",
+   "end": "2027-03-20T21:30+08:00",
+   "onSale": "2027-01-01T12:00+08:00",
+   "price": "500–2000",
+   "city": "高雄市",
+   "source": "OPENTIX",
+   "genre": "古典",
+   "niuer": false
+  },
+  {
    "id": "2122620797158326272",
    "title": "【2027 TSO 首席指揮】里柏瑞契、阿布杜萊默夫與TSO",
    "url": "https://www.opentix.life/event/2122620797158326272",
@@ -3840,6 +3874,23 @@
    "niuer": false
   },
   {
+   "id": "2123232295234162689",
+   "title": "當年我們的歌",
+   "url": "https://www.opentix.life/event/2123232295234162689",
+   "image": "https://s3.resource.opentix.life/upload/program/1795052886553fJ9OMbgAx1.jpeg",
+   "organizer": "臺中市韻聲合唱團",
+   "venue": "臺中市中山堂",
+   "desc": "地點:臺中市中山堂,主辦單位:臺中市韻聲合唱團,每個人的心中都有一首歌，每個時代都有代表性的人物。 本場音樂會以「組曲」為核心概念，曲目不僅回顧華語流行音樂的重要篇章，也將個人歌聲轉化為集體藝術，透過合唱的形式重新詮釋華語流行音樂，讓經典在合唱中重生。在熟悉的旋律裡，聽見不同世代的情感共鳴，感受音樂跨越時間的力量。",
+   "start": "2027-03-21T14:30+08:00",
+   "end": "2027-03-21T16:30+08:00",
+   "onSale": "2027-01-01T12:00+08:00",
+   "price": "300–500",
+   "city": "臺中市",
+   "source": "OPENTIX",
+   "genre": "古典",
+   "niuer": false
+  },
+  {
    "id": "2135269286479544321",
    "title": "2027「聽見屏東的聲音Ⅲ」音樂會",
    "url": "https://www.opentix.life/event/2135269286479544321",
@@ -3920,6 +3971,23 @@
    "onSale": "2026-07-29T12:00+08:00",
    "price": "100–1500",
    "city": "高雄市",
+   "source": "OPENTIX",
+   "genre": "古典",
+   "niuer": false
+  },
+  {
+   "id": "2117517325660303361",
+   "title": "2027鍾堃煒長笛獨奏會",
+   "url": "https://www.opentix.life/event/2117517325660303361",
+   "image": "https://s3.resource.opentix.life/upload/program/1793690345543byzX5WcLX4.jpeg",
+   "organizer": "芸揚有限公司",
+   "venue": "國家兩廳院演奏廳",
+   "desc": "地點:國家兩廳院演奏廳,主辦單位:芸揚有限公司,從細膩抒情到熱情奔放，透過不同時期與風格的作品，展現音樂豐富的層次與色彩。從 Enescu《Cantabile et Presto》的輕盈靈巧、Schubert《Introduction et Variations sur “Trockne Blumen”》的深沉優美，到 Saint-Saëns《Introduction et Rondo Capriccio",
+   "start": "2027-03-26T19:30+08:00",
+   "end": "2027-03-26T21:00+08:00",
+   "onSale": "2026-11-06T12:00+08:00",
+   "price": "300",
+   "city": "臺北市",
    "source": "OPENTIX",
    "genre": "古典",
    "niuer": false
@@ -4772,6 +4840,23 @@
    "city": "臺北市",
    "source": "OPENTIX",
    "genre": "流行",
+   "niuer": false
+  },
+  {
+   "id": "2122249310074687489",
+   "title": "Davide Formisano 長笛獨奏會",
+   "url": "https://www.opentix.life/event/2122249310074687489",
+   "image": "https://s3.resource.opentix.life/upload/program/1793690345543byzX5WcLX4.jpeg",
+   "organizer": "芸揚有限公司",
+   "venue": "國家兩廳院演奏廳",
+   "desc": "地點:國家兩廳院演奏廳,主辦單位:芸揚有限公司,德國斯圖加特國立音樂與表演藝術大學教授、國際長笛名家 Davide Formisano，首度在台舉辦長笛獨奏會，為台灣樂迷帶來一場高度純粹、充滿藝術深度的音樂之夜。Davide Formisano 長年活躍於歐洲各大音樂節與頂尖音樂院校舞台，以其細膩卻極具張力的音色、嚴謹而富詩意的詮釋風格聞名。他的演奏不僅展現長笛技巧的極致，更在音樂線條與呼吸之間，勾勒出深",
+   "start": "2027-05-01T14:30+08:00",
+   "end": "2027-05-01T16:00+08:00",
+   "onSale": "2027-01-01T12:00+08:00",
+   "price": "1000–1500",
+   "city": "臺北市",
+   "source": "OPENTIX",
+   "genre": "古典",
    "niuer": false
   },
   {
