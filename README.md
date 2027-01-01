@@ -11,6 +11,7 @@
 | `sight-reading/` | 揚琴視奏練習產生器 | https://joycelee0326.github.io/my-tool/sight-reading/ |
 | `concerts/` | 音樂會搶票資訊欄 | https://joycelee0326.github.io/my-tool/concerts/ |
 | `transcribe/` | 採譜播放器（踏板控制） | https://joycelee0326.github.io/my-tool/transcribe/ |
+| `shiyin/` | 拾音｜採譜練習室 | https://joycelee0326.github.io/my-tool/shiyin/ |
 
 ## 新增一個工具
 
