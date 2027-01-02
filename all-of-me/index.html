@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f1e8">
+<title>All of Me｜爵士鋼琴練習室</title>
+<link rel="icon" href="../score-video/icon-192.png">
+<link rel="stylesheet" href="style.css">
+<script defer src="clips.js"></script>
+<script defer src="player.js"></script>
+</head>
+<body>
+<main>
+<header>
+  <a href="../">← 音樂小工具</a>
+  <div class="headline">
+    <h1>All of Me</h1>
+    <span>爵士鋼琴練習室</span>
+    <small>Tino Carugati　·　4/4　Swing　♩ ≈ 132</small>
+  </div>
+</header>
+<div class="layout">
+  <aside>
+    <div id="hands" class="switch" role="group" aria-label="選擇練習聲部">
+      <button id="lh">左手伴奏 <small>15</small></button>
+      <button id="rh">右手語彙 <small>18</small></button>
+    </div>
+    <select id="jump" aria-label="選擇練習片段"></select>
+    <nav id="list" aria-label="練習片段"></nav>
+  </aside>
+  <article>
+    <div class="row top">
+      <span id="ref"></span>
+      <div class="row"><button id="prev" aria-label="上一段">←</button><button id="next" aria-label="下一段">→</button></div>
+    </div>
+    <h2 id="title"></h2>
+    <p id="tip"></p>
+    <div class="row controls">
+      <div class="switch" role="group" aria-label="切換音源"><button id="piano">影片鋼琴</button><button id="solo">單手示範</button></div>
+      <select id="speed" aria-label="播放速度">
+        <option value=".5">0.5×</option><option value=".65">0.65×</option>
+        <option value=".75" selected>0.75×</option><option value=".9">0.9×</option><option value="1">原速</option>
+      </select>
+      <label><input type="checkbox" checked id="loop"> 循環</label>
+    </div>
+    <div class="row transport">
+      <button id="play">▶ 播放</button><button id="home">回段首</button>
+      <div id="time"><small>原片</small> <span id="now"></span> / <span id="end"></span></div>
+    </div>
+    <div role="alert" id="status"></div>
+    <div id="roll"><div id="beats"></div><div id="line"></div></div>
+    <input type="range" id="range" min="0" step=".001" value="0" aria-label="片段播放位置">
+    <div class="legend"><i></i>正拍附近　<i></i>拍間　<span>粗線為小節線，點選圖面可定位</span></div>
+    <div class="row current"><strong id="chord"></strong><b id="note"></b><span id="deg"></span></div>
+    <div id="keys"></div>
+    <div id="state"></div>
+    <div class="row event-head"><b id="order"></b><small>點選跳到該音，暫停可看手形</small></div>
+    <div id="events"></div>
+  </article>
+</div>
+<footer>
+  <p>「影片鋼琴」取自原片分離片段，仍有少量鼓與貝斯殘聲。單手示範以採譜 MIDI 重播，弱音、裝飾及內聲為估計。</p>
+  <p>鍵盤以 C4 為中央 C，橘點標示最高音。級數相對於當下和弦根音。左右手各自選段，切換時會保留各自的練習位置。</p>
+  <p>Tino Carugati　·　Lezione di Pianoforte n.181</p>
+</footer>
+</main>
+</body>
+</html>
